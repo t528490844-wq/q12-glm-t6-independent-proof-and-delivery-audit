@@ -1,0 +1,409 @@
+{
+  "schema": "t6-clav-gamma-complete/v1",
+  "all_ok": true,
+  "theorem_id": "T6-CLAV-UNION-PROJ",
+  "independent_cross_check_formula_match": true,
+  "occlusion_filter_all_certified": true,
+  "exact_algebraic_grid_lower_bound_no_violation": true,
+  "grid_comparisons_unresolved": 0,
+  "candidate_upper_bound": 6,
+  "exact_arithmetic": "Q(sqrt(Q)) with exact sign; independent grid check in exact multi-radical Alg with certified isqrt bounds; no floats, no epsilon",
+  "test_battery": [
+    {
+      "label": "q0",
+      "p": [
+        "0",
+        "577/1000",
+        "107/2000"
+      ],
+      "d2_R": [
+        "0",
+        "0",
+        "2293/800000"
+      ],
+      "d2_L": [
+        "0",
+        "0",
+        "2293/800000"
+      ],
+      "winning_stratum": "INTERIOR",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "ON_DELTA",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": "ON_DELTA"
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "A_center",
+      "p": [
+        "0",
+        "23/40",
+        "0"
+      ],
+      "d2_R": [
+        "0",
+        "0",
+        "0"
+      ],
+      "d2_L": [
+        "0",
+        "0",
+        "0"
+      ],
+      "winning_stratum": "INTERIOR",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "ON_DELTA",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": "ON_DELTA"
+      },
+      "grid_vs_exact_d2": 0,
+      "grid_count": 272
+    },
+    {
+      "label": "right_far",
+      "p": [
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "d2_R": [
+        "4779/62500",
+        "-3/25",
+        "13073/652890"
+      ],
+      "d2_L": [
+        "258989/1000000",
+        "-29/250",
+        "7187/93270"
+      ],
+      "winning_stratum": "S_R",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": false
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "left_far",
+      "p": [
+        "-1/2",
+        "1/2",
+        "0"
+      ],
+      "d2_R": [
+        "258989/1000000",
+        "-29/250",
+        "7187/93270"
+      ],
+      "d2_L": [
+        "4779/62500",
+        "-3/25",
+        "13073/652890"
+      ],
+      "winning_stratum": "S_L",
+      "winning_side": "L",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": false
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "above_mid",
+      "p": [
+        "0",
+        "7/10",
+        "0"
+      ],
+      "d2_R": [
+        "18989/1000000",
+        "-29/250",
+        "3365/261156"
+      ],
+      "d2_L": [
+        "18989/1000000",
+        "-29/250",
+        "3365/261156"
+      ],
+      "winning_stratum": "S_R",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": false
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "below_mid",
+      "p": [
+        "0",
+        "2/5",
+        "0"
+      ],
+      "d2_R": [
+        "545876629781/19030869093750",
+        "-956053/8161625",
+        "4711/186540"
+      ],
+      "d2_L": [
+        "545876629781/19030869093750",
+        "-956053/8161625",
+        "4711/186540"
+      ],
+      "winning_stratum": "S_R",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": false
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "between_cones",
+      "p": [
+        "1/10",
+        "53/100",
+        "0"
+      ],
+      "d2_R": [
+        "0",
+        "0",
+        "13/3264450"
+      ],
+      "d2_L": [
+        "15389/1000000",
+        "-29/250",
+        "111773/16322250"
+      ],
+      "winning_stratum": "INTERIOR",
+      "winning_side": "R",
+      "q_star_not_in_int_other": false,
+      "decision_ternary": {
+        "delta2_below": "ON_DELTA",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": "ON_DELTA"
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "near_R_tip",
+      "p": [
+        "6/25",
+        "47/100",
+        "1/250"
+      ],
+      "d2_R": [
+        "674041/16322250000",
+        "0",
+        "27242/1020140625"
+      ],
+      "d2_L": [
+        "14401/200000",
+        "-29/250",
+        "5597246/145734375"
+      ],
+      "winning_stratum": "D_R^1",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": "ON_DELTA"
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "near_L_tip",
+      "p": [
+        "-6/25",
+        "47/100",
+        "1/250"
+      ],
+      "d2_R": [
+        "14401/200000",
+        "-29/250",
+        "5597246/145734375"
+      ],
+      "d2_L": [
+        "674041/16322250000",
+        "0",
+        "27242/1020140625"
+      ],
+      "winning_stratum": "D_L^1",
+      "winning_side": "L",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": "ON_DELTA"
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "front_z",
+      "p": [
+        "0",
+        "11/20",
+        "1/5"
+      ],
+      "d2_R": [
+        "11673384034309/266432167312500",
+        "-948428/8161625",
+        "264029/6528900"
+      ],
+      "d2_L": [
+        "11673384034309/266432167312500",
+        "-948428/8161625",
+        "264029/6528900"
+      ],
+      "winning_stratum": "S_R",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": false
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "back_z",
+      "p": [
+        "0",
+        "11/20",
+        "-1/5"
+      ],
+      "d2_R": [
+        "3902265601503/88810722437500",
+        "-947628/8161625",
+        "17659/435260"
+      ],
+      "d2_L": [
+        "3902265601503/88810722437500",
+        "-947628/8161625",
+        "17659/435260"
+      ],
+      "winning_stratum": "S_R",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": false
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "axis_R",
+      "p": [
+        "29/250",
+        "1043/2000",
+        "1/500"
+      ],
+      "d2_R": [
+        "0",
+        "0",
+        "0"
+      ],
+      "d2_L": [
+        "15749/800000",
+        "-29/250",
+        "1928413/204028125"
+      ],
+      "winning_stratum": "INTERIOR",
+      "winning_side": "R",
+      "q_star_not_in_int_other": false,
+      "decision_ternary": {
+        "delta2_below": "ON_DELTA",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": "ON_DELTA"
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "axis_L",
+      "p": [
+        "-87/500",
+        "1979/4000",
+        "3/1000"
+      ],
+      "d2_R": [
+        "25657/640000",
+        "-29/250",
+        "5785239/272037500"
+      ],
+      "d2_L": [
+        "0",
+        "0",
+        "0"
+      ],
+      "winning_stratum": "INTERIOR",
+      "winning_side": "L",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "ON_DELTA",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": "ON_DELTA"
+      },
+      "grid_vs_exact_d2": 1,
+      "grid_count": 272
+    },
+    {
+      "label": "outside_R_radial",
+      "p": [
+        "79/250",
+        "1043/2000",
+        "1/500"
+      ],
+      "d2_R": [
+        "54089/4000000",
+        "-3/25",
+        "2293/326445"
+      ],
+      "d2_L": [
+        "84869/800000",
+        "-29/250",
+        "2228796/68009375"
+      ],
+      "winning_stratum": "S_R",
+      "winning_side": "R",
+      "q_star_not_in_int_other": true,
+      "decision_ternary": {
+        "delta2_below": "OUTSIDE",
+        "delta2_above": "INSIDE",
+        "exact_on_rational_d2": false
+      },
+      "grid_vs_exact_d2": 0,
+      "grid_count": 272
+    }
+  ],
+  "frozen_inputs_sha256": {
+    "q12/regions.js": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+    "q12/ruleVersion.js": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "t6-clav-union-boundary-theorem/v1",
+  "all_ok": true,
+  "d_R_dot_d_L": "-42359/1000000",
+  "d_R_dot_d_L_negative": true,
+  "theorem": {
+    "id": "T6-CLAV-BND",
+    "statement": "For every smooth q in S_R cap S_L (0<t_R,t_L<1), N_R(q) cap N_L(q)={0}, hence q in int(Omega_L union Omega_R)=I0 and q NOT in partial(union). The entire lateral-lateral intersection is excluded from the Gamma candidate set.",
+    "proof_chain": [
+      "n_R·d_R = -2 r_R dr < 0 (since u_R ⟂ d_R)",
+      "n_L = k n_R with k>0 would imply n_L·d_R < 0",
+      "n_L·d_R = 2(t_R L2 - t_L g) - 2 r_L dr g/L2; g = d_L·d_R < 0 ⇒ every term >= 0 and last term > 0",
+      "contradiction ⇒ no k>0 ⇒ N_R(q) cap N_L(q) = {0} ⇒ q in I0"
+    ],
+    "min_n_L_dot_d_R_on_grid": {
+      "value": "1228411/8161125000",
+      "t_R": "0",
+      "t_L": "0",
+      "strictly_positive": true
+    }
+  },
+  "partial_union_candidate_hierarchy": [
+    "S_R (0<=t_R<=1) with q not in int(Omega_L): closed-form quadratic min in Q(sqrt(Q))",
+    "S_L (0<=t_L<=1) with q not in int(Omega_R): closed-form quadratic min in Q(sqrt(Q))",
+    "D_R^0, D_R^1, D_L^0, D_L^1 with q not in int(Omega_other): closed-form",
+    "S_sigma cap D_other^i (plane conic): 2D KKT -> degree-4 polynomial + exact Sturm",
+    "D_R^i cap D_L^j (line segment): closed-form 1D quadratic",
+    "S_R cap S_L: PROVEN subset I0, EXCLUDED"
+  ],
+  "finite_termination_and_bound": {
+    "closed_form_strata": 6,
+    "conic_strata": 4,
+    "max_kkt_degree": 4,
+    "max_roots_per_conic": 4,
+    "chord_strata": 4,
+    "total_candidate_upper_bound": 26,
+    "all_operations": "exact rational or Q(sqrt(Q)) plus Sturm root isolation (no floats, no epsilon)"
+  },
+  "frozen_inputs_sha256": {
+    "q12/regions.js": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+    "q12/ruleVersion.js": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4"
+  }
+}

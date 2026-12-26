@@ -1,0 +1,222 @@
+{
+ "schema": "q12-glm-t6-integrity-audit/v1",
+ "snapshot_dir": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-input\\t6-public-snapshot",
+ "actual_total_files": 243,
+ "actual_total_bytes": 5366350,
+ "manifest_excl_count": 241,
+ "manifest_excl_bytes": 5292804,
+ "actual_excl_two_count": 241,
+ "actual_excl_two_bytes": 5292804,
+ "manifest_json_bytes": 43746,
+ "sha256sums_txt_bytes": 29800,
+ "diff_total_minus_excl": 73546,
+ "manifest_plus_sums_bytes": 73546,
+ "manifest_entry_count": 241,
+ "sha256sums_line_count": 242,
+ "duplicate_sums": [],
+ "issue_count": 34,
+ "benign_empty_log_streams": 34,
+ "hard_issue_count": 0,
+ "issues": [
+  {
+   "path": "12-execution-logs/T6_clav_boundary_theorem_v1/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_boundary_theorem_v2/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_boundary_theorem_v3/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_boundary_theorem_v4/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_boundary_theorem_v5/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_boundary_theorem_v6/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_conic_solver_v1/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_conic_solver_v2/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_conic_v1/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_exact_v1/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_exact_v2/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_exact_v3/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v1/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v10/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v11/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v2/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v3/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v4/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v5/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v6/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v7/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v8/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_clav_gamma_complete_v9/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_cross_18_v1/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_cross_18_v2/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_hand_lr_exact_v1/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_hand_lr_exact_v2/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_hand_lr_exact_v3/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_hand_lr_exact_v4/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_hand_lr_exact_v5/logs__stdout.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_hand_lr_exact_v6/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_head_full_v1/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_torso_global_v1/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  },
+  {
+   "path": "12-execution-logs/T6_torso_global_v2/logs__stderr.log",
+   "issue": "empty_log_stream_benign",
+   "detail": "0-byte stdout/stderr stream (normal when process prints nothing on that stream)"
+  }
+ ],
+ "row_status_counts": {
+  "OK": 241,
+  "SELF_REFERENTIAL_EXCLUDED_FROM_MANIFEST": 1,
+  "SELF_REFERENTIAL_LISTED_IN_SUMS": 1
+ },
+ "task_declared_total_files": 243,
+ "task_declared_total_bytes": 5366350,
+ "all_ok": true,
+ "manifest_gate": {
+  "G-P2F-PROOF": "NOT PASS",
+  "recommend_pass": false,
+  "G2_authorized": false
+ },
+ "manifest_final_runs": [
+  "T6_torso_global_v2",
+  "T6_head_full_v1",
+  "T6_clav_exact_v3",
+  "T6_clav_conic_v1",
+  "T6_clav_conic_solver_v2",
+  "T6_clav_boundary_theorem_v6",
+  "T6_clav_gamma_complete_v11",
+  "T6_hand_lr_exact_v6",
+  "T6_cross_18_v2"
+ ],
+ "manifest_created_utc": "2026-12-26T13:20:59.021739+00:00",
+ "manifest_task": "Q12-P2.1-T6-FOUR-PROOF-GAPS-CLOSURE-AND-EXACTNESS-READINESS-07",
+ "manifest_schema": "q12-t6-proof-closure-package-manifest/v1",
+ "sha256_of_manifest": "e5a83daa201ac59849d6918970084abb2d02914487421202d9d5edc2a14aa721",
+ "sha256_of_sha256sums": "fe0ac44ea07ac7cc4edc6621b8e0b955105ce33a8b8a53706facd8746a6c2ed6",
+ "sha256_of_readme": "d1313e6676abf87e9fca97bf725685eb0c5ec6371ba0978ab3daa4bc278a7b84"
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_exact_v1\work\t6_clav_exact.py", line 258, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_exact_v1\work\t6_clav_exact.py", line 230, in main
+    cands, Q = side_strata_candidates(p, side)
+               ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_exact_v1\work\t6_clav_exact.py", line 159, in side_strata_candidates
+    k = r_of_t(t_star) / Q
+        ~~~~~~~~~~~~~~~^~~
+TypeError: unsupported operand type(s) for /: 'QE' and 'Fraction'

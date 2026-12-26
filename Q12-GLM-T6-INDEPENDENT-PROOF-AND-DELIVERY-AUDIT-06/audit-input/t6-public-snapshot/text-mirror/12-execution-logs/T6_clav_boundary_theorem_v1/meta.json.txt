@@ -1,0 +1,81 @@
+{
+  "schema": "q12-t6-isolated-execution-meta/v1",
+  "task_id": "T6_clav_boundary_theorem_v1",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\work\\t6_clav_boundary_theorem.py"
+  ],
+  "private_script_sha256": "2145f2f30c14196d76dd453f4cc51e9749266a2d47f9debb191b7c56cad3047f",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T07:20:34.999649+00:00",
+  "end_utc": "2026-12-26T07:20:35.084945+00:00",
+  "wall_duration_s": 0.085296,
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_clav_boundary_theorem_v1\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/regions.js",
+      "expected_sha256": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+      "actual_sha256_pre": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/ruleVersion.js",
+      "expected_sha256": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+      "actual_sha256_pre": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/scripts/t6_clav_boundary_theorem.py",
+      "expected_sha256": "2145f2f30c14196d76dd453f4cc51e9749266a2d47f9debb191b7c56cad3047f",
+      "actual_sha256_pre": "2145f2f30c14196d76dd453f4cc51e9749266a2d47f9debb191b7c56cad3047f",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/regions.js",
+      "actual_sha256_post": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/ruleVersion.js",
+      "actual_sha256_post": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/scripts/t6_clav_boundary_theorem.py",
+      "actual_sha256_post": "2145f2f30c14196d76dd453f4cc51e9749266a2d47f9debb191b7c56cad3047f",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": null,
+  "runner_all_ok": false
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "q12-t6-isolated-execution-meta/v1",
+  "task_id": "T6_hand_lr_exact_v5",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\work\\t6_hand_lr_exact.py"
+  ],
+  "private_script_sha256": "27d5fd40a7f09a6ed0b866448fb8022d14a93d64fdaeeb762104182f5072eb98",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T07:33:50.041567+00:00",
+  "end_utc": "2026-12-26T07:33:50.135368+00:00",
+  "wall_duration_s": 0.093802,
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 600.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_hand_lr_exact_v5\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/12-execution-logs/T4_head_symbolic_recompute_v1/out-result.json",
+      "expected_sha256": "6d7221c43782c27964951e13ad80604b70606f87016735961bcb2e02042aa043",
+      "actual_sha256_pre": "6d7221c43782c27964951e13ad80604b70606f87016735961bcb2e02042aa043",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/12-execution-logs/T4_head_deepen_v6/out-result.json",
+      "expected_sha256": "7d6f9a64705ee081f58ca4840f5c6e04a4c33ff5afbf459647c33f2c6b5ae8c4",
+      "actual_sha256_pre": "7d6f9a64705ee081f58ca4840f5c6e04a4c33ff5afbf459647c33f2c6b5ae8c4",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/11-research-scripts-and-oracles/t4_poly.py",
+      "expected_sha256": "d473f54c788d5bf8544149a5cd2ca7b3b45d180b594d5c9bd106f63c6b393a48",
+      "actual_sha256_pre": "d473f54c788d5bf8544149a5cd2ca7b3b45d180b594d5c9bd106f63c6b393a48",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/12-execution-logs/T5_head_independent_v3/out__result.json",
+      "expected_sha256": "0be91f85fdf5f35fac50e6156c8418e89ab5503f47ed23f833f0c7840a8c8b51",
+      "actual_sha256_pre": "0be91f85fdf5f35fac50e6156c8418e89ab5503f47ed23f833f0c7840a8c8b51",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/scripts/t6_hand_lr_exact.py",
+      "expected_sha256": "27d5fd40a7f09a6ed0b866448fb8022d14a93d64fdaeeb762104182f5072eb98",
+      "actual_sha256_pre": "27d5fd40a7f09a6ed0b866448fb8022d14a93d64fdaeeb762104182f5072eb98",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/12-execution-logs/T4_head_symbolic_recompute_v1/out-result.json",
+      "actual_sha256_post": "6d7221c43782c27964951e13ad80604b70606f87016735961bcb2e02042aa043",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/12-execution-logs/T4_head_deepen_v6/out-result.json",
+      "actual_sha256_post": "7d6f9a64705ee081f58ca4840f5c6e04a4c33ff5afbf459647c33f2c6b5ae8c4",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/11-research-scripts-and-oracles/t4_poly.py",
+      "actual_sha256_post": "d473f54c788d5bf8544149a5cd2ca7b3b45d180b594d5c9bd106f63c6b393a48",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/12-execution-logs/T5_head_independent_v3/out__result.json",
+      "actual_sha256_post": "0be91f85fdf5f35fac50e6156c8418e89ab5503f47ed23f833f0c7840a8c8b51",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/scripts/t6_hand_lr_exact.py",
+      "actual_sha256_post": "27d5fd40a7f09a6ed0b866448fb8022d14a93d64fdaeeb762104182f5072eb98",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": null,
+  "runner_all_ok": false
+}

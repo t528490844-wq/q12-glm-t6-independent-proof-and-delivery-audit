@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_conic_solver_v1\work\t6_clav_conic_solver.py", line 221, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_conic_solver_v1\work\t6_clav_conic_solver.py", line 203, in main
+    r = decide_conic(p, n, c, gfun, delta2, dom_all)
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_conic_solver_v1\work\t6_clav_conic_solver.py", line 145, in decide_conic
+    Pg, det, Nd, (u_num, v_num) = conic_kkt_polynomial(p, O, e1, e2, Aq, b0, c0)
+                                  ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_conic_solver_v1\work\t6_clav_conic_solver.py", line 101, in conic_kkt_polynomial
+    u_num = P.sub(P.mul(r1, m22), P.mul(m12, r2))
+                  ~~~~~^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_conic_solver_v1\work\t4_poly.py", line 59, in mul
+    if is_zero(a) or is_zero(b):
+       ~~~~~~~^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_conic_solver_v1\work\t4_poly.py", line 25, in is_zero
+    p = trim(p)
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_conic_solver_v1\work\t4_poly.py", line 13, in trim
+    p = [F(c) for c in p]
+         ~^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\fractions.py", line 281, in __new__
+    raise TypeError("argument should be a string "
+                    "or a Rational instance")
+TypeError: argument should be a string or a Rational instance

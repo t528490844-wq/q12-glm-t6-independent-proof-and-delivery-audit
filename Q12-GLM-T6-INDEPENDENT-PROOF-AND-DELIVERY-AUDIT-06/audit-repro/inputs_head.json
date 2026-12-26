@@ -1,0 +1,18 @@
+[
+  {
+    "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/12-execution-logs/T4_head_symbolic_recompute_v1/out-result.json",
+    "sha256": "6d7221c43782c27964951e13ad80604b70606f87016735961bcb2e02042aa043"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/12-execution-logs/T4_head_deepen_v6/out-result.json",
+    "sha256": "7d6f9a64705ee081f58ca4840f5c6e04a4c33ff5afbf459647c33f2c6b5ae8c4"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/11-research-scripts-and-oracles/t4_poly.py",
+    "sha256": "d473f54c788d5bf8544149a5cd2ca7b3b45d180b594d5c9bd106f63c6b393a48"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/12-execution-logs/T5_head_independent_v3/out__result.json",
+    "sha256": "0be91f85fdf5f35fac50e6156c8418e89ab5503f47ed23f833f0c7840a8c8b51"
+  }
+]

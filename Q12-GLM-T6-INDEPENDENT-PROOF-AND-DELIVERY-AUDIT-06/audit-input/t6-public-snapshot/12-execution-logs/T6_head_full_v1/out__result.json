@@ -1,0 +1,48 @@
+{
+  "schema": "t6-head-full-parameter-family/v1",
+  "pieces": {
+    "I": {
+      "expected_deg_v": 36,
+      "frozen_symbolic_deg_ok": true,
+      "frozen_constant_leading_coefficient": "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+      "interpolated_constant_term": "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+      "nonconstant_monomial_coefficients": {},
+      "interpolation_certifies_parameter_independent_nonzero_lc": true,
+      "grid_points_all_degree_exact": true,
+      "theorem": "For ALL (pu,pv,py_off) in R^3, deg_v Res_lam(C,L_corr) = 36 with the parameter-independent nonzero leading coefficient 24552223374152018104523564253184/867361737988403547205962240695953369140625"
+    },
+    "II": {
+      "expected_deg_v": 6,
+      "frozen_symbolic_deg_ok": true,
+      "frozen_constant_leading_coefficient": "23532201/3906250000000000",
+      "interpolated_constant_term": "23532201/3906250000000000",
+      "nonconstant_monomial_coefficients": {},
+      "interpolation_certifies_parameter_independent_nonzero_lc": true,
+      "grid_points_all_degree_exact": true,
+      "theorem": "For ALL (pu,pv,py_off) in R^3, deg_v Res_lam(C,L_corr) = 6 with the parameter-independent nonzero leading coefficient 23532201/3906250000000000"
+    }
+  },
+  "all_ok": true,
+  "certified_degree_bounds": {
+    "pu": 8,
+    "pv": 8,
+    "py_off": 5,
+    "interpolation_nodes": 486
+  },
+  "full_family_decidability": {
+    "statement": "HEAD geometry constants are all rational (no transcendental field). For every rational p=(px,py,pz), delta>0, the predicate near <=> d(p,Omega_HEAD) <= delta is a first-order sentence of the real closed field (R,+,-,*,<) with rational constants, hence decidable with finite termination by Tarski-Seidenberg QE/CAD.",
+    "status": "PROVEN_MATHEMATICALLY",
+    "implemented_in_T6": false
+  },
+  "minimal_remaining_proposition": {
+    "id": "UG-HEAD-01-REMAIN",
+    "statement": "Compute an explicit quantifier-free Boolean combination of polynomial sign conditions in (pu,pv,py_off,delta) equivalent to the full symbolic Sturm chain sign pattern and candidate completeness of HEAD; closed-form LC constancy is already proven here.",
+    "status": "NOT-PROVEN"
+  },
+  "frozen_inputs_sha256": {
+    "T4_head_symbolic_recompute_v1_out": "6d7221c43782c27964951e13ad80604b70606f87016735961bcb2e02042aa043",
+    "T4_head_deepen_v6_out": "7d6f9a64705ee081f58ca4840f5c6e04a4c33ff5afbf459647c33f2c6b5ae8c4",
+    "T5_head_independent_v3_out": "0be91f85fdf5f35fac50e6156c8418e89ab5503f47ed23f833f0c7840a8c8b51",
+    "t4_poly_py": "d473f54c788d5bf8544149a5cd2ca7b3b45d180b594d5c9bd106f63c6b393a48"
+  }
+}

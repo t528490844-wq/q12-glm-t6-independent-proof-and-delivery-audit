@@ -1,0 +1,28 @@
+{
+ "t5": {
+  "file_count": 168,
+  "total_bytes": 1376043,
+  "aggregate_sha256": "71f1f91190fb13d0ce5cc331aba206f48e533d4e01a38ced546ff12f02ad69e0",
+  "aggregate_ok": true,
+  "sums_line_count": 166,
+  "sums_mismatch_count": 0,
+  "unlisted_files": [
+   "19-manifest.json",
+   "20-SHA256SUMS.txt"
+  ]
+ },
+ "t4": {
+  "file_count": 364,
+  "total_bytes": 13889365,
+  "aggregate_sha256": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+  "aggregate_ok": true,
+  "sums_line_count": 363,
+  "sums_mismatch_count": 1,
+  "unlisted_files": [
+   "20-SHA256SUMS.txt"
+  ],
+  "t5_frozen_01_preserved": true
+ },
+ "t6_claim_matches_independent": true,
+ "all_ok": true
+}

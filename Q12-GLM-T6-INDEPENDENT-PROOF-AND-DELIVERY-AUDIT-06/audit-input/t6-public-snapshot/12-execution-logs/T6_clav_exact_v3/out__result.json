@@ -1,0 +1,848 @@
+{
+  "schema": "t6-clav-exact-strata-v1",
+  "all_ok": true,
+  "geometry": {
+    "A": [
+      "0",
+      "23/40",
+      "0"
+    ],
+    "d_R": [
+      "29/125",
+      "-107/1000",
+      "1/250"
+    ],
+    "d_L": [
+      "-29/125",
+      "-107/1000",
+      "1/250"
+    ],
+    "L2": "65289/1000000",
+    "r(t)": "29/500 + t/500",
+    "convexity": "strictly increasing linear radius, flat caps => Omega_R and Omega_L are convex"
+  },
+  "closed_form_theorems": {
+    "lateral": "F_lat(t) = (R-r(t))^2 + L2(s-t)^2 is strictly convex quadratic in t; t0 = [dr(R-RA)+L2 s]/(dr^2+L2); exact minimizer clamp(t0,0,1) in Q(sqrt(Q))",
+    "cap_i": "d2 = L2(s-i)^2 + max(0, R-r(i))^2; projection rho*min(1,r(i)/R)"
+  },
+  "test_battery": [
+    {
+      "label": "q0",
+      "p": [
+        "0",
+        "577/1000",
+        "107/2000"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "24921/4000000",
+            "-29/250",
+            "2293/800000"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "0",
+            "0",
+            "2293/800000"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "65289/1000000",
+            "0",
+            "2293/800000"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "24921/4000000",
+            "-29/250",
+            "2293/800000"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "0",
+            "0",
+            "2293/800000"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "65289/1000000",
+            "0",
+            "2293/800000"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "A_center",
+      "p": [
+        "0",
+        "23/40",
+        "0"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "0",
+            "0",
+            "0"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "65289/1000000",
+            "0",
+            "0"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "0",
+            "0",
+            "0"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "65289/1000000",
+            "0",
+            "0"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "right_far",
+      "p": [
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "258989/1000000",
+            "-29/250",
+            "7187/93270"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "258989/1000000",
+            "-29/250",
+            "7187/93270"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "33779/62500",
+            "-3/25",
+            "7187/93270"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "4779/62500",
+            "-3/25",
+            "13073/652890"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "258989/1000000",
+            "-29/250",
+            "13073/652890"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "4779/62500",
+            "-3/25",
+            "13073/652890"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "left_far",
+      "p": [
+        "-1/2",
+        "1/2",
+        "0"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "4779/62500",
+            "-3/25",
+            "13073/652890"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "258989/1000000",
+            "-29/250",
+            "13073/652890"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "4779/62500",
+            "-3/25",
+            "13073/652890"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "258989/1000000",
+            "-29/250",
+            "7187/93270"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "258989/1000000",
+            "-29/250",
+            "7187/93270"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "33779/62500",
+            "-3/25",
+            "7187/93270"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "above_mid",
+      "p": [
+        "0",
+        "7/10",
+        "0"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "18989/1000000",
+            "-29/250",
+            "3365/261156"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "18989/1000000",
+            "-29/250",
+            "3365/261156"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "3477/31250",
+            "-3/25",
+            "3365/261156"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "18989/1000000",
+            "-29/250",
+            "3365/261156"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "18989/1000000",
+            "-29/250",
+            "3365/261156"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "3477/31250",
+            "-3/25",
+            "3365/261156"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "below_mid",
+      "p": [
+        "0",
+        "2/5",
+        "0"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "545876629781/19030869093750",
+            "-956053/8161625",
+            "4711/186540"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "33989/1000000",
+            "-29/250",
+            "4711/186540"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "3879/62500",
+            "-3/25",
+            "4711/186540"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "545876629781/19030869093750",
+            "-956053/8161625",
+            "4711/186540"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "33989/1000000",
+            "-29/250",
+            "4711/186540"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "3879/62500",
+            "-3/25",
+            "4711/186540"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "between_cones",
+      "p": [
+        "1/10",
+        "53/100",
+        "0"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "15389/1000000",
+            "-29/250",
+            "111773/16322250"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "15389/1000000",
+            "-29/250",
+            "111773/16322250"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "29421/250000",
+            "-3/25",
+            "111773/16322250"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "462000796727/133216083656250",
+            "-960698/8161625",
+            "13/3264450"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "31393609/2611560000",
+            "0",
+            "13/3264450"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "347337769/16322250000",
+            "0",
+            "13/3264450"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "near_R_tip",
+      "p": [
+        "6/25",
+        "47/100",
+        "1/250"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "14401/200000",
+            "-29/250",
+            "5597246/145734375"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "14401/200000",
+            "-29/250",
+            "5597246/145734375"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "56597/250000",
+            "-3/25",
+            "5597246/145734375"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "917/250000",
+            "-3/25",
+            "27242/1020140625"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "4479758761/65289000000",
+            "0",
+            "27242/1020140625"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "674041/16322250000",
+            "0",
+            "27242/1020140625"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "near_L_tip",
+      "p": [
+        "-6/25",
+        "47/100",
+        "1/250"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "917/250000",
+            "-3/25",
+            "27242/1020140625"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "4479758761/65289000000",
+            "0",
+            "27242/1020140625"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "674041/16322250000",
+            "0",
+            "27242/1020140625"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "14401/200000",
+            "-29/250",
+            "5597246/145734375"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "14401/200000",
+            "-29/250",
+            "5597246/145734375"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "56597/250000",
+            "-3/25",
+            "5597246/145734375"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "front_z",
+      "p": [
+        "0",
+        "11/20",
+        "1/5"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "11673384034309/266432167312500",
+            "-948428/8161625",
+            "264029/6528900"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "43989/1000000",
+            "-29/250",
+            "264029/6528900"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "25641/250000",
+            "-3/25",
+            "264029/6528900"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "11673384034309/266432167312500",
+            "-948428/8161625",
+            "264029/6528900"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "43989/1000000",
+            "-29/250",
+            "264029/6528900"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "25641/250000",
+            "-3/25",
+            "264029/6528900"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    },
+    {
+      "label": "back_z",
+      "p": [
+        "0",
+        "11/20",
+        "-1/5"
+      ],
+      "candidates": [
+        {
+          "side": "L",
+          "stratum": "S_L",
+          "d2": [
+            "3902265601503/88810722437500",
+            "-947628/8161625",
+            "17659/435260"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^0",
+          "d2": [
+            "43989/1000000",
+            "-29/250",
+            "17659/435260"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "L",
+          "stratum": "D_L^1",
+          "d2": [
+            "26441/250000",
+            "-3/25",
+            "17659/435260"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "S_R",
+          "d2": [
+            "3902265601503/88810722437500",
+            "-947628/8161625",
+            "17659/435260"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^0",
+          "d2": [
+            "43989/1000000",
+            "-29/250",
+            "17659/435260"
+          ],
+          "occluded_by_other": true,
+          "in_other_closed": true
+        },
+        {
+          "side": "R",
+          "stratum": "D_R^1",
+          "d2": [
+            "26441/250000",
+            "-3/25",
+            "17659/435260"
+          ],
+          "occluded_by_other": false,
+          "in_other_closed": false
+        }
+      ]
+    }
+  ],
+  "frozen_inputs_sha256": {
+    "q12/regions.js": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+    "q12/ruleVersion.js": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "schema": "q12-t6-proof-certificate-index/v1",
+  "task": "Q12-P2.1-T6-FOUR-PROOF-GAPS-CLOSURE-AND-EXACTNESS-READINESS-07",
+  "certificate_count": 18,
+  "status_legend": [
+    "PROVEN",
+    "PARTIAL",
+    "CONDITIONAL",
+    "NOT-PROVEN",
+    "NOT-RUN",
+    "UNVERIFIED",
+    "BLOCKED"
+  ],
+  "certificates": [
+    {
+      "id": "T6-CERT-TORSO-01",
+      "object": "TORSO",
+      "title": "统一半代数描述与分层普查",
+      "claim": "五段 R(y)、T(x)、Omega_6/Omega_7 半代数化；w1^20=S(u1)^17, w4^10=S(u4)^9；23/13 光滑二维面片；接缝/顶点上界 46/24, 52/36",
+      "status": "PROVEN_STRUCTURAL",
+      "scope": "research",
+      "evidence_run": "T6_torso_global_v2",
+      "script": "t6_torso_global.py",
+      "sha256": {
+        "result_json_sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c",
+        "meta_json_sha256": "e044d227646e9b50bd268fa76259d2ce131b74ed5ea4662fba039b641b5072a5"
+      }
+    },
+    {
+      "id": "T6-CERT-TORSO-02",
+      "object": "TORSO",
+      "title": "KKT 法锥候选结构完备性",
+      "claim": "紧半代数集上任意极小点满足 0∈∇f+N(q,Ω)，法锥为有限活跃约束梯度线性张成并，候选有限覆盖",
+      "status": "PROVEN_STRUCTURAL",
+      "scope": "research",
+      "evidence_run": "T6_torso_global_v2",
+      "script": "t6_torso_global.py",
+      "sha256": {
+        "result_json_sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c",
+        "meta_json_sha256": "e044d227646e9b50bd268fa76259d2ce131b74ed5ea4662fba039b641b5072a5"
+      }
+    },
+    {
+      "id": "T6-CERT-TORSO-03",
+      "object": "TORSO",
+      "title": "保守 Bezout 候选上界",
+      "claim": "最大方程次数 60，单层 Bezout 57600，总孤立候选上界 11,174,400（参数无关保守上界）",
+      "status": "PROVEN_BOUND",
+      "scope": "research",
+      "evidence_run": "T6_torso_global_v2",
+      "script": "t6_torso_global.py",
+      "sha256": {
+        "result_json_sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c",
+        "meta_json_sha256": "e044d227646e9b50bd268fa76259d2ce131b74ed5ea4662fba039b641b5072a5"
+      }
+    },
+    {
+      "id": "T6-CERT-TORSO-04",
+      "object": "TORSO",
+      "title": "L1-L7 适用域审计",
+      "claim": "L1-L7 全部不等式成立，但适用域为单点 p=(7/50+1/500,1/50,0), delta=1/500, part 6，非全域 stationarity 引理",
+      "status": "PROVEN_SINGLE_POINT",
+      "scope": "research",
+      "evidence_run": "T6_torso_global_v2",
+      "script": "t6_torso_global.py",
+      "sha256": {
+        "result_json_sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c",
+        "meta_json_sha256": "e044d227646e9b50bd268fa76259d2ce131b74ed5ea4662fba039b641b5072a5"
+      }
+    },
+    {
+      "id": "T6-CERT-HEAD-01",
+      "object": "HEAD",
+      "title": "全参数族次数与首项系数常数性",
+      "claim": "486 精确有理节点插值证明：∀(pu,pv,py_off)∈R^3, Piece I deg_v=36, Piece II deg_v=6, 首项系数参数无关非零",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_head_full_v1",
+      "script": "t6_head_full_family.py",
+      "sha256": {
+        "result_json_sha256": "3d49c3731e3beab3de70cc7068e6d5ba25f234146b27077f27a7505c7418b956",
+        "meta_json_sha256": "b42f4b0dafcc9012fc1221fbdf9b1f93f960dcc228298b2dcd699df38fc69be8"
+      }
+    },
+    {
+      "id": "T6-CERT-HEAD-02",
+      "object": "HEAD",
+      "title": "RCF 可判定性",
+      "claim": "HEAD 几何常量为有理数；near 谓词为 RCF 一阶句子，Tarski-Seidenberg/CAD 可判定（T6 未实现）",
+      "status": "PROVEN_MATHEMATICALLY_NOT_IMPLEMENTED",
+      "scope": "research",
+      "evidence_run": "T6_head_full_v1",
+      "script": "t6_head_full_family.py",
+      "sha256": {
+        "result_json_sha256": "3d49c3731e3beab3de70cc7068e6d5ba25f234146b27077f27a7505c7418b956",
+        "meta_json_sha256": "b42f4b0dafcc9012fc1221fbdf9b1f93f960dcc228298b2dcd699df38fc69be8"
+      }
+    },
+    {
+      "id": "T6-CERT-CLAV-01",
+      "object": "CLAV",
+      "title": "侧面交线平面二次曲线分解",
+      "claim": "f_R-f_L=-(ξ-η)[(L2+dr²)(ξ+η)+2 ra dr]；S_R∩S_L = {x=0} ∪ {w·(d_R+d_L)=C0 L2}, C0=-232/65293",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_clav_conic_v1",
+      "script": "t6_clav_conic_decomposition.py",
+      "sha256": {
+        "result_json_sha256": "e43548591b29ffb9039cc6134fec9510449b9e6ad766164dfe7537b01dda1e1c",
+        "meta_json_sha256": "20a63035b0d6bfa63db7a4e3766c5469e78e84feca8169aeb86cfa767000989c"
+      }
+    },
+    {
+      "id": "T6-CERT-CLAV-02",
+      "object": "CLAV",
+      "title": "平面二次曲线 KKT+Sturm 精确决策",
+      "claim": "6 个 conic 分层精确决策器全部 CERTIFIED（P_deg=4, roots=2, accepted=0）",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_clav_conic_solver_v2",
+      "script": "t6_clav_conic_solver.py",
+      "sha256": {
+        "result_json_sha256": "8b64f78af67f157286205cc465cb0c410a33b66a5a8b017c4cdab6d1496bb4b6",
+        "meta_json_sha256": "3a0ce34b874c5bd6cfc2615a15377fd4dcc0d029d1743535ebf2612587c8bfac"
+      }
+    },
+    {
+      "id": "T6-CERT-CLAV-03",
+      "object": "CLAV",
+      "title": "法锥引理与横截见证（含撤回记录）",
+      "claim": "d_R·d_L=-42359/1000000<0；平行外法向只能反向（I0）；存在横截交点位于并集边界，早期全域 I0 声明已撤回",
+      "status": "PROVEN_WITH_RETRACTION",
+      "scope": "research",
+      "evidence_run": "T6_clav_boundary_theorem_v6",
+      "script": "t6_clav_boundary_theorem.py",
+      "sha256": {
+        "result_json_sha256": "452534a6971c424d9e51852ba793f74c2c632a106715e512569a6a4244743b86",
+        "meta_json_sha256": "fbf076561f81861e27ec98c17e5a313a56d896f8f926fb68aeeaa09d78604f02"
+      }
+    },
+    {
+      "id": "T6-CERT-CLAV-04",
+      "object": "CLAV",
+      "title": "并集投影定理与 Γ 6 候选",
+      "claim": "dist(p,Ω_R∪Ω_L)=min_s dist(p,Ω_s)；q*∈∂Ω_s\\int(Ω_other)；候选仅 6 个闭式面片；精确等号 d²∈Q(√Q)",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_clav_gamma_complete_v11",
+      "script": "t6_clav_gamma_complete.py",
+      "sha256": {
+        "result_json_sha256": "58f6c1b2e0c9d6c698a96d366fea23c19780919f3e28903ce6afb6b13cc4a05e",
+        "meta_json_sha256": "fdf159521fb7a9b8a6f57c81909a3960825ae4332dae598c19c2b248da1405c1"
+      }
+    },
+    {
+      "id": "T6-CERT-CLAV-05",
+      "object": "CLAV",
+      "title": "遮挡剔除与精确等号交叉验证",
+      "claim": "14 组参数全部通过；独立多根式 Alg 网格 272 点零违例；遮挡过滤全部认证；精确等号 ON_DELTA 判定成立",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_clav_gamma_complete_v11",
+      "script": "t6_clav_gamma_complete.py",
+      "sha256": {
+        "result_json_sha256": "58f6c1b2e0c9d6c698a96d366fea23c19780919f3e28903ce6afb6b13cc4a05e",
+        "meta_json_sha256": "fdf159521fb7a9b8a6f57c81909a3960825ae4332dae598c19c2b248da1405c1"
+      }
+    },
+    {
+      "id": "T6-CERT-HAND-01",
+      "object": "HAND_L/R",
+      "title": "掌心超越域",
+      "claim": "c,sin 超越（Lindemann-Weierstrass）；K=Q(c), trdeg=1；palm 二次型代数于 Q(c)；det=1/(rx²rz²)=62500000000/14161",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_hand_lr_exact_v6",
+      "script": "t6_hand_lr_exact.py",
+      "sha256": {
+        "result_json_sha256": "25fd5b3070b191fbb7ff8bc2f921f0d349efb1f8ec951a4720ef3979b1ebf1c0",
+        "meta_json_sha256": "1ac6cd4ebea3eaa7c5e6eaf6b34dac484817d17886e830225fb979c8ce26e25b"
+      }
+    },
+    {
+      "id": "T6-CERT-HAND-02",
+      "object": "HAND_L/R",
+      "title": "左右手分别审计与非凸见证",
+      "claim": "HAND_L 与 HAND_R 各 11 子原语；每手 10/10 胶囊非凸精确有理见证（合计 20/20）",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_hand_lr_exact_v6",
+      "script": "t6_hand_lr_exact.py",
+      "sha256": {
+        "result_json_sha256": "25fd5b3070b191fbb7ff8bc2f921f0d349efb1f8ec951a4720ef3979b1ebf1c0",
+        "meta_json_sha256": "1ac6cd4ebea3eaa7c5e6eaf6b34dac484817d17886e830225fb979c8ce26e25b"
+      }
+    },
+    {
+      "id": "T6-CERT-HAND-03",
+      "object": "HAND_L/R",
+      "title": "显式镜像等距",
+      "claim": "x→-x 镜像等距显式验证（非默认假设）",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_hand_lr_exact_v6",
+      "script": "t6_hand_lr_exact.py",
+      "sha256": {
+        "result_json_sha256": "25fd5b3070b191fbb7ff8bc2f921f0d349efb1f8ec951a4720ef3979b1ebf1c0",
+        "meta_json_sha256": "1ac6cd4ebea3eaa7c5e6eaf6b34dac484817d17886e830225fb979c8ce26e25b"
+      }
+    },
+    {
+      "id": "T6-CERT-HAND-04",
+      "object": "HAND_L/R",
+      "title": "路径 B binary64 语义冲突最小复现",
+      "claim": "c2²+s2²-1≠0；HAND_L 与 HAND_R 各有一个精确 membership=true 而 binary64=false 的见证；路径 B CONDITIONAL",
+      "status": "PROVEN_SEMANTIC_CONFLICT; PATH_B CONDITIONAL",
+      "scope": "research",
+      "evidence_run": "T6_hand_lr_exact_v6",
+      "script": "t6_hand_lr_exact.py",
+      "sha256": {
+        "result_json_sha256": "25fd5b3070b191fbb7ff8bc2f921f0d349efb1f8ec951a4720ef3979b1ebf1c0",
+        "meta_json_sha256": "1ac6cd4ebea3eaa7c5e6eaf6b34dac484817d17886e830225fb979c8ce26e25b"
+      }
+    },
+    {
+      "id": "T6-CERT-CROSS-01",
+      "object": "18 部件",
+      "title": "18 部件精确性状态矩阵",
+      "claim": "14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)；L4/L5 未提升",
+      "status": "PARTIAL_OVERALL",
+      "scope": "research",
+      "evidence_run": "T6_cross_18_v2",
+      "script": "t6_cross_18_parts.py",
+      "sha256": {
+        "result_json_sha256": "e7685222faee432e103d520c29eb45a3a29cb0765fa83e6d757f8eed242cf9e1",
+        "meta_json_sha256": "7182a5336b93dc49ab3b1ca34bc21dc461523d6e5c42c6fd19deedb0a3f91303"
+      }
+    },
+    {
+      "id": "T6-CERT-CROSS-02",
+      "object": "WRIST_L(14)/FOREARM_L(12)",
+      "title": "历史重叠精确确认",
+      "claim": "15 个精确有理重叠见证点；首个见证 (-51/200,41/500,-3/50)",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_cross_18_v2",
+      "script": "t6_cross_18_parts.py",
+      "sha256": {
+        "result_json_sha256": "e7685222faee432e103d520c29eb45a3a29cb0765fa83e6d757f8eed242cf9e1",
+        "meta_json_sha256": "7182a5336b93dc49ab3b1ca34bc21dc461523d6e5c42c6fd19deedb0a3f91303"
+      }
+    },
+    {
+      "id": "T6-CERT-CROSS-03",
+      "object": "TORSO_SHELL(6)/TORSO_INNER(7)",
+      "title": "互斥证书",
+      "claim": "gap=7/100 R(y)>0，MUTEX_MASK=0x60 覆盖 6/7",
+      "status": "PROVEN",
+      "scope": "research",
+      "evidence_run": "T6_cross_18_v2",
+      "script": "t6_cross_18_parts.py",
+      "sha256": {
+        "result_json_sha256": "e7685222faee432e103d520c29eb45a3a29cb0765fa83e6d757f8eed242cf9e1",
+        "meta_json_sha256": "7182a5336b93dc49ab3b1ca34bc21dc461523d6e5c42c6fd19deedb0a3f91303"
+      }
+    }
+  ],
+  "unresolved_certificates": [
+    {
+      "id": "T6-CERT-TORSO-05",
+      "object": "TORSO",
+      "title": "可执行全域精确候选枚举与最小值等价",
+      "status": "NOT-PROVEN"
+    },
+    {
+      "id": "T6-CERT-HEAD-03",
+      "object": "HEAD",
+      "title": "显式符号 Sturm QF 布尔条件 UG-HEAD-01-REMAIN",
+      "status": "NOT-PROVEN"
+    },
+    {
+      "id": "T6-CERT-HAND-05",
+      "object": "HAND_L/R",
+      "title": "palm-胶囊交线与路径 B 候选完备性",
+      "status": "NOT-PROVEN"
+    },
+    {
+      "id": "T6-CERT-CROSS-04",
+      "object": "18 部件组合",
+      "title": "跨部件组合精确性（含 6,7,16,17）",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "T6-CERT-L4L5",
+      "object": "216 义务",
+      "title": "L4 正式测试 / L5 生产软件证书",
+      "status": "NOT-RUN"
+    }
+  ],
+  "all_ok": true
+}

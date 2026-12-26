@@ -1,0 +1,384 @@
+{
+  "clav": {
+    "published_test_count": 14,
+    "exact_d2_match_count_R": 14,
+    "exact_d2_match_count_L": 14,
+    "all_d2_match": true,
+    "winning_side_all_ok": true,
+    "winning_stratum_all_ok": true,
+    "decision_all_ok": true,
+    "rows": [
+      {
+        "label": "q0",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "0",
+          "terms": {}
+        },
+        "independent_d2_L": {
+          "c0": "0",
+          "terms": {}
+        }
+      },
+      {
+        "label": "A_center",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "0",
+          "terms": {}
+        },
+        "independent_d2_L": {
+          "c0": "0",
+          "terms": {}
+        }
+      },
+      {
+        "label": "right_far",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "4779/62500",
+          "terms": {
+            "8535230970": "-1/5440750"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "258989/1000000",
+          "terms": {
+            "670331490": "-29/23317500"
+          }
+        }
+      },
+      {
+        "label": "left_far",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "258989/1000000",
+          "terms": {
+            "670331490": "-29/23317500"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "4779/62500",
+          "terms": {
+            "8535230970": "-1/5440750"
+          }
+        }
+      },
+      {
+        "label": "above_mid",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "18989/1000000",
+          "terms": {
+            "219697485": "-29/32644500"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "18989/1000000",
+          "terms": {
+            "219697485": "-29/32644500"
+          }
+        }
+      },
+      {
+        "label": "below_mid",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "545876629781/19030869093750",
+          "terms": {
+            "219697485": "-956053/761234763750"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "545876629781/19030869093750",
+          "terms": {
+            "219697485": "-956053/761234763750"
+          }
+        }
+      },
+      {
+        "label": "between_cones",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "0",
+          "terms": {}
+        },
+        "independent_d2_L": {
+          "c0": "15389/1000000",
+          "terms": {
+            "72975473970": "-29/816112500"
+          }
+        }
+      },
+      {
+        "label": "near_R_tip",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "674041/16322250000",
+          "terms": {}
+        },
+        "independent_d2_L": {
+          "c0": "14401/200000",
+          "terms": {
+            "52205513442": "-29/291468750"
+          }
+        }
+      },
+      {
+        "label": "near_L_tip",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "14401/200000",
+          "terms": {
+            "52205513442": "-29/291468750"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "674041/16322250000",
+          "terms": {}
+        }
+      },
+      {
+        "label": "front_z",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "11673384034309/266432167312500",
+          "terms": {
+            "17238189381": "-474214/2664321673125"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "11673384034309/266432167312500",
+          "terms": {
+            "17238189381": "-474214/2664321673125"
+          }
+        }
+      },
+      {
+        "label": "back_z",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "3902265601503/88810722437500",
+          "terms": {
+            "1921564085": "-473814/888107224375"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "3902265601503/88810722437500",
+          "terms": {
+            "1921564085": "-473814/888107224375"
+          }
+        }
+      },
+      {
+        "label": "axis_R",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "0",
+          "terms": {}
+        },
+        "independent_d2_L": {
+          "c0": "15749/800000",
+          "terms": {
+            "748538385": "-841/2040281250"
+          }
+        }
+      },
+      {
+        "label": "axis_L",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "25657/640000",
+          "terms": {
+            "748538385": "-841/1360187500"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "0",
+          "terms": {}
+        }
+      },
+      {
+        "label": "outside_R_radial",
+        "match_d2_R": true,
+        "match_d2_L": true,
+        "winning_side_ok": true,
+        "winning_stratum_ok": true,
+        "decision_ok": true,
+        "independent_d2_R": {
+          "c0": "54089/4000000",
+          "terms": {
+            "748538385": "-1/2720375"
+          }
+        },
+        "independent_d2_L": {
+          "c0": "84869/800000",
+          "terms": {
+            "748538385": "-261/340046875"
+          }
+        }
+      }
+    ],
+    "factorization_direct_match_grid9x9x9": true,
+    "all_ok": true
+  },
+  "head": {
+    "Piece_I": {
+      "expected_degree": 36,
+      "degrees": [
+        36,
+        36,
+        36,
+        36,
+        36
+      ],
+      "all_degree_expected": true,
+      "leading_coefficients": [
+        "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+        "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+        "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+        "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+        "24552223374152018104523564253184/867361737988403547205962240695953369140625"
+      ],
+      "leading_coeffs_identical": true,
+      "independent_leading_coefficient": "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+      "published_constant_leading_coefficient": "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+      "matches_published_constant": true,
+      "all_ok": true
+    },
+    "Piece_II": {
+      "expected_degree": 6,
+      "degrees": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "all_degree_expected": true,
+      "leading_coefficients": [
+        "23532201/3906250000000000",
+        "23532201/3906250000000000",
+        "23532201/3906250000000000",
+        "23532201/3906250000000000",
+        "23532201/3906250000000000"
+      ],
+      "leading_coeffs_identical": true,
+      "independent_leading_coefficient": "23532201/3906250000000000",
+      "published_constant_leading_coefficient": "23532201/3906250000000000",
+      "matches_published_constant": true,
+      "all_ok": true
+    }
+  },
+  "hand": {
+    "c2_matches": true,
+    "s2_matches": true,
+    "delta64_matches": true,
+    "delta64": "56437094652196033/1298074214633706907132624082305024",
+    "conflict_checks": [
+      {
+        "key": "conflict_witness_HAND_L",
+        "s": -1,
+        "independent_E_minus_1_decimal": "-3.048177164989047192367332079593749862136249673043653562234",
+        "exact_inside_decimal": true,
+        "binary64_E_minus_1_positive": true,
+        "published_exact_membership": true,
+        "published_binary64_membership": false
+      },
+      {
+        "key": "conflict_witness_HAND_R",
+        "s": 1,
+        "independent_E_minus_1_decimal": "-3.048177164989047192367332079593749862136249673043653562234",
+        "exact_inside_decimal": true,
+        "binary64_E_minus_1_positive": true,
+        "published_exact_membership": true,
+        "published_binary64_membership": false
+      }
+    ],
+    "all_conflicts_confirmed": true,
+    "separate_hand_audit_counts": [
+      [
+        "HAND_L_16",
+        11,
+        10
+      ],
+      [
+        "HAND_R_17",
+        11,
+        10
+      ]
+    ]
+  },
+  "torso": {
+    "case_count": 15,
+    "cmp_distribution": {
+      "-1": 2,
+      "0": 3,
+      "1": 10
+    },
+    "all_covered": true,
+    "stratum_counts": {
+      "Omega_6_2D_smooth_pieces": 23,
+      "Omega_7_2D_smooth_pieces": 13,
+      "Omega_6_1D_seams_upper_bound": 46,
+      "Omega_7_1D_seams_upper_bound": 24,
+      "Omega_6_0D_vertices_upper_bound": 52,
+      "Omega_7_0D_vertices_upper_bound": 36
+    },
+    "explicit_bound": 11174400,
+    "L1_to_L7_all_hold": true,
+    "L1_to_L7_applicability": "SINGLE POINT p=(7/50+1/500,1/50,0), delta=1/500, part 6; NOT a general stationarity lemma"
+  }
+}

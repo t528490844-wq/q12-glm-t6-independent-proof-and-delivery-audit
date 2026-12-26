@@ -1,0 +1,27 @@
+﻿evidence_id,conclusion_or_item,file,bytes,sha256,grade
+EV-01,"243 files / 5,366,350 bytes; excl two manifests 241 / 5,292,804; diff 73,546 = 43,746 + 29,800",01-T6-DELIVERY-INTEGRITY-AUDIT.md,7021,c8c5555f0afb2c95cf241fcd228d92a20da0e52429ae27bd417a9f9844acc3cc,A
+EV-02,243-row hash recheck: 241 OK + 2 self-referential; hard_issue_count=0,02-T6-FILE-HASH-RECHECK.csv,66832,96ed9f5fbec9f16ba38249754aab0856954a0d77891c455a5c0b3aa9cefc4592,A
+EV-03,"issue list: 34 benign empty log streams, no hard issues",03-T6-MISSING-EXTRA-AND-MISMATCH-REPORT.csv,5555,6fb678b92570100247aa56be0305093bedbe62f40bf89df285908864e2912b9c,A
+EV-04,TORSO PARTIAL: structure/bound/L1-L7 confirmed; executable enumerator NOT PROVEN; 15/15 coverage hardcoded,04-TORSO-INDEPENDENT-PROOF-AUDIT.md,5032,b914e9ca6171cb2fc80e9c7edd8ee001c3d6d12f478a25da32840ecbe3a7e3a5,B/A
+EV-05,HEAD PARTIAL: deg 36/6 and constant LC independently reproduced (closed form); Sturm QF NOT PROVEN,05-HEAD-INDEPENDENT-PROOF-AUDIT.md,6232,8cf2440aed7f62090875cc95210709a44e40fbdaf5d97df89ad3933114f076a0,A/B
+EV-06,"CLAV PROVEN (research): 14/14 d2, strata, decisions; factorization 729 grid; v2 retraction valid",06-CLAV-INDEPENDENT-PROOF-AUDIT.md,6468,73f72b9983f146145bb0b6460b20c515ac27e9e9c17b1f3ce92b9ccd3582f0f8,A/B
+EV-07,"HAND CONDITIONAL: transcendental field, 20/20 nonconvex, mirror, delta64, conflict witnesses",07-HAND-INDEPENDENT-PROOF-AUDIT.md,4599,c764013f5d377d33c202f294985e709150085a08b88eb56fab9810bb6eaf41d8,A
+EV-08,18-part recount: md 13/3/2 vs result json 14/2/2; part 1 conflict,08-18-PART-STATUS-RECOUNT.csv,813,b9e7e70f7a26bc8eda186c91c19672a81c197c8119e49205f371a4aea51bc120,E
+EV-09,count discrepancy = real counting error; correct 13/3/2; script line 303 hardcodes PROVEN,09-18-PART-STATUS-COUNT-DISCREPANCY.md,4249,a0a92bb7b5a9cc8d42bae0a3d63b291a0e88dcd5cd93ae56419525c6bb7068e4,E
+EV-10,"cross-18: 15 overlap witnesses, mask 0x60, 6/7 disjoint, 11 junctions, composition PARTIAL",10-18-PART-COMPOSITION-EXACTNESS-AUDIT.md,3481,eb90a795d09734b5c30d2c748bd6f3659dedb1541be5654632ec5babe54cb060,A
+EV-11,"216 matrix: 216 unique IDs, L1 216/L2 60/L3 216/L4 0/L5 0, all NOT-PROVEN/NOT-RUN",11-216-OBLIGATION-INDEPENDENT-RECHECK.csv,19168,8faadffe356efb4a9892f494e7a9aa47781a1afdc84a7e0e868398d614091c75,A
+EV-12,14 gates match T6; G-P2F-PROOF=NOT PASS; G2_authorized=false,12-14-GATE-INDEPENDENT-RECHECK.md,4851,ebd459987f8e86cbf190e34f823a37058b290f7c8d44eff145cd64c732bd59df,A
+EV-13,run log: 34 runs (24 failed + 9 final + 1 retracted); README claims 35,13-35-RUN-LOG-INTEGRITY-AUDIT.csv,11416,28539c86c64af36770a4878bbaa4da52fd66b28d1cfa7e9c207a6cf6670ef666,E/A
+EV-14,"final 9 runs: exit 0, runner_all_ok, result all_ok, script sha match; README 35 error",14-9-FINAL-RUNS-INDEPENDENT-RECHECK.md,5375,0dd86012842d480c22d0858b3bc0ec9acb963bc82ff3e5249eb2f13961144506,A/E
+EV-15,reproduction: 6/9 reproduced exactly; 3/9 blocked by missing t4_poly,15-RESEARCH-SCRIPT-REPRODUCTION-LOG.md,4181,4cc4d0f1024ff3cc30a91c91d5ad04cef7a750cae6af76e867c178066ebc26f9,A/B
+EV-16,"T4/T5 baseline: T5 168/1,376,043/71f1f911, 166/166; T4 364/13,889,365/2cf122d1; T5-FROZEN-01 preserved",16-T4-T5-FROZEN-BASELINE-AUDIT.md,3976,b7473201b7ad8b6170d3fe3717c76fd29afecfa9ebb09c082e30a8f22514a1b8,A
+EV-17,T5 166-item hash recheck all OK,17-T5-166-ITEM-HASH-RECHECK.csv,32298,1741dee52bbe0011f3a567d84414193b9e2a6dd2dc062e9cfe8c36729a5aad69,A
+EV-18,independent math checks raw output (TORSO/HEAD/CLAV/HAND),audit-runs/math-checks.json,10232,5675e68ae35c164b23c13bd99ee4e526f1d53fb80718416ef113363af0a0edd4,A
+EV-19,cross-18 independent witness verification raw output,audit-runs/cross18-independent.json,2314,dc65b23596ba540b695cdaba8126985b45abce12b42133f9c40270cf15eb24dd,A
+EV-20,baseline audit raw output,audit-runs/baseline-audit.json,3631,81d6e5f64b430d9cfd9251c7ca2dec2bc99319e7cf057946990c08f890a7f641,A
+EV-21,reproduction log raw output,audit-runs/repro-log.json,9895,dc00b5a46389ee24ccc872dd337b8f40724852f6256dca14c8ad0894d095d86e,A/B
+EV-22,integrity summary raw output,audit-runs/integrity-summary.json,130996,e36cfd65c6612218d4e9799af30a4e5ee647e299691177fb50cd4491751ba5c6,A
+EV-23,216 matrix recheck raw output,audit-runs/matrix-recheck.json,112544,81d29f4e98b1fb3ac51795e6e07160a0ddfc5e5a2ca679195fce0290e6eec277,A
+EV-24,18-part recount raw output,audit-runs/18part-recount.json,6025,670681ece02e1c445b37497f15f320b16e737d13bc28523bca5e9026a5bf0047,E
+EV-25,run log audit raw output,audit-runs/runlog-audit.json,30390,148a78c198e28445dc2d2c8ab5e1ae9b73e331570f0780c75afcb1699f3a6edd,A
+EV-26,fetch log raw output,audit-input/fetch-log.json,124781,4c8c64228cee9259b02d38d676bfa9cee4a1596a8887eec49e3716e6cabc7ad5,A

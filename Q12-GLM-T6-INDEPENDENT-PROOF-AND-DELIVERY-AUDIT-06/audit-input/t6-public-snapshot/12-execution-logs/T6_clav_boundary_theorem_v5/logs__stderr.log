@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_boundary_theorem_v5\work\t6_clav_boundary_theorem.py", line 184, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_boundary_theorem_v5\work\t6_clav_boundary_theorem.py", line 119, in main
+    cr = CE.cross(nR, nL)
+         ^^^^^^^^
+AttributeError: module 't6_clav_exact' has no attribute 'cross'

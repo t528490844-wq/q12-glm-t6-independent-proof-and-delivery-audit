@@ -1,0 +1,85 @@
+{
+  "schema": "glm-t6-audit-baseline/v1",
+  "t5": {
+    "dir": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-P2.1-Fourth-Round-Evidence-Verification-And-Proof-Closure",
+    "file_count": 168,
+    "total_bytes": 1376043,
+    "aggregate_sha256": "71f1f91190fb13d0ce5cc331aba206f48e533d4e01a38ced546ff12f02ad69e0",
+    "expected_file_count": 168,
+    "expected_total_bytes": 1376043,
+    "expected_aggregate": "71f1f91190fb13d0ce5cc331aba206f48e533d4e01a38ced546ff12f02ad69e0",
+    "count_ok": true,
+    "bytes_ok": true,
+    "aggregate_ok": true,
+    "sums_line_count": 166,
+    "sums_mismatch_count": 0,
+    "sums_mismatches": [],
+    "unlisted_files": [
+      "19-manifest.json",
+      "20-SHA256SUMS.txt"
+    ],
+    "manifest_file_count": 166,
+    "manifest_total_bytes": 1325234,
+    "manifest_says_t4_file_count": 364,
+    "manifest_says_t4_total_bytes": 13889365,
+    "manifest_says_t4_aggregate": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+    "manifest_finding": {
+      "code": "T5-FROZEN-01",
+      "status": "DEFECT_RECORDED_NOT_MODIFIED",
+      "detail": "Frozen 364-file package has a self-referential audit-result drift on 14-automated-consistency-audit.json: on-disk final audit run is 22/22 all_ok=true, while 19-manifest.json, 20-SHA256SUMS.txt and text-mirror/14-automated-consistency-audit.json.txt record the prior 20/22 iteration snapshot (2 self-referential mismatches). Frozen package is immutable; repaired in T5 new output directory.",
+      "affected_file": "14-automated-consistency-audit.json",
+      "on_disk_sha256": "1ce622d8a27b3d9ff23a5b2a7c2c8d833a6360af941634c2f2091ee2505e1532",
+      "recorded_sha256": null
+    },
+    "gate_conclusion": {
+      "G-P2F-PROOF": "NOT PASS",
+      "recommend_pass": false,
+      "G2_authorized": false
+    }
+  },
+  "t4": {
+    "dir": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-P2.1-Fourth-Round-Proof-Closure",
+    "file_count": 364,
+    "total_bytes": 13889365,
+    "aggregate_sha256": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+    "expected_file_count": 364,
+    "expected_total_bytes": 13889365,
+    "expected_aggregate": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+    "count_ok": true,
+    "bytes_ok": true,
+    "aggregate_ok": true,
+    "sums_line_count": 363,
+    "sums_mismatch_count": 1,
+    "sums_mismatches": [
+      {
+        "path": "14-automated-consistency-audit.json",
+        "listed": "02b11e6be21429cb8af2c428b1ab7b9bd621e152a1778ced1159b3b268b97bf3",
+        "actual": "1ce622d8a27b3d9ff23a5b2a7c2c8d833a6360af941634c2f2091ee2505e1532"
+      }
+    ],
+    "unlisted_files": [
+      "20-SHA256SUMS.txt"
+    ],
+    "manifest_file_count": null,
+    "t5_frozen_01_preserved": true
+  },
+  "t6_self_reported_baseline": {
+    "t5_file_count": 168,
+    "t5_total_bytes": 1376043,
+    "t5_aggregate": "71f1f91190fb13d0ce5cc331aba206f48e533d4e01a38ced546ff12f02ad69e0",
+    "t4_aggregate": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+    "t4_snapshot_sha256sums_lines": 363,
+    "t4_snapshot_mismatches": [
+      {
+        "path": "14-automated-consistency-audit.json",
+        "listed": "02b11e6be21429cb8af2c428b1ab7b9bd621e152a1778ced1159b3b268b97bf3",
+        "actual": "1ce622d8a27b3d9ff23a5b2a7c2c8d833a6360af941634c2f2091ee2505e1532"
+      }
+    ],
+    "t4_known_defect": "T5-FROZEN-01: 14-automated-consistency-audit.json self-referential drift recorded, not modified",
+    "t5_sha256sums_lines": 166,
+    "t5_sha256sums_mismatches": [],
+    "t6_claim_matches_independent": true
+  },
+  "all_ok": true
+}

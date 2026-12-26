@@ -1,0 +1,290 @@
+{
+ "clav": {
+  "published_test_count": 14,
+  "exact_d2_match_count_R": 14,
+  "exact_d2_match_count_L": 14,
+  "all_d2_match": true,
+  "winning_side_all_ok": true,
+  "winning_stratum_all_ok": true,
+  "decision_all_ok": true,
+  "rows": [
+   {
+    "label": "q0",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "0",
+     "terms": {}
+    },
+    "independent_d2_L": {
+     "c0": "0",
+     "terms": {}
+    }
+   },
+   {
+    "label": "A_center",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "0",
+     "terms": {}
+    },
+    "independent_d2_L": {
+     "c0": "0",
+     "terms": {}
+    }
+   },
+   {
+    "label": "right_far",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "4779/62500",
+     "terms": {
+      "8535230970": "-1/5440750"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "258989/1000000",
+     "terms": {
+      "670331490": "-29/23317500"
+     }
+    }
+   },
+   {
+    "label": "left_far",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "258989/1000000",
+     "terms": {
+      "670331490": "-29/23317500"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "4779/62500",
+     "terms": {
+      "8535230970": "-1/5440750"
+     }
+    }
+   },
+   {
+    "label": "above_mid",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "18989/1000000",
+     "terms": {
+      "219697485": "-29/32644500"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "18989/1000000",
+     "terms": {
+      "219697485": "-29/32644500"
+     }
+    }
+   },
+   {
+    "label": "below_mid",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "545876629781/19030869093750",
+     "terms": {
+      "219697485": "-956053/761234763750"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "545876629781/19030869093750",
+     "terms": {
+      "219697485": "-956053/761234763750"
+     }
+    }
+   },
+   {
+    "label": "between_cones",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "0",
+     "terms": {}
+    },
+    "independent_d2_L": {
+     "c0": "15389/1000000",
+     "terms": {
+      "72975473970": "-29/816112500"
+     }
+    }
+   },
+   {
+    "label": "near_R_tip",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "674041/16322250000",
+     "terms": {}
+    },
+    "independent_d2_L": {
+     "c0": "14401/200000",
+     "terms": {
+      "52205513442": "-29/291468750"
+     }
+    }
+   },
+   {
+    "label": "near_L_tip",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "14401/200000",
+     "terms": {
+      "52205513442": "-29/291468750"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "674041/16322250000",
+     "terms": {}
+    }
+   },
+   {
+    "label": "front_z",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "11673384034309/266432167312500",
+     "terms": {
+      "17238189381": "-474214/2664321673125"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "11673384034309/266432167312500",
+     "terms": {
+      "17238189381": "-474214/2664321673125"
+     }
+    }
+   },
+   {
+    "label": "back_z",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "3902265601503/88810722437500",
+     "terms": {
+      "1921564085": "-473814/888107224375"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "3902265601503/88810722437500",
+     "terms": {
+      "1921564085": "-473814/888107224375"
+     }
+    }
+   },
+   {
+    "label": "axis_R",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "0",
+     "terms": {}
+    },
+    "independent_d2_L": {
+     "c0": "15749/800000",
+     "terms": {
+      "748538385": "-841/2040281250"
+     }
+    }
+   },
+   {
+    "label": "axis_L",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "25657/640000",
+     "terms": {
+      "748538385": "-841/1360187500"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "0",
+     "terms": {}
+    }
+   },
+   {
+    "label": "outside_R_radial",
+    "match_d2_R": true,
+    "match_d2_L": true,
+    "winning_side_ok": true,
+    "winning_stratum_ok": true,
+    "decision_ok": true,
+    "independent_d2_R": {
+     "c0": "54089/4000000",
+     "terms": {
+      "748538385": "-1/2720375"
+     }
+    },
+    "independent_d2_L": {
+     "c0": "84869/800000",
+     "terms": {
+      "748538385": "-261/340046875"
+     }
+    }
+   }
+  ],
+  "factorization_direct_match_grid9x9x9": true,
+  "all_ok": true
+ },
+ "head": {
+  "Piece_I": {
+   "expected_degree": 36,
+   "degrees": [
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "all_degree_expected": true,
+   "leading_coefficients": [
+    "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+    "24552223374152018104523564253184/86

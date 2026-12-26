@@ -1,0 +1,22 @@
+[
+  {
+    "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/regions.js",
+    "sha256": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/ruleVersion.js",
+    "sha256": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/12-execution-logs/T5_torso_15cases_v2/out__result.json",
+    "sha256": "b6aab2a4de75a6150cf7b6cf4bc8a37b1c3c8e303e847ee590946b0ef7614e9c"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/11-research-scripts-and-oracles/torso_knot_tie_exact.py",
+    "sha256": "1445d5875b9e3d9927a433fddc7861f704883e136f41c1ac5eb778efe5eb6e6d"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/19-manifest.json",
+    "sha256": "b16c5ff769ab85b0c294dcb6ef983b28aba06fe3e78908e28ba3a20aaf8f7d9d"
+  }
+]

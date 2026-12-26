@@ -1,0 +1,459 @@
+{
+  "schema": "q12-t6-automated-consistency-audit/v1",
+  "check_count": 110,
+  "passed": 110,
+  "all_ok": true,
+  "excluded_self_referential_files": [
+    "14-automated-consistency-audit.json",
+    "SHA256SUMS.txt",
+    "manifest.json"
+  ],
+  "gate_conclusion": {
+    "G-P2F-PROOF": "NOT PASS",
+    "recommend_pass": false,
+    "G2_authorized": false
+  },
+  "checks": [
+    {
+      "name": "mirror:14-automated-consistency-audit.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:CLAV-GAMMA-EXACT-CANDIDATE-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:COUNTEREXAMPLE-AND-DEGENERACY-MATRIX.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:EXECUTION-AND-FAILURE-LOG.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:G-P2F-PROOF-GATE-REASSESSMENT.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:HAND-LR-PALM-TRANSCENDENTAL-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:HEAD-FULL-PARAMETER-FAMILY-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:INDEPENDENT-REPRODUCTION-REPORT.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:OWNER-DECISION-AND-AUTHORIZATION-BOUNDARY.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:PROOF-CERTIFICATE-INDEX.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:PROOF-OBLIGATION-MATRIX-216.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:README.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:TORSO-GLOBAL-CANDIDATE-COMPLETENESS-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:UNIFIED-EXACT-ALGORITHM-SPECIFICATION.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:UNRESOLVED-PROOF-GAPS.md",
+      "ok": true
+    },
+    {
+      "name": "mirror:01-frozen-baseline/baseline-recheck.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:01-frozen-baseline/t5-baseline-verification.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/build_t6_package.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/inputs_clav.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/inputs_head.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/inputs_torso.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/isolation_runner.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_clav_boundary_theorem.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_clav_conic_decomposition.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_clav_conic_solver.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_clav_exact.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_clav_gamma_complete.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_cross_18_parts.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_hand_lr_exact.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_head_full_family.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:11-research-scripts-and-oracles/t6_torso_global.py",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/EXECUTION-SUMMARY.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v2/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v2/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v3/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v4/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v5/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v6/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_boundary_theorem_v6/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_conic_solver_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_conic_solver_v2/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_conic_solver_v2/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_conic_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_conic_v1/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_exact_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_exact_v2/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_exact_v2/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_exact_v3/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_exact_v3/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v10/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v10/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v11/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v11/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v2/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v2/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v3/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v4/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v4/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v5/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v6/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v7/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v7/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v8/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v8/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v9/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_clav_gamma_complete_v9/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_cross_18_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_cross_18_v1/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_cross_18_v2/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_cross_18_v2/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_hand_lr_exact_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_hand_lr_exact_v2/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_hand_lr_exact_v3/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_hand_lr_exact_v4/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_hand_lr_exact_v5/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_hand_lr_exact_v6/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_hand_lr_exact_v6/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_head_full_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_head_full_v1/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_torso_global_v1/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_torso_global_v1/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_torso_global_v2/meta.json",
+      "ok": true
+    },
+    {
+      "name": "mirror:12-execution-logs/T6_torso_global_v2/out__result.json",
+      "ok": true
+    },
+    {
+      "name": "mirror_no_orphan",
+      "ok": true,
+      "orphans": []
+    },
+    {
+      "name": "required:README.md",
+      "ok": true
+    },
+    {
+      "name": "required:TORSO-GLOBAL-CANDIDATE-COMPLETENESS-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "required:HEAD-FULL-PARAMETER-FAMILY-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "required:CLAV-GAMMA-EXACT-CANDIDATE-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "required:HAND-LR-PALM-TRANSCENDENTAL-PROOF.md",
+      "ok": true
+    },
+    {
+      "name": "required:18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "ok": true
+    },
+    {
+      "name": "required:UNIFIED-EXACT-ALGORITHM-SPECIFICATION.md",
+      "ok": true
+    },
+    {
+      "name": "required:PROOF-OBLIGATION-MATRIX-216.json",
+      "ok": true
+    },
+    {
+      "name": "required:COUNTEREXAMPLE-AND-DEGENERACY-MATRIX.json",
+      "ok": true
+    },
+    {
+      "name": "required:PROOF-CERTIFICATE-INDEX.json",
+      "ok": true
+    },
+    {
+      "name": "required:INDEPENDENT-REPRODUCTION-REPORT.md",
+      "ok": true
+    },
+    {
+      "name": "required:EXECUTION-AND-FAILURE-LOG.md",
+      "ok": true
+    },
+    {
+      "name": "required:OWNER-DECISION-AND-AUTHORIZATION-BOUNDARY.md",
+      "ok": true
+    },
+    {
+      "name": "required:UNRESOLVED-PROOF-GAPS.md",
+      "ok": true
+    },
+    {
+      "name": "required:G-P2F-PROOF-GATE-REASSESSMENT.md",
+      "ok": true
+    },
+    {
+      "name": "all_9_final_runs_ok",
+      "ok": true
+    },
+    {
+      "name": "matrix_216_count",
+      "ok": true
+    },
+    {
+      "name": "matrix_counts_unchanged",
+      "ok": true
+    },
+    {
+      "name": "matrix_no_L4_L5_upgrade",
+      "ok": true
+    },
+    {
+      "name": "counterexample_matrix_present",
+      "ok": true
+    },
+    {
+      "name": "certificate_index_present",
+      "ok": true
+    },
+    {
+      "name": "t5_baseline_unchanged",
+      "ok": true
+    },
+    {
+      "name": "gate_not_pass",
+      "ok": true
+    }
+  ]
+}

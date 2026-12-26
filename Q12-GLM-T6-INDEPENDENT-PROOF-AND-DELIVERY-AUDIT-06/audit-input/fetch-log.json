@@ -1,0 +1,2449 @@
+{
+  "schema": "q12-glm-t6-fetch-log/v1",
+  "base_url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/",
+  "fetched_utc": "2026-12-26T14:00:40.648292+00:00",
+  "file_count_manifest": 241,
+  "record_count": 244,
+  "records": [
+    {
+      "rel": "01-frozen-baseline/baseline-recheck.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/01-frozen-baseline/baseline-recheck.json",
+      "status": 200,
+      "bytes": 2047,
+      "sha256": "a2b40b2b85bff84f2454c60994f68395b5d64b53a603bcc1d01e2de8cbb4bb29",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.220497+00:00"
+    },
+    {
+      "rel": "01-frozen-baseline/t5-baseline-verification.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/01-frozen-baseline/t5-baseline-verification.json",
+      "status": 200,
+      "bytes": 666,
+      "sha256": "d04a888d7ce0a754355a0cbdbc7f97611029a7698d81fa84c96520557d8bfc96",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.156066+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/build_t6_package.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/build_t6_package.py",
+      "status": 200,
+      "bytes": 73001,
+      "sha256": "94145a376adc86598c6e5f0a5570dec50c4798f0bb213ec8640b60a95ba33d4a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:23.319285+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/inputs_clav.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/inputs_clav.json",
+      "status": 200,
+      "bytes": 320,
+      "sha256": "9414fa48b049dd91f9eb66659bc1433907504294a52af80baced7d82e23cedcd",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.738395+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/inputs_head.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/inputs_head.json",
+      "status": 200,
+      "bytes": 1052,
+      "sha256": "d09b5972b49c730e28097cfbaa323f9f08f2ee01222d4e951f73f7939ecf7c5f",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.156568+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/inputs_torso.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/inputs_torso.json",
+      "status": 200,
+      "bytes": 1064,
+      "sha256": "169ab462acb49acb61eb1341b02ac4ea88dc146d5cbd0861306f85bfcc76e4c7",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.737929+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/isolation_runner.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/isolation_runner.py",
+      "status": 200,
+      "bytes": 8642,
+      "sha256": "ebc584823a1aaf149394a7e099f3a5f367a47a339a6d8c914be8af46b3c0b441",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:23.316133+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_clav_boundary_theorem.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_clav_boundary_theorem.py",
+      "status": 200,
+      "bytes": 9025,
+      "sha256": "4bb3ae06136c38dd9896b2c677f49b2312829da7ec003d1c8e724ee941bab113",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.227413+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_clav_conic_decomposition.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_clav_conic_decomposition.py",
+      "status": 200,
+      "bytes": 6050,
+      "sha256": "4aa45e0c1be4b607d55ffba1287ee26062bf1f64bd7330046cb14185869ee3c6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.224767+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_clav_conic_solver.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_clav_conic_solver.py",
+      "status": 200,
+      "bytes": 8816,
+      "sha256": "8f09a6ad180899f40175c5f5d287e08208e6a4ddfd27373d7666ee0b1cf525ad",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:22.227802+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_clav_exact.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_clav_exact.py",
+      "status": 200,
+      "bytes": 9892,
+      "sha256": "32b6c0abdc10665e2327347dd410865871f3097c651fb246ff0d60936e2eb1b5",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:24.194915+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_clav_gamma_complete.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_clav_gamma_complete.py",
+      "status": 200,
+      "bytes": 14148,
+      "sha256": "5f9149d4a7e846fc8c223cf41f9f9cbbd5f01d5788c77d50de1a516c0a74a8d1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:24.387322+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_cross_18_parts.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_cross_18_parts.py",
+      "status": 200,
+      "bytes": 14132,
+      "sha256": "6e3c181290546613716a1ec5ef7bd18825ffeaa327d54196bbab257d9aeda9d6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:23.921941+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_hand_lr_exact.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_hand_lr_exact.py",
+      "status": 200,
+      "bytes": 17057,
+      "sha256": "33e862a1cddade4ebdb47af98f7769a6a20068b4b5b54fafd2f0806f365e4e38",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:24.195456+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_head_full_family.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_head_full_family.py",
+      "status": 200,
+      "bytes": 10499,
+      "sha256": "67155ff1f970960989e64151f64494719aff193bdcfbd0600a7418bc1ef9bda8",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:25.617092+00:00"
+    },
+    {
+      "rel": "11-research-scripts-and-oracles/t6_torso_global.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/11-research-scripts-and-oracles/t6_torso_global.py",
+      "status": 200,
+      "bytes": 12548,
+      "sha256": "32a8970900a137b4f86c1ac34a441eea0ac34ee415affb5686a3c32c37c3d59b",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:24.185490+00:00"
+    },
+    {
+      "rel": "12-execution-logs/EXECUTION-SUMMARY.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/EXECUTION-SUMMARY.json",
+      "status": 200,
+      "bytes": 13145,
+      "sha256": "7efb02b4747effc19f15db7e7e94bf50e2064022a1d22b84735ac133f89ae8c6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:24.593422+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 307,
+      "sha256": "f3627dd5539dc587a85782d7d7342a6aca0c5abe247876b73305c26eac4c7229",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:24.594069+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:25.726183+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v1/meta.json",
+      "status": 200,
+      "bytes": 4347,
+      "sha256": "484ce366e9c57f3c0b8ac059b9bf6e661b957ed587cf638c3e71e5b2882aa0b0",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:25.617546+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v2/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v2/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:25.971402+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v2/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v2/logs__stdout.log",
+      "status": 200,
+      "bytes": 76,
+      "sha256": "c0631c9792c123a484bd9a89b36513d0a2e0034f2dec9d28447971a1d4b146d1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:26.302883+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v2/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v2/meta.json",
+      "status": 200,
+      "bytes": 5797,
+      "sha256": "aa7982fe88c7865bbde1a95c24c9c72a7e7bd15f4d9cca4c3da431be3e428030",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:26.678580+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v2/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v2/out__result.json",
+      "status": 200,
+      "bytes": 1922,
+      "sha256": "607cc4a195b352925f16283746fe6c2a6523b7fc441a8578bca255558dcc5c05",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:25.972061+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v3/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v3/logs__stderr.log",
+      "status": 200,
+      "bytes": 864,
+      "sha256": "9339ce371d6bb1df3ab1974fabdb0808609d70138c3e3e215b29dae172b60eb2",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:27.941611+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v3/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v3/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:26.677962+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v3/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v3/meta.json",
+      "status": 200,
+      "bytes": 6246,
+      "sha256": "746e2c1211e039ef660bfc939af4bfdbcaf3f7c23089a4b4a9464f559a77d980",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:26.679091+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v4/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v4/logs__stderr.log",
+      "status": 200,
+      "bytes": 864,
+      "sha256": "d72fa302698cb016ecc7ca672a2590354b57dbc3de78faebe2ae833d34a2ad55",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:28.028521+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v4/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v4/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:27.942025+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v4/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v4/meta.json",
+      "status": 200,
+      "bytes": 6246,
+      "sha256": "a2f18464259d3235a8e75c399fd95bbfa4d3ba5c49112a57a7ca7d5b80c35470",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:28.278883+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v5/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v5/logs__stderr.log",
+      "status": 200,
+      "bytes": 546,
+      "sha256": "d51263363999e1fcd41fef39b7e2984869a4d5dd330f496cceeb7553fca89727",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:28.278341+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v5/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v5/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:28.277746+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v5/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v5/meta.json",
+      "status": 200,
+      "bytes": 6246,
+      "sha256": "c5390ba6ecb65a9fb3e98e95cd431220b7cad6ef57b74b86446316e58df2f938",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:28.029121+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v6/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v6/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:28.391958+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v6/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v6/logs__stdout.log",
+      "status": 200,
+      "bytes": 104,
+      "sha256": "c5fb0398491bdfae04ae09b4c51defbeea069c9853993e7f957cb0a7b5c267b2",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:28.392372+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v6/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v6/meta.json",
+      "status": 200,
+      "bytes": 6392,
+      "sha256": "fbf076561f81861e27ec98c17e5a313a56d896f8f926fb68aeeaa09d78604f02",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:29.596471+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_boundary_theorem_v6/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_boundary_theorem_v6/out__result.json",
+      "status": 200,
+      "bytes": 3830,
+      "sha256": "452534a6971c424d9e51852ba793f74c2c632a106715e512569a6a4244743b86",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:29.595983+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_solver_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_solver_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 1898,
+      "sha256": "27895e2a8bfcf3352ae42b01faf8c53daca85727755cd729fa26e2349b81f045",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:29.520031+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_solver_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_solver_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:30.580922+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_solver_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_solver_v1/meta.json",
+      "status": 200,
+      "bytes": 4982,
+      "sha256": "5ccf5d653ff138159ddc4ce4b5f97abb18efe7d9c174e254187abd7c11f0c4da",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:29.595503+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_solver_v2/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_solver_v2/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.151010+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_solver_v2/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_solver_v2/logs__stdout.log",
+      "status": 200,
+      "bytes": 311,
+      "sha256": "9f8cd207cb935662eb5b2ecc6bd2888ac1520aa8eaf9af80dcab88358604b860",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:30.583632+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_solver_v2/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_solver_v2/meta.json",
+      "status": 200,
+      "bytes": 5128,
+      "sha256": "3a0ce34b874c5bd6cfc2615a15377fd4dcc0d029d1743535ebf2612587c8bfac",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:30.583007+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_solver_v2/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_solver_v2/out__result.json",
+      "status": 200,
+      "bytes": 1884,
+      "sha256": "8b64f78af67f157286205cc465cb0c410a33b66a5a8b017c4cdab6d1496bb4b6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:31.055836+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.150213+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 60,
+      "sha256": "fd9cf534bb70b2af5702a3e7c0b7ac5957cd1d71b207272d29c55da76d82063b",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.953992+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_v1/meta.json",
+      "status": 200,
+      "bytes": 4370,
+      "sha256": "20a63035b0d6bfa63db7a4e3766c5469e78e84feca8169aeb86cfa767000989c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.171580+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_conic_v1/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_conic_v1/out__result.json",
+      "status": 200,
+      "bytes": 3393,
+      "sha256": "e43548591b29ffb9039cc6134fec9510449b9e6ad766164dfe7537b01dda1e1c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.160650+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 774,
+      "sha256": "1dd804bc1a6404eb39eca36ca5dce14d233557a0ab8e20b517722cfb67c367ed",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.150684+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.527858+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v1/meta.json",
+      "status": 200,
+      "bytes": 4182,
+      "sha256": "a390b588899f108185f604563b4224bd1dbcc2ab5a55d9359ad2894306f376d1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.526623+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v2/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v2/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.954567+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v2/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v2/logs__stdout.log",
+      "status": 200,
+      "bytes": 58,
+      "sha256": "14a38bce9e0888c4506071f4f468555eb0a211515cd47b94ebf6f77cb18d23a9",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:32.889308+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v2/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v2/meta.json",
+      "status": 200,
+      "bytes": 4329,
+      "sha256": "36f2dc5434bcd6d00d61eb6a900b4122f764424c7ddc233fd7151aaa9214d3e5",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:34.383178+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v2/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v2/out__result.json",
+      "status": 200,
+      "bytes": 19371,
+      "sha256": "5c77f54222213da63592d166ec3ff117dd349037e7266e8be56b08358f2ae2f0",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:34.385236+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v3/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v3/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:34.033836+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v3/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v3/logs__stdout.log",
+      "status": 200,
+      "bytes": 58,
+      "sha256": "857bf5f85afa940134d22ca080360727c521bb4f3fd9a70326f3a1f61b236f77",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:34.383805+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v3/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v3/meta.json",
+      "status": 200,
+      "bytes": 4329,
+      "sha256": "f969d3b6ccde34f76285e6480d23b94a310501a46a3e0f892683578b7793035f",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:34.384071+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_exact_v3/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_exact_v3/out__result.json",
+      "status": 200,
+      "bytes": 18804,
+      "sha256": "be0716781c79a5069f0e8e812802953e35a452a38816198d03b9b10721722ab9",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:35.612660+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 753,
+      "sha256": "d4d899ce1c31f116b27a8fab621ee4d43bacbd9bdf18dbaa8c5176661f1de0cc",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:35.363734+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:35.000060+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v1/meta.json",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "74f5dadf19acc6163e63744425fe41de0fcbd5841700cd0ea2b962bf4c112d9a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:34.384619+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v10/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v10/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:35.424116+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v10/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v10/logs__stdout.log",
+      "status": 200,
+      "bytes": 127,
+      "sha256": "9355729b2ee3f8ee212b2d8c42ccb11af20f18ff8c64ef85f83c01a49814d0c4",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:36.014346+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v10/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v10/meta.json",
+      "status": 200,
+      "bytes": 5072,
+      "sha256": "4a8785f6df268e2a7ccdc59ac8c337b6a826e2fc31ea055e5e1d3602bc926b32",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:37.220296+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v10/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v10/out__result.json",
+      "status": 200,
+      "bytes": 9094,
+      "sha256": "cc757a2887220fd32f879b728661f1428c6adc1337c5ff0bdd3de804ce674afa",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:37.220920+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v11/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v11/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:36.144556+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v11/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v11/logs__stdout.log",
+      "status": 200,
+      "bytes": 125,
+      "sha256": "8ff84928883ed18a56d178e074e0aa209ebd300e432b715e35d7df9b0437e160",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:36.144262+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v11/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v11/meta.json",
+      "status": 200,
+      "bytes": 5070,
+      "sha256": "fdf159521fb7a9b8a6f57c81909a3960825ae4332dae598c19c2b248da1405c1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:36.145291+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v11/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v11/out__result.json",
+      "status": 200,
+      "bytes": 9001,
+      "sha256": "58f6c1b2e0c9d6c698a96d366fea23c19780919f3e28903ce6afb6b13cc4a05e",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:36.918722+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v2/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v2/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:36.917959+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v2/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v2/logs__stdout.log",
+      "status": 200,
+      "bytes": 111,
+      "sha256": "8a4aa1822c6edf18ff21e3bf87a5c08b3f78b29446019c3c9e45f9a32cba0a07",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:38.084392+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v2/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v2/meta.json",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "d0d05e9c872f20e37418670b300c3f4d8aab88fdac0eaa3fc7b4e7b3a8f47683",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:37.221496+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v2/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v2/out__result.json",
+      "status": 200,
+      "bytes": 8997,
+      "sha256": "6b479b40956a6c15144f5168798da1c84f6a26aede8f84d8e99a936ce07a5b98",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:38.094396+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v3/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v3/logs__stderr.log",
+      "status": 200,
+      "bytes": 567,
+      "sha256": "7c6ed3524dfc83e007ce020f0f83865e2ebbda9d8a57024e8009aaefd72526cb",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:38.079997+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v3/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v3/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:38.083788+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v3/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v3/meta.json",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "903c3b61d6415185bac701696a96ba5f69308f75dd3cd3c852b27f619e129454",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:38.666555+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v4/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v4/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:38.669910+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v4/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v4/logs__stdout.log",
+      "status": 200,
+      "bytes": 110,
+      "sha256": "f6f3a8506f98f68eea9b06b691e3cb953d5f88372a468beb21908513b2da05df",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:38.668681+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v4/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v4/meta.json",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "1071bbdca7d7b7db78bd03e66b8c38630689afddc7adc825f0a06efc5ce0c6ee",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:39.140837+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v4/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v4/out__result.json",
+      "status": 200,
+      "bytes": 8968,
+      "sha256": "b4a47835761e483f4109836f7280cfb13c6f817b43c7d8e3ea866ffc4b6c2bb7",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:39.610395+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v5/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v5/logs__stderr.log",
+      "status": 200,
+      "bytes": 818,
+      "sha256": "35f2da875b917658802c18505bffa961640d515ce1d233af2fb07fef03754c2b",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:41.687386+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v5/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v5/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:39.610722+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v5/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v5/meta.json",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "194ba4139928efd44813ede49e0cd27c6a843ef0e40dbe2d1a1c905741e534a3",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:42.126789+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v6/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v6/logs__stderr.log",
+      "status": 200,
+      "bytes": 566,
+      "sha256": "ff175112548e78808ba62175347db97792a1a1ac5b53f2fcd66dda2bc0b91f60",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:39.611339+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v6/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v6/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:42.127644+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v6/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v6/meta.json",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "4df7965887203b3800d71b3b77d2f348a8c735bd7e4d0fb2ec9ec0c72ad33a24",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:42.128328+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v7/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v7/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:43.212953+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v7/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v7/logs__stdout.log",
+      "status": 200,
+      "bytes": 127,
+      "sha256": "9355729b2ee3f8ee212b2d8c42ccb11af20f18ff8c64ef85f83c01a49814d0c4",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:42.127241+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v7/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v7/meta.json",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "b55edd7bc655efaee067cfcd26d7cebcb1d5d5ec1a8072c5beabb94aad23a864",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:43.002477+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v7/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v7/out__result.json",
+      "status": 200,
+      "bytes": 9106,
+      "sha256": "9a40f98ad9719cb94ccff2312fcd863cfc673975bc5b7f1fc8f5a498d413052c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:44.742677+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v8/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v8/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:43.213357+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v8/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v8/logs__stdout.log",
+      "status": 200,
+      "bytes": 127,
+      "sha256": "9355729b2ee3f8ee212b2d8c42ccb11af20f18ff8c64ef85f83c01a49814d0c4",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:43.213967+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v8/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v8/meta.json",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "51a85aa48970154febacf453e8d499ecdb95545ba5220a65ee1114e699bac26c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:44.742228+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v8/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v8/out__result.json",
+      "status": 200,
+      "bytes": 9107,
+      "sha256": "729962e2b62884a89e9d3cdc07de3d73070e835a2c3d0e56d7bdb4d8290dea4c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:48.043220+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v9/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v9/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:47.128044+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v9/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v9/logs__stdout.log",
+      "status": 200,
+      "bytes": 127,
+      "sha256": "9355729b2ee3f8ee212b2d8c42ccb11af20f18ff8c64ef85f83c01a49814d0c4",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:44.736388+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v9/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v9/meta.json",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "b283584d0abfb20f75212d422659daf721ccdac2189dae0723a6cf99e9fed175",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:46.392474+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_clav_gamma_complete_v9/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_clav_gamma_complete_v9/out__result.json",
+      "status": 200,
+      "bytes": 9107,
+      "sha256": "729962e2b62884a89e9d3cdc07de3d73070e835a2c3d0e56d7bdb4d8290dea4c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:46.394511+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:45.998122+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 186,
+      "sha256": "c0e0964c9ff2af56778baced076e38cc313a3d2e78aa933054c247af0bed6f2f",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:45.997608+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v1/meta.json",
+      "status": 200,
+      "bytes": 7360,
+      "sha256": "8c2e9ebc5b5414ddb8f36c1a89d7fc7ab0e45eca0ffa3fa9a631b11d0a299cf9",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:47.127738+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v1/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v1/out__result.json",
+      "status": 200,
+      "bytes": 8151,
+      "sha256": "063c45e17da710ff362a006b711251527ac81aa82fc17cecad4cac6b1eeeeb35",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:48.795717+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v2/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v2/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:48.273998+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v2/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v2/logs__stdout.log",
+      "status": 200,
+      "bytes": 185,
+      "sha256": "14afd61eb10c2ab752ea4b4d873ff45744b1929daaf2e3e0c980497b321b329e",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:47.631855+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v2/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v2/meta.json",
+      "status": 200,
+      "bytes": 7357,
+      "sha256": "7182a5336b93dc49ab3b1ca34bc21dc461523d6e5c42c6fd19deedb0a3f91303",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:48.275255+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_cross_18_v2/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_cross_18_v2/out__result.json",
+      "status": 200,
+      "bytes": 8395,
+      "sha256": "e7685222faee432e103d520c29eb45a3a29cb0765fa83e6d757f8eed242cf9e1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:48.795267+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 471,
+      "sha256": "e032025d7312d864f71cc3e62b984b0f05ae447658ad60ade47effaf2b780137",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:48.274885+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:49.404101+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v1/meta.json",
+      "status": 200,
+      "bytes": 6068,
+      "sha256": "0254d930630414a3fdbe541f2003668ad6fe7f9a94d6b12905bf74f9f68b1223",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:50.884454+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v2/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v2/logs__stderr.log",
+      "status": 200,
+      "bytes": 471,
+      "sha256": "58af48f601004234912c46bd462989bb6798ac11d4422bb35d8b2ed099300fd4",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:49.403582+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v2/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v2/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:49.404530+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v2/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v2/meta.json",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "f27d5d56af2b2c07dc31c8f1bdbccf31c98a6f4efdd50ed6786616c775b5f417",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:51.495223+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v3/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v3/logs__stderr.log",
+      "status": 200,
+      "bytes": 471,
+      "sha256": "3f4c176245080d927a13786258d1a4be64f61fab2632ba573164322709ba1121",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:50.886599+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v3/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v3/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:50.882954+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v3/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v3/meta.json",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "c338b69e9d78368a9dbe86b7d9a56fe4d8dea10462314036f37c76321cc3eefc",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:51.184484+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v4/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v4/logs__stderr.log",
+      "status": 200,
+      "bytes": 760,
+      "sha256": "63528e767d67372a47b5eda1faca9a642542e28d95dbc2c0be6a63417a9e9556",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:50.885800+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v4/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v4/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:51.184946+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v4/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v4/meta.json",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "64c93c685b5851a6ddf204e217cfe896b60a90dfb497c2ee013f0a37801ef649",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:51.964970+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v5/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v5/logs__stderr.log",
+      "status": 200,
+      "bytes": 1039,
+      "sha256": "f57a0131dc2b9d574e0e7374cd0a9cb32d79850d52b89b0e9a4f14f6ed950074",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:51.965427+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v5/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v5/logs__stdout.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:51.765488+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v5/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v5/meta.json",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "974ec7f4b3ccc44e2dc2378c44e16516d52e81c5a0371f8c2f883f8dd21e5b57",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:52.176044+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v6/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v6/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:52.635670+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v6/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v6/logs__stdout.log",
+      "status": 200,
+      "bytes": 141,
+      "sha256": "41a2a288c256b9de73ce4412b5c0b75e2d4ecebffc02faf71289e8fac8a21ea7",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:52.114857+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v6/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v6/meta.json",
+      "status": 200,
+      "bytes": 6216,
+      "sha256": "1ac6cd4ebea3eaa7c5e6eaf6b34dac484817d17886e830225fb979c8ce26e25b",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:52.176462+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_hand_lr_exact_v6/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_hand_lr_exact_v6/out__result.json",
+      "status": 200,
+      "bytes": 17601,
+      "sha256": "25fd5b3070b191fbb7ff8bc2f921f0d349efb1f8ec951a4720ef3979b1ebf1c0",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:52.809411+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_head_full_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_head_full_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:52.635237+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_head_full_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_head_full_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 149,
+      "sha256": "415af384669dfb9f75ce9a312af5dbb3f71a285c44749353541f9f01b6be462a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:53.359808+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_head_full_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_head_full_v1/meta.json",
+      "status": 200,
+      "bytes": 6872,
+      "sha256": "b42f4b0dafcc9012fc1221fbdf9b1f93f960dcc228298b2dcd699df38fc69be8",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:53.552133+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_head_full_v1/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_head_full_v1/out__result.json",
+      "status": 200,
+      "bytes": 2685,
+      "sha256": "3d49c3731e3beab3de70cc7068e6d5ba25f234146b27077f27a7505c7418b956",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:54.853759+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v1/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v1/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:54.555091+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v1/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v1/logs__stdout.log",
+      "status": 200,
+      "bytes": 315,
+      "sha256": "b77108593cb695adadb3fb3c67e97f7b2bbe04d77e4267f88445e77e85fbdbae",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:53.769693+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v1/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v1/meta.json",
+      "status": 200,
+      "bytes": 6416,
+      "sha256": "a927301877e86afbfa2a66280d2f8022186369ac397a7b5b45ffb83ea90ac342",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:53.718274+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v1/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v1/out__result.json",
+      "status": 200,
+      "bytes": 10537,
+      "sha256": "6efcf00fe6686b45f826efff8ba95fc6bcf1853f500b2f2b2cc7208382f1a062",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:53.552522+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v2/logs__stderr.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v2/logs__stderr.log",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:55.092724+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v2/logs__stdout.log",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v2/logs__stdout.log",
+      "status": 200,
+      "bytes": 314,
+      "sha256": "68ec365eb751af205e3427745cbadad9d7425f10e3b19b888d269c86fd00157c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:55.149510+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v2/meta.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v2/meta.json",
+      "status": 200,
+      "bytes": 6414,
+      "sha256": "e044d227646e9b50bd268fa76259d2ce131b74ed5ea4662fba039b641b5072a5",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:55.150015+00:00"
+    },
+    {
+      "rel": "12-execution-logs/T6_torso_global_v2/out__result.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/12-execution-logs/T6_torso_global_v2/out__result.json",
+      "status": 200,
+      "bytes": 11937,
+      "sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.117752+00:00"
+    },
+    {
+      "rel": "14-automated-consistency-audit.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/14-automated-consistency-audit.json",
+      "status": 200,
+      "bytes": 11240,
+      "sha256": "e5ec7d6a68979c41467af03779d0cb9d60f2fd76ad5bf0ad3c4943a82dbfb025",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.117330+00:00"
+    },
+    {
+      "rel": "14-automated-consistency-audit.py",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/14-automated-consistency-audit.py",
+      "status": 200,
+      "bytes": 5233,
+      "sha256": "76fc0dcb0334a9537603b87af6dad21adfa6c3480e442857131baff3347826ae",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:56.136551+00:00"
+    },
+    {
+      "rel": "18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/18-PART-CROSS-EXACTNESS-AUDIT.md",
+      "status": 200,
+      "bytes": 2884,
+      "sha256": "1b60f96a7f8810ddce1cae7cca8c38c94c1f3cbf5e626db40d609a4cd6d7df03",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:56.352350+00:00"
+    },
+    {
+      "rel": "CLAV-GAMMA-EXACT-CANDIDATE-PROOF.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/CLAV-GAMMA-EXACT-CANDIDATE-PROOF.md",
+      "status": 200,
+      "bytes": 3058,
+      "sha256": "a014403de898521ab27c2c89b6bf0149de8f7655cdae774a56e83b09cce32cf6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:56.850683+00:00"
+    },
+    {
+      "rel": "COUNTEREXAMPLE-AND-DEGENERACY-MATRIX.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/COUNTEREXAMPLE-AND-DEGENERACY-MATRIX.json",
+      "status": 200,
+      "bytes": 23635,
+      "sha256": "e3710401ad4bb914f8dcf997bbe437f2ba1a865e9d5de36c5a45f44d65a12fa1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.759947+00:00"
+    },
+    {
+      "rel": "EXECUTION-AND-FAILURE-LOG.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/EXECUTION-AND-FAILURE-LOG.md",
+      "status": 200,
+      "bytes": 6702,
+      "sha256": "8f6ed39b8da3ef3f16f0494d83368636ae55e11a688b3a2c3a495664702205cc",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.757156+00:00"
+    },
+    {
+      "rel": "G-P2F-PROOF-GATE-REASSESSMENT.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/G-P2F-PROOF-GATE-REASSESSMENT.md",
+      "status": 200,
+      "bytes": 2077,
+      "sha256": "562b8c5ccb256fcfbb212fa7717822ebf39be7cb29f7afaa036ae3b0981a66ab",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.590013+00:00"
+    },
+    {
+      "rel": "HAND-LR-PALM-TRANSCENDENTAL-PROOF.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/HAND-LR-PALM-TRANSCENDENTAL-PROOF.md",
+      "status": 200,
+      "bytes": 3021,
+      "sha256": "44ed9360665ff69384cb54de70c45e75d019064b1173a37b3abf6e89fc1349bb",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.298658+00:00"
+    },
+    {
+      "rel": "HEAD-FULL-PARAMETER-FAMILY-PROOF.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/HEAD-FULL-PARAMETER-FAMILY-PROOF.md",
+      "status": 200,
+      "bytes": 2610,
+      "sha256": "4c6f256883bbb78122ff2645fc49fb79dbbf34954d45c5b12504adeac6de0418",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:58.425833+00:00"
+    },
+    {
+      "rel": "INDEPENDENT-REPRODUCTION-REPORT.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/INDEPENDENT-REPRODUCTION-REPORT.md",
+      "status": 200,
+      "bytes": 3277,
+      "sha256": "9d5a2bde66a93ed75b870f31da2fe80ad6b73700004b470f81a8bfaa6ae06490",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.897134+00:00"
+    },
+    {
+      "rel": "OWNER-DECISION-AND-AUTHORIZATION-BOUNDARY.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/OWNER-DECISION-AND-AUTHORIZATION-BOUNDARY.md",
+      "status": 200,
+      "bytes": 1685,
+      "sha256": "d77938ac0dcd8fe2b8fbce98f58cc1315ec7e0e1e10d4544b78c4e048668da7d",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:57.590625+00:00"
+    },
+    {
+      "rel": "PROOF-CERTIFICATE-INDEX.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/PROOF-CERTIFICATE-INDEX.json",
+      "status": 200,
+      "bytes": 12218,
+      "sha256": "bd67499bb494d51f34c7b79dc968a48f132c38690a18b52c4d5632995ef7425a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:58.375623+00:00"
+    },
+    {
+      "rel": "PROOF-OBLIGATION-MATRIX-216.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/PROOF-OBLIGATION-MATRIX-216.json",
+      "status": 200,
+      "bytes": 1990624,
+      "sha256": "77eddbf54df03b8931b887f7262f154b9f370c3e95dfcc4958ddcac35b14f764",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:21.562563+00:00"
+    },
+    {
+      "rel": "README.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/README.md",
+      "status": 200,
+      "bytes": 4237,
+      "sha256": "d1313e6676abf87e9fca97bf725685eb0c5ec6371ba0978ab3daa4bc278a7b84",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:58.151371+00:00"
+    },
+    {
+      "rel": "TORSO-GLOBAL-CANDIDATE-COMPLETENESS-PROOF.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/TORSO-GLOBAL-CANDIDATE-COMPLETENESS-PROOF.md",
+      "status": 200,
+      "bytes": 3779,
+      "sha256": "19a46f022e534c08af6efd7e9957fb2c4207307e9f4c023870bea04c84df247a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:58.695063+00:00"
+    },
+    {
+      "rel": "UNIFIED-EXACT-ALGORITHM-SPECIFICATION.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/UNIFIED-EXACT-ALGORITHM-SPECIFICATION.md",
+      "status": 200,
+      "bytes": 3874,
+      "sha256": "4720971a9180e9ebfb113af536cbe8926ea5ea38cdc361d7a2214d31304ff36a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T13:59:58.832199+00:00"
+    },
+    {
+      "rel": "UNRESOLVED-PROOF-GAPS.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/UNRESOLVED-PROOF-GAPS.md",
+      "status": 200,
+      "bytes": 2221,
+      "sha256": "d2df26c4fe25cca29c75c2324b3fcfd2bf3509be43f5fb6b17fd209c4b1584b1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:00.292495+00:00"
+    },
+    {
+      "rel": "text-mirror/01-frozen-baseline/baseline-recheck.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/01-frozen-baseline/baseline-recheck.json.txt",
+      "status": 200,
+      "bytes": 2047,
+      "sha256": "a2b40b2b85bff84f2454c60994f68395b5d64b53a603bcc1d01e2de8cbb4bb29",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:00.293785+00:00"
+    },
+    {
+      "rel": "text-mirror/01-frozen-baseline/t5-baseline-verification.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/01-frozen-baseline/t5-baseline-verification.json.txt",
+      "status": 200,
+      "bytes": 666,
+      "sha256": "d04a888d7ce0a754355a0cbdbc7f97611029a7698d81fa84c96520557d8bfc96",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:00.287074+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/build_t6_package.py.txt",
+      "status": 200,
+      "bytes": 73001,
+      "sha256": "94145a376adc86598c6e5f0a5570dec50c4798f0bb213ec8640b60a95ba33d4a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:02.915177+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/inputs_clav.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/inputs_clav.json.txt",
+      "status": 200,
+      "bytes": 320,
+      "sha256": "9414fa48b049dd91f9eb66659bc1433907504294a52af80baced7d82e23cedcd",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:00.287539+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/inputs_head.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/inputs_head.json.txt",
+      "status": 200,
+      "bytes": 1052,
+      "sha256": "d09b5972b49c730e28097cfbaa323f9f08f2ee01222d4e951f73f7939ecf7c5f",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:01.869214+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/inputs_torso.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/inputs_torso.json.txt",
+      "status": 200,
+      "bytes": 1064,
+      "sha256": "169ab462acb49acb61eb1341b02ac4ea88dc146d5cbd0861306f85bfcc76e4c7",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:02.913201+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/isolation_runner.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/isolation_runner.py.txt",
+      "status": 200,
+      "bytes": 8642,
+      "sha256": "ebc584823a1aaf149394a7e099f3a5f367a47a339a6d8c914be8af46b3c0b441",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:03.072240+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_clav_boundary_theorem.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_clav_boundary_theorem.py.txt",
+      "status": 200,
+      "bytes": 9025,
+      "sha256": "4bb3ae06136c38dd9896b2c677f49b2312829da7ec003d1c8e724ee941bab113",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:03.515725+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_clav_conic_decomposition.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_clav_conic_decomposition.py.txt",
+      "status": 200,
+      "bytes": 6050,
+      "sha256": "4aa45e0c1be4b607d55ffba1287ee26062bf1f64bd7330046cb14185869ee3c6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:02.913836+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_clav_conic_solver.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_clav_conic_solver.py.txt",
+      "status": 200,
+      "bytes": 8816,
+      "sha256": "8f09a6ad180899f40175c5f5d287e08208e6a4ddfd27373d7666ee0b1cf525ad",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:03.515363+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_clav_exact.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_clav_exact.py.txt",
+      "status": 200,
+      "bytes": 9892,
+      "sha256": "32b6c0abdc10665e2327347dd410865871f3097c651fb246ff0d60936e2eb1b5",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:02.006998+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_clav_gamma_complete.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_clav_gamma_complete.py.txt",
+      "status": 200,
+      "bytes": 14148,
+      "sha256": "5f9149d4a7e846fc8c223cf41f9f9cbbd5f01d5788c77d50de1a516c0a74a8d1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:02.914351+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_cross_18_parts.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_cross_18_parts.py.txt",
+      "status": 200,
+      "bytes": 14132,
+      "sha256": "6e3c181290546613716a1ec5ef7bd18825ffeaa327d54196bbab257d9aeda9d6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:06.555428+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_hand_lr_exact.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_hand_lr_exact.py.txt",
+      "status": 200,
+      "bytes": 17057,
+      "sha256": "33e862a1cddade4ebdb47af98f7769a6a20068b4b5b54fafd2f0806f365e4e38",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:04.503983+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_head_full_family.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_head_full_family.py.txt",
+      "status": 200,
+      "bytes": 10499,
+      "sha256": "67155ff1f970960989e64151f64494719aff193bdcfbd0600a7418bc1ef9bda8",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:05.678969+00:00"
+    },
+    {
+      "rel": "text-mirror/11-research-scripts-and-oracles/t6_torso_global.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/11-research-scripts-and-oracles/t6_torso_global.py.txt",
+      "status": 200,
+      "bytes": 12548,
+      "sha256": "32a8970900a137b4f86c1ac34a441eea0ac34ee415affb5686a3c32c37c3d59b",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:06.555978+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/EXECUTION-SUMMARY.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/EXECUTION-SUMMARY.json.txt",
+      "status": 200,
+      "bytes": 13145,
+      "sha256": "7efb02b4747effc19f15db7e7e94bf50e2064022a1d22b84735ac133f89ae8c6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:04.495239+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 4347,
+      "sha256": "484ce366e9c57f3c0b8ac059b9bf6e661b957ed587cf638c3e71e5b2882aa0b0",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:04.416659+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v2/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v2/meta.json.txt",
+      "status": 200,
+      "bytes": 5797,
+      "sha256": "aa7982fe88c7865bbde1a95c24c9c72a7e7bd15f4d9cca4c3da431be3e428030",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:06.557090+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v2/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v2/out__result.json.txt",
+      "status": 200,
+      "bytes": 1922,
+      "sha256": "607cc4a195b352925f16283746fe6c2a6523b7fc441a8578bca255558dcc5c05",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:05.684056+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v3/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v3/meta.json.txt",
+      "status": 200,
+      "bytes": 6246,
+      "sha256": "746e2c1211e039ef660bfc939af4bfdbcaf3f7c23089a4b4a9464f559a77d980",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:07.047253+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v4/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v4/meta.json.txt",
+      "status": 200,
+      "bytes": 6246,
+      "sha256": "a2f18464259d3235a8e75c399fd95bbfa4d3ba5c49112a57a7ca7d5b80c35470",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:07.205626+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v5/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v5/meta.json.txt",
+      "status": 200,
+      "bytes": 6246,
+      "sha256": "c5390ba6ecb65a9fb3e98e95cd431220b7cad6ef57b74b86446316e58df2f938",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:07.204291+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v6/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v6/meta.json.txt",
+      "status": 200,
+      "bytes": 6392,
+      "sha256": "fbf076561f81861e27ec98c17e5a313a56d896f8f926fb68aeeaa09d78604f02",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:08.284710+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_boundary_theorem_v6/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_boundary_theorem_v6/out__result.json.txt",
+      "status": 200,
+      "bytes": 3830,
+      "sha256": "452534a6971c424d9e51852ba793f74c2c632a106715e512569a6a4244743b86",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:07.646080+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_conic_solver_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_conic_solver_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 4982,
+      "sha256": "5ccf5d653ff138159ddc4ce4b5f97abb18efe7d9c174e254187abd7c11f0c4da",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:08.285371+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_conic_solver_v2/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_conic_solver_v2/meta.json.txt",
+      "status": 200,
+      "bytes": 5128,
+      "sha256": "3a0ce34b874c5bd6cfc2615a15377fd4dcc0d029d1743535ebf2612587c8bfac",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:09.649798+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_conic_solver_v2/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_conic_solver_v2/out__result.json.txt",
+      "status": 200,
+      "bytes": 1884,
+      "sha256": "8b64f78af67f157286205cc465cb0c410a33b66a5a8b017c4cdab6d1496bb4b6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:08.127409+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_conic_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_conic_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 4370,
+      "sha256": "20a63035b0d6bfa63db7a4e3766c5469e78e84feca8169aeb86cfa767000989c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:09.060260+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_conic_v1/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_conic_v1/out__result.json.txt",
+      "status": 200,
+      "bytes": 3393,
+      "sha256": "e43548591b29ffb9039cc6134fec9510449b9e6ad766164dfe7537b01dda1e1c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:11.807899+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_exact_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_exact_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 4182,
+      "sha256": "a390b588899f108185f604563b4224bd1dbcc2ab5a55d9359ad2894306f376d1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:11.808779+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_exact_v2/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_exact_v2/meta.json.txt",
+      "status": 200,
+      "bytes": 4329,
+      "sha256": "36f2dc5434bcd6d00d61eb6a900b4122f764424c7ddc233fd7151aaa9214d3e5",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:09.650829+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_exact_v2/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_exact_v2/out__result.json.txt",
+      "status": 200,
+      "bytes": 19371,
+      "sha256": "5c77f54222213da63592d166ec3ff117dd349037e7266e8be56b08358f2ae2f0",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:10.261626+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_exact_v3/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_exact_v3/meta.json.txt",
+      "status": 200,
+      "bytes": 4329,
+      "sha256": "f969d3b6ccde34f76285e6480d23b94a310501a46a3e0f892683578b7793035f",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:12.039839+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_exact_v3/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_exact_v3/out__result.json.txt",
+      "status": 200,
+      "bytes": 18804,
+      "sha256": "be0716781c79a5069f0e8e812802953e35a452a38816198d03b9b10721722ab9",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:12.040808+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "74f5dadf19acc6163e63744425fe41de0fcbd5841700cd0ea2b962bf4c112d9a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:11.821462+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v10/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v10/meta.json.txt",
+      "status": 200,
+      "bytes": 5072,
+      "sha256": "4a8785f6df268e2a7ccdc59ac8c337b6a826e2fc31ea055e5e1d3602bc926b32",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:13.833964+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v10/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v10/out__result.json.txt",
+      "status": 200,
+      "bytes": 9094,
+      "sha256": "cc757a2887220fd32f879b728661f1428c6adc1337c5ff0bdd3de804ce674afa",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:12.410302+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v11/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v11/meta.json.txt",
+      "status": 200,
+      "bytes": 5070,
+      "sha256": "fdf159521fb7a9b8a6f57c81909a3960825ae4332dae598c19c2b248da1405c1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:12.392181+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v11/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v11/out__result.json.txt",
+      "status": 200,
+      "bytes": 9001,
+      "sha256": "58f6c1b2e0c9d6c698a96d366fea23c19780919f3e28903ce6afb6b13cc4a05e",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:14.736609+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v2/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v2/meta.json.txt",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "d0d05e9c872f20e37418670b300c3f4d8aab88fdac0eaa3fc7b4e7b3a8f47683",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:14.730060+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v2/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v2/out__result.json.txt",
+      "status": 200,
+      "bytes": 8997,
+      "sha256": "6b479b40956a6c15144f5168798da1c84f6a26aede8f84d8e99a936ce07a5b98",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:15.282315+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v3/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v3/meta.json.txt",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "903c3b61d6415185bac701696a96ba5f69308f75dd3cd3c852b27f619e129454",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:14.728649+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v4/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v4/meta.json.txt",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "1071bbdca7d7b7db78bd03e66b8c38630689afddc7adc825f0a06efc5ce0c6ee",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:16.473475+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v4/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v4/out__result.json.txt",
+      "status": 200,
+      "bytes": 8968,
+      "sha256": "b4a47835761e483f4109836f7280cfb13c6f817b43c7d8e3ea866ffc4b6c2bb7",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:15.283326+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v5/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v5/meta.json.txt",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "194ba4139928efd44813ede49e0cd27c6a843ef0e40dbe2d1a1c905741e534a3",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:15.319465+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v6/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v6/meta.json.txt",
+      "status": 200,
+      "bytes": 4912,
+      "sha256": "4df7965887203b3800d71b3b77d2f348a8c735bd7e4d0fb2ec9ec0c72ad33a24",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:15.320401+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v7/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v7/meta.json.txt",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "b55edd7bc655efaee067cfcd26d7cebcb1d5d5ec1a8072c5beabb94aad23a864",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:16.618832+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v7/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v7/out__result.json.txt",
+      "status": 200,
+      "bytes": 9106,
+      "sha256": "9a40f98ad9719cb94ccff2312fcd863cfc673975bc5b7f1fc8f5a498d413052c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:16.749490+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v8/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v8/meta.json.txt",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "51a85aa48970154febacf453e8d499ecdb95545ba5220a65ee1114e699bac26c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:17.551121+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v8/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v8/out__result.json.txt",
+      "status": 200,
+      "bytes": 9107,
+      "sha256": "729962e2b62884a89e9d3cdc07de3d73070e835a2c3d0e56d7bdb4d8290dea4c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:18.717781+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v9/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v9/meta.json.txt",
+      "status": 200,
+      "bytes": 5060,
+      "sha256": "b283584d0abfb20f75212d422659daf721ccdac2189dae0723a6cf99e9fed175",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:19.486962+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_clav_gamma_complete_v9/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_clav_gamma_complete_v9/out__result.json.txt",
+      "status": 200,
+      "bytes": 9107,
+      "sha256": "729962e2b62884a89e9d3cdc07de3d73070e835a2c3d0e56d7bdb4d8290dea4c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:17.334608+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_cross_18_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_cross_18_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 7360,
+      "sha256": "8c2e9ebc5b5414ddb8f36c1a89d7fc7ab0e45eca0ffa3fa9a631b11d0a299cf9",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:17.335558+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_cross_18_v1/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_cross_18_v1/out__result.json.txt",
+      "status": 200,
+      "bytes": 8151,
+      "sha256": "063c45e17da710ff362a006b711251527ac81aa82fc17cecad4cac6b1eeeeb35",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:18.879649+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_cross_18_v2/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_cross_18_v2/meta.json.txt",
+      "status": 200,
+      "bytes": 7357,
+      "sha256": "7182a5336b93dc49ab3b1ca34bc21dc461523d6e5c42c6fd19deedb0a3f91303",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:18.870929+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_cross_18_v2/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_cross_18_v2/out__result.json.txt",
+      "status": 200,
+      "bytes": 8395,
+      "sha256": "e7685222faee432e103d520c29eb45a3a29cb0765fa83e6d757f8eed242cf9e1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:20.417184+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_hand_lr_exact_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_hand_lr_exact_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 6068,
+      "sha256": "0254d930630414a3fdbe541f2003668ad6fe7f9a94d6b12905bf74f9f68b1223",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:19.926587+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_hand_lr_exact_v2/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_hand_lr_exact_v2/meta.json.txt",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "f27d5d56af2b2c07dc31c8f1bdbccf31c98a6f4efdd50ed6786616c775b5f417",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:20.420743+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_hand_lr_exact_v3/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_hand_lr_exact_v3/meta.json.txt",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "c338b69e9d78368a9dbe86b7d9a56fe4d8dea10462314036f37c76321cc3eefc",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:19.927674+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_hand_lr_exact_v4/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_hand_lr_exact_v4/meta.json.txt",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "64c93c685b5851a6ddf204e217cfe896b60a90dfb497c2ee013f0a37801ef649",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:20.419588+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_hand_lr_exact_v5/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_hand_lr_exact_v5/meta.json.txt",
+      "status": 200,
+      "bytes": 6069,
+      "sha256": "974ec7f4b3ccc44e2dc2378c44e16516d52e81c5a0371f8c2f883f8dd21e5b57",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:21.519938+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_hand_lr_exact_v6/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_hand_lr_exact_v6/meta.json.txt",
+      "status": 200,
+      "bytes": 6216,
+      "sha256": "1ac6cd4ebea3eaa7c5e6eaf6b34dac484817d17886e830225fb979c8ce26e25b",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:22.723228+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_hand_lr_exact_v6/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_hand_lr_exact_v6/out__result.json.txt",
+      "status": 200,
+      "bytes": 17601,
+      "sha256": "25fd5b3070b191fbb7ff8bc2f921f0d349efb1f8ec951a4720ef3979b1ebf1c0",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:21.855376+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_head_full_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_head_full_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 6872,
+      "sha256": "b42f4b0dafcc9012fc1221fbdf9b1f93f960dcc228298b2dcd699df38fc69be8",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:22.725742+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_head_full_v1/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_head_full_v1/out__result.json.txt",
+      "status": 200,
+      "bytes": 2685,
+      "sha256": "3d49c3731e3beab3de70cc7068e6d5ba25f234146b27077f27a7505c7418b956",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:22.813089+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_torso_global_v1/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_torso_global_v1/meta.json.txt",
+      "status": 200,
+      "bytes": 6416,
+      "sha256": "a927301877e86afbfa2a66280d2f8022186369ac397a7b5b45ffb83ea90ac342",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:22.724332+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_torso_global_v1/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_torso_global_v1/out__result.json.txt",
+      "status": 200,
+      "bytes": 10537,
+      "sha256": "6efcf00fe6686b45f826efff8ba95fc6bcf1853f500b2f2b2cc7208382f1a062",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:24.288340+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_torso_global_v2/meta.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_torso_global_v2/meta.json.txt",
+      "status": 200,
+      "bytes": 6414,
+      "sha256": "e044d227646e9b50bd268fa76259d2ce131b74ed5ea4662fba039b641b5072a5",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:22.814074+00:00"
+    },
+    {
+      "rel": "text-mirror/12-execution-logs/T6_torso_global_v2/out__result.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/12-execution-logs/T6_torso_global_v2/out__result.json.txt",
+      "status": 200,
+      "bytes": 11937,
+      "sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:22.823330+00:00"
+    },
+    {
+      "rel": "text-mirror/14-automated-consistency-audit.py.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/14-automated-consistency-audit.py.txt",
+      "status": 200,
+      "bytes": 5233,
+      "sha256": "76fc0dcb0334a9537603b87af6dad21adfa6c3480e442857131baff3347826ae",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:23.664188+00:00"
+    },
+    {
+      "rel": "text-mirror/18-PART-CROSS-EXACTNESS-AUDIT.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/18-PART-CROSS-EXACTNESS-AUDIT.md.txt",
+      "status": 200,
+      "bytes": 2884,
+      "sha256": "1b60f96a7f8810ddce1cae7cca8c38c94c1f3cbf5e626db40d609a4cd6d7df03",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:24.287278+00:00"
+    },
+    {
+      "rel": "text-mirror/CLAV-GAMMA-EXACT-CANDIDATE-PROOF.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/CLAV-GAMMA-EXACT-CANDIDATE-PROOF.md.txt",
+      "status": 200,
+      "bytes": 3058,
+      "sha256": "a014403de898521ab27c2c89b6bf0149de8f7655cdae774a56e83b09cce32cf6",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:24.286163+00:00"
+    },
+    {
+      "rel": "text-mirror/COUNTEREXAMPLE-AND-DEGENERACY-MATRIX.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/COUNTEREXAMPLE-AND-DEGENERACY-MATRIX.json.txt",
+      "status": 200,
+      "bytes": 23635,
+      "sha256": "e3710401ad4bb914f8dcf997bbe437f2ba1a865e9d5de36c5a45f44d65a12fa1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:25.894391+00:00"
+    },
+    {
+      "rel": "text-mirror/EXECUTION-AND-FAILURE-LOG.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/EXECUTION-AND-FAILURE-LOG.md.txt",
+      "status": 200,
+      "bytes": 6702,
+      "sha256": "8f6ed39b8da3ef3f16f0494d83368636ae55e11a688b3a2c3a495664702205cc",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:25.253355+00:00"
+    },
+    {
+      "rel": "text-mirror/G-P2F-PROOF-GATE-REASSESSMENT.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/G-P2F-PROOF-GATE-REASSESSMENT.md.txt",
+      "status": 200,
+      "bytes": 2077,
+      "sha256": "562b8c5ccb256fcfbb212fa7717822ebf39be7cb29f7afaa036ae3b0981a66ab",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:24.930733+00:00"
+    },
+    {
+      "rel": "text-mirror/HAND-LR-PALM-TRANSCENDENTAL-PROOF.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/HAND-LR-PALM-TRANSCENDENTAL-PROOF.md.txt",
+      "status": 200,
+      "bytes": 3021,
+      "sha256": "44ed9360665ff69384cb54de70c45e75d019064b1173a37b3abf6e89fc1349bb",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:24.951779+00:00"
+    },
+    {
+      "rel": "text-mirror/HEAD-FULL-PARAMETER-FAMILY-PROOF.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/HEAD-FULL-PARAMETER-FAMILY-PROOF.md.txt",
+      "status": 200,
+      "bytes": 2610,
+      "sha256": "4c6f256883bbb78122ff2645fc49fb79dbbf34954d45c5b12504adeac6de0418",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:25.891324+00:00"
+    },
+    {
+      "rel": "text-mirror/INDEPENDENT-REPRODUCTION-REPORT.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/INDEPENDENT-REPRODUCTION-REPORT.md.txt",
+      "status": 200,
+      "bytes": 3277,
+      "sha256": "9d5a2bde66a93ed75b870f31da2fe80ad6b73700004b470f81a8bfaa6ae06490",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:24.918972+00:00"
+    },
+    {
+      "rel": "text-mirror/OWNER-DECISION-AND-AUTHORIZATION-BOUNDARY.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/OWNER-DECISION-AND-AUTHORIZATION-BOUNDARY.md.txt",
+      "status": 200,
+      "bytes": 1685,
+      "sha256": "d77938ac0dcd8fe2b8fbce98f58cc1315ec7e0e1e10d4544b78c4e048668da7d",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:25.910460+00:00"
+    },
+    {
+      "rel": "text-mirror/PROOF-CERTIFICATE-INDEX.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/PROOF-CERTIFICATE-INDEX.json.txt",
+      "status": 200,
+      "bytes": 12218,
+      "sha256": "bd67499bb494d51f34c7b79dc968a48f132c38690a18b52c4d5632995ef7425a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:26.141780+00:00"
+    },
+    {
+      "rel": "text-mirror/PROOF-OBLIGATION-MATRIX-216.json.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/PROOF-OBLIGATION-MATRIX-216.json.txt",
+      "status": 200,
+      "bytes": 1990624,
+      "sha256": "77eddbf54df03b8931b887f7262f154b9f370c3e95dfcc4958ddcac35b14f764",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:40.643994+00:00"
+    },
+    {
+      "rel": "text-mirror/README.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/README.md.txt",
+      "status": 200,
+      "bytes": 4237,
+      "sha256": "d1313e6676abf87e9fca97bf725685eb0c5ec6371ba0978ab3daa4bc278a7b84",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:26.140882+00:00"
+    },
+    {
+      "rel": "text-mirror/TORSO-GLOBAL-CANDIDATE-COMPLETENESS-PROOF.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/TORSO-GLOBAL-CANDIDATE-COMPLETENESS-PROOF.md.txt",
+      "status": 200,
+      "bytes": 3779,
+      "sha256": "19a46f022e534c08af6efd7e9957fb2c4207307e9f4c023870bea04c84df247a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:26.200367+00:00"
+    },
+    {
+      "rel": "text-mirror/UNIFIED-EXACT-ALGORITHM-SPECIFICATION.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/UNIFIED-EXACT-ALGORITHM-SPECIFICATION.md.txt",
+      "status": 200,
+      "bytes": 3874,
+      "sha256": "4720971a9180e9ebfb113af536cbe8926ea5ea38cdc361d7a2214d31304ff36a",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:26.985079+00:00"
+    },
+    {
+      "rel": "text-mirror/UNRESOLVED-PROOF-GAPS.md.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/text-mirror/UNRESOLVED-PROOF-GAPS.md.txt",
+      "status": 200,
+      "bytes": 2221,
+      "sha256": "d2df26c4fe25cca29c75c2324b3fcfd2bf3509be43f5fb6b17fd209c4b1584b1",
+      "error": null,
+      "attempts": 1,
+      "fetched_utc": "2026-12-26T14:00:26.648607+00:00"
+    },
+    {
+      "rel": "manifest.json",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/manifest.json",
+      "status": 200,
+      "bytes": 43746,
+      "sha256": "e5a83daa201ac59849d6918970084abb2d02914487421202d9d5edc2a14aa721",
+      "error": null,
+      "attempts": 0,
+      "fetched_utc": "2026-12-26T14:00:40.645901+00:00"
+    },
+    {
+      "rel": "SHA256SUMS.txt",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/SHA256SUMS.txt",
+      "status": 200,
+      "bytes": 29800,
+      "sha256": "fe0ac44ea07ac7cc4edc6621b8e0b955105ce33a8b8a53706facd8746a6c2ed6",
+      "error": null,
+      "attempts": 0,
+      "fetched_utc": "2026-12-26T14:00:40.646621+00:00"
+    },
+    {
+      "rel": "README.md",
+      "url": "https://t528490844-wq.github.io/q12-p2.1-t6-four-proof-gaps-closure/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness/README.md",
+      "status": 200,
+      "bytes": 4237,
+      "sha256": "d1313e6676abf87e9fca97bf725685eb0c5ec6371ba0978ab3daa4bc278a7b84",
+      "error": null,
+      "attempts": 0,
+      "fetched_utc": "2026-12-26T14:00:40.648281+00:00"
+    }
+  ]
+}

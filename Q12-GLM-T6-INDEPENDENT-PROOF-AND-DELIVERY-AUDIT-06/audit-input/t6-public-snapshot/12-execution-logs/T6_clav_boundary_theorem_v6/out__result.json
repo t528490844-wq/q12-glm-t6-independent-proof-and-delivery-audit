@@ -1,0 +1,105 @@
+{
+  "schema": "t6-clav-union-boundary-theorem/v2-corrected",
+  "all_ok": true,
+  "retraction": {
+    "superseded_run": "T6_clav_boundary_theorem_v2",
+    "false_claim": "For every smooth q in S_R cap S_L, q in I0 and q not in partial(union).",
+    "reason": "The proof only excluded parallel outward normals with k>0; transversal crossing points are on partial(union), not in I0.",
+    "status": "RETRACTED_NORETAINED"
+  },
+  "normal_cone_lemma": {
+    "id": "T6-CLAV-NORMAL",
+    "d_R_dot_d_L": "-42359/1000000",
+    "n_R_dot_d_R": "-2 r_R dr < 0",
+    "n_L_dot_d_R": "2(t_R L2 - t_L g) - 2 r_L dr g/L2 > 0 (g<0, r_L>0, dr>0)",
+    "analytic_strict_lower_bound": "42359/272037500",
+    "consequence": "parallel outward normals on S_R cap S_L imply k=(n_L·d_R)/(n_R·d_R)<0 (opposite normals => I0); transversal points remain on boundary"
+  },
+  "transversal_witness": {
+    "plane": "x = 0 (plane component of S_R cap S_L)",
+    "s": [
+      "-202591767/878778491000",
+      "-4262653521/7030227928",
+      "2263972/204028125"
+    ],
+    "t_R_equals_t_L": [
+      "332021/878778491",
+      "873240375/878778491",
+      "2263972/204028125"
+    ],
+    "n_R": [
+      [
+        "-109816098/109847311375",
+        "-405208358/878778491",
+        "2263972/204028125"
+      ],
+      [
+        "0",
+        "-1",
+        "2263972/204028125"
+      ],
+      [
+        "-1893381/109847311375",
+        "-6986351/878778491",
+        "2263972/204028125"
+      ]
+    ],
+    "n_L": [
+      [
+        "109816098/109847311375",
+        "405208358/878778491",
+        "2263972/204028125"
+      ],
+      [
+        "0",
+        "-1",
+        "2263972/204028125"
+      ],
+      [
+        "-1893381/109847311375",
+        "-6986351/878778491",
+        "2263972/204028125"
+      ]
+    ],
+    "cross_nonzero": true,
+    "common_exterior_direction_v": "n_R + n_L",
+    "v_dot_nR": [
+      "17484666306583491197622098/787805266855468668459515625",
+      "52911296970924/96531454530529635125",
+      "2263972/204028125"
+    ],
+    "v_dot_nL": [
+      "17484666306583491197622098/787805266855468668459515625",
+      "52911296970924/96531454530529635125",
+      "2263972/204028125"
+    ],
+    "in_I0": false,
+    "on_partial_union": true
+  },
+  "correct_union_projection_theorem": {
+    "id": "T6-CLAV-UNION-PROJ",
+    "statement": "dist(p, Omega_R union Omega_L) = min(dist(p,Omega_R), dist(p,Omega_L)); if q* is the projection of p onto Omega_s with dist(p,Omega_s)<=dist(p,Omega_other), then q* in partial(Omega_s)\\int(Omega_other) subset partial(union).",
+    "proof_chain": [
+      "dist(p, A union B) = min(dist(p,A), dist(p,B)) for any nonempty sets",
+      "Omega_s compact convex => unique projection q* onto Omega_s, closed form in Q(sqrt(Q)) over 3 strata (lateral convex quadratic in t; two disk caps) plus interior case",
+      "if q* in int(Omega_other), a small ball around q* lies in Omega_other, so points on segment (p,q*) strictly closer to p than q* belong to Omega_other, contradicting dist(p,Omega_other) >= dist(p,Omega_s)",
+      "therefore q* not in int(Omega_other), so q* in partial(Omega_s)\\int(Omega_other) subset partial(A union B) by the T5 closed-set identity",
+      "conversely every q in partial(A union B) has |p-q| >= min(dist(p,Omega_R),dist(p,Omega_L)) = |p-q*|"
+    ],
+    "candidate_count_upper_bound": 6,
+    "candidate_strata": [
+      "S_R",
+      "D_R^0",
+      "D_R^1",
+      "S_L",
+      "D_L^0",
+      "D_L^1"
+    ],
+    "conic_strata_needed_for_sdf_decision": false,
+    "exact_equality_decision": "d^2 in Q(sqrt(Q)); compare d^2 with delta^2 by exact sign() (no floats, no epsilon)"
+  },
+  "frozen_inputs_sha256": {
+    "q12/regions.js": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+    "q12/ruleVersion.js": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4"
+  }
+}

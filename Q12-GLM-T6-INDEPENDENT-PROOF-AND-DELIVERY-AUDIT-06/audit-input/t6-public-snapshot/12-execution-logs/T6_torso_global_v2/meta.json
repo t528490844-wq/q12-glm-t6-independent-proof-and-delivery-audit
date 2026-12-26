@@ -1,0 +1,120 @@
+{
+  "schema": "q12-t6-isolated-execution-meta/v1",
+  "task_id": "T6_torso_global_v2",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\work\\t6_torso_global.py"
+  ],
+  "private_script_sha256": "32a8970900a137b4f86c1ac34a441eea0ac34ee415affb5686a3c32c37c3d59b",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T07:12:57.782432+00:00",
+  "end_utc": "2026-12-26T07:12:57.870996+00:00",
+  "wall_duration_s": 0.088561,
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 600.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\runs\\T6_torso_global_v2\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/regions.js",
+      "expected_sha256": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+      "actual_sha256_pre": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/ruleVersion.js",
+      "expected_sha256": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+      "actual_sha256_pre": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/12-execution-logs/T5_torso_15cases_v2/out__result.json",
+      "expected_sha256": "b6aab2a4de75a6150cf7b6cf4bc8a37b1c3c8e303e847ee590946b0ef7614e9c",
+      "actual_sha256_pre": "b6aab2a4de75a6150cf7b6cf4bc8a37b1c3c8e303e847ee590946b0ef7614e9c",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/11-research-scripts-and-oracles/torso_knot_tie_exact.py",
+      "expected_sha256": "1445d5875b9e3d9927a433fddc7861f704883e136f41c1ac5eb778efe5eb6e6d",
+      "actual_sha256_pre": "1445d5875b9e3d9927a433fddc7861f704883e136f41c1ac5eb778efe5eb6e6d",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/19-manifest.json",
+      "expected_sha256": "b16c5ff769ab85b0c294dcb6ef983b28aba06fe3e78908e28ba3a20aaf8f7d9d",
+      "actual_sha256_pre": "b16c5ff769ab85b0c294dcb6ef983b28aba06fe3e78908e28ba3a20aaf8f7d9d",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/scripts/t6_torso_global.py",
+      "expected_sha256": "32a8970900a137b4f86c1ac34a441eea0ac34ee415affb5686a3c32c37c3d59b",
+      "actual_sha256_pre": "32a8970900a137b4f86c1ac34a441eea0ac34ee415affb5686a3c32c37c3d59b",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/regions.js",
+      "actual_sha256_post": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/ruleVersion.js",
+      "actual_sha256_post": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/12-execution-logs/T5_torso_15cases_v2/out__result.json",
+      "actual_sha256_post": "b6aab2a4de75a6150cf7b6cf4bc8a37b1c3c8e303e847ee590946b0ef7614e9c",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t5_isolated_work/readonly_snapshot/t4_frozen_364/11-research-scripts-and-oracles/torso_knot_tie_exact.py",
+      "actual_sha256_post": "1445d5875b9e3d9927a433fddc7861f704883e136f41c1ac5eb778efe5eb6e6d",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/readonly_snapshot/t5_168/19-manifest.json",
+      "actual_sha256_post": "b16c5ff769ab85b0c294dcb6ef983b28aba06fe3e78908e28ba3a20aaf8f7d9d",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t6_isolated_work/scripts/t6_torso_global.py",
+      "actual_sha256_post": "32a8970900a137b4f86c1ac34a441eea0ac34ee415affb5686a3c32c37c3d59b",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [
+    {
+      "rel": "result.json",
+      "bytes": 11937,
+      "sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c"
+    }
+  ],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": true,
+  "runner_all_ok": true
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "t6-clav-conic-sturm-decision/v1",
+  "all_ok": true,
+  "query_p": [
+    "0",
+    "2/5",
+    "0"
+  ],
+  "delta": "1/100",
+  "delta2": "1/10000",
+  "domain": "0<=t_R<=1 and 0<=t_L<=1",
+  "decisions": [
+    {
+      "status": "CERTIFIED",
+      "P_deg": 4,
+      "P_sf_deg": 4,
+      "isolated_roots": 2,
+      "accepted_roots": 0,
+      "exists_within_delta": false,
+      "accepted": [],
+      "stratum": "S_R_cap_S_L_comp1"
+    },
+    {
+      "status": "CERTIFIED",
+      "P_deg": 4,
+      "P_sf_deg": 4,
+      "isolated_roots": 2,
+      "accepted_roots": 0,
+      "exists_within_delta": false,
+      "accepted": [],
+      "stratum": "S_R_cap_S_L_comp2"
+    },
+    {
+      "status": "CERTIFIED",
+      "P_deg": 4,
+      "P_sf_deg": 4,
+      "isolated_roots": 2,
+      "accepted_roots": 0,
+      "exists_within_delta": false,
+      "accepted": [],
+      "stratum": "S_R_cap_D_L^0"
+    },
+    {
+      "status": "CERTIFIED",
+      "P_deg": 4,
+      "P_sf_deg": 4,
+      "isolated_roots": 2,
+      "accepted_roots": 0,
+      "exists_within_delta": false,
+      "accepted": [],
+      "stratum": "S_R_cap_D_L^1"
+    },
+    {
+      "status": "CERTIFIED",
+      "P_deg": 4,
+      "P_sf_deg": 4,
+      "isolated_roots": 2,
+      "accepted_roots": 0,
+      "exists_within_delta": false,
+      "accepted": [],
+      "stratum": "S_L_cap_D_R^0"
+    },
+    {
+      "status": "CERTIFIED",
+      "P_deg": 4,
+      "P_sf_deg": 4,
+      "isolated_roots": 2,
+      "accepted_roots": 0,
+      "exists_within_delta": false,
+      "accepted": [],
+      "stratum": "S_L_cap_D_R^1"
+    }
+  ],
+  "frozen_inputs_sha256": {
+    "q12/regions.js": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+    "q12/ruleVersion.js": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+    "t4_poly_py": "d473f54c788d5bf8544149a5cd2ca7b3b45d180b594d5c9bd106f63c6b393a48"
+  }
+}

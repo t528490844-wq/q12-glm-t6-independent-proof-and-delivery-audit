@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_boundary_theorem_v1\work\t6_clav_boundary_theorem.py", line 20, in <module>
+    import t6_clav_conic_solver as CS
+ModuleNotFoundError: No module named 't6_clav_conic_solver'

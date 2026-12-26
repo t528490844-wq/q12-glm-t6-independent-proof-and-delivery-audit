@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v5\work\t6_hand_lr_exact.py", line 412, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v5\work\t6_hand_lr_exact.py", line 364, in main
+    conflict_L = find_semantic_conflict(-1)
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v5\work\t6_hand_lr_exact.py", line 291, in find_semantic_conflict
+    _, lx_exact_lo = inv_sqrt_bounds(A_exact.hi, 30)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v5\work\t6_hand_lr_exact.py", line 273, in inv_sqrt_bounds
+    s = math.isqrt(q.numerator * q.denominator * M * M)
+                   ^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'numerator'

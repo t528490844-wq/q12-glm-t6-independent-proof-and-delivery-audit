@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v4\work\t6_hand_lr_exact.py", line 403, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v4\work\t6_hand_lr_exact.py", line 343, in main
+    eL = palm_form_iv(-1, lx, lz, y)
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v4\work\t6_hand_lr_exact.py", line 157, in palm_form_iv
+    A = C_IV * C_IV / (rx * rx) + S_IV * S_IV / (rz * rz)
+        ~~~~~~~~~~~~^~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'IV' and 'Fraction'

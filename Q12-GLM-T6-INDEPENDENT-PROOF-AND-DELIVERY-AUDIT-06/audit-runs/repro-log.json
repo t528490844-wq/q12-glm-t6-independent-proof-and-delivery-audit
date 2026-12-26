@@ -1,0 +1,179 @@
+{
+  "schema": "q12-glm-t6-reproduction-log/v1",
+  "reproduced_count": 6,
+  "attempted_count": 6,
+  "blocked_count": 3,
+  "reproduced": [
+    {
+      "script": "t6_torso_global.py",
+      "published_run": "T6_torso_global_v2",
+      "command": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-X",
+        "utf8",
+        "-I",
+        "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro\\t6_torso_global.py"
+      ],
+      "cwd": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro",
+      "script_sha256_in_snapshot": "32a8970900a137b4f86c1ac34a441eea0ac34ee415affb5686a3c32c37c3d59b",
+      "patched_script_sha256": "9467723723e93d0f5ebd6448ba28c52f368f5eb5977682a1678e6c9cff77f065",
+      "patch_note": "only Q12/T4F external file-hash lookups replaced by placeholder; computation unchanged",
+      "exit_code": 0,
+      "stdout": "{\"all_ok\": true, \"knots_ok\": true, \"stratum_counts\": {\"Omega_6_2D_smooth_pieces\": 23, \"Omega_7_2D_smooth_pieces\": 13, \"Omega_6_1D_seams_upper_bound\": 46, \"Omega_7_1D_seams_upper_bound\": 24, \"Omega_6_0D_vertices_upper_bound\": 52, \"Omega_7_0D_vertices_upper_bound\": 36}, \"bezout_bound\": 11174400, \"L1_L7_ok\": true}",
+      "stderr": "",
+      "result_json_sha256": "c49f894469a7243a1898ef87f11fe0dd897ff933c1a0538c0b23cc8c8afdbad0",
+      "published_result_sha256": "87f50108f53fda352138bd69c493f8581b73ec76ed1cfa2d778b293aec87049c",
+      "match_published_excluding_external_hash_fields": true,
+      "diff_keys": [],
+      "start_utc": "2026-12-26T14:03:12.321284+00:00",
+      "published_all_ok": true,
+      "repro_all_ok": true
+    },
+    {
+      "script": "t6_clav_exact.py",
+      "published_run": "T6_clav_exact_v3",
+      "command": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-X",
+        "utf8",
+        "-I",
+        "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro\\t6_clav_exact.py"
+      ],
+      "cwd": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro",
+      "script_sha256_in_snapshot": "32b6c0abdc10665e2327347dd410865871f3097c651fb246ff0d60936e2eb1b5",
+      "patched_script_sha256": "af3c5f11a972695fd3e6bb6912b2798820256019d6ac0493c11dd11687448d48",
+      "patch_note": "only Q12/T4F external file-hash lookups replaced by placeholder; computation unchanged",
+      "exit_code": 0,
+      "stdout": "{\"all_ok\": true, \"tests\": 11, \"occluded_candidates\": 16}",
+      "stderr": "",
+      "result_json_sha256": "ca5bd87a2e89a8f859ae86acb707934e5ad054ac3ef5ff961ad230c0794b3bb6",
+      "published_result_sha256": "be0716781c79a5069f0e8e812802953e35a452a38816198d03b9b10721722ab9",
+      "match_published_excluding_external_hash_fields": true,
+      "diff_keys": [],
+      "start_utc": "2026-12-26T14:03:12.403125+00:00",
+      "published_all_ok": true,
+      "repro_all_ok": true
+    },
+    {
+      "script": "t6_clav_conic_decomposition.py",
+      "published_run": "T6_clav_conic_v1",
+      "command": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-X",
+        "utf8",
+        "-I",
+        "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro\\t6_clav_conic_decomposition.py"
+      ],
+      "cwd": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro",
+      "script_sha256_in_snapshot": "4aa45e0c1be4b607d55ffba1287ee26062bf1f64bd7330046cb14185869ee3c6",
+      "patched_script_sha256": "18811d56867df8fc290df41ee204abaa7cffa40e859b99e45a86b9f4ed83de8a",
+      "patch_note": "only Q12/T4F external file-hash lookups replaced by placeholder; computation unchanged",
+      "exit_code": 0,
+      "stdout": "{\"all_ok\": true, \"C0\": \"-232/65293\", \"strata_classes\": 13}",
+      "stderr": "",
+      "result_json_sha256": "343fcfa45a658a23dc172ecab32a395f8ad6bd83fc0a7d66de0cac7bb73738d9",
+      "published_result_sha256": "e43548591b29ffb9039cc6134fec9510449b9e6ad766164dfe7537b01dda1e1c",
+      "match_published_excluding_external_hash_fields": true,
+      "diff_keys": [],
+      "start_utc": "2026-12-26T14:03:12.510387+00:00",
+      "published_all_ok": true,
+      "repro_all_ok": true
+    },
+    {
+      "script": "t6_clav_gamma_complete.py",
+      "published_run": "T6_clav_gamma_complete_v11",
+      "command": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-X",
+        "utf8",
+        "-I",
+        "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro\\t6_clav_gamma_complete.py"
+      ],
+      "cwd": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro",
+      "script_sha256_in_snapshot": "5f9149d4a7e846fc8c223cf41f9f9cbbd5f01d5788c77d50de1a516c0a74a8d1",
+      "patched_script_sha256": "dcef43dce10880848cc50024c87b6050b71bd3a08ed00759c89dbdac57307200",
+      "patch_note": "only Q12/T4F external file-hash lookups replaced by placeholder; computation unchanged",
+      "exit_code": 0,
+      "stdout": "{\"all_ok\": true, \"tests\": 14, \"grid_points\": 272, \"cross_check\": true, \"occlusion\": true, \"grid_ok\": true, \"unresolved\": 0}",
+      "stderr": "",
+      "result_json_sha256": "c48550254b37830d93391066c376d606d4a9f43476a7e04cf9bd6794981cb658",
+      "published_result_sha256": "58f6c1b2e0c9d6c698a96d366fea23c19780919f3e28903ce6afb6b13cc4a05e",
+      "match_published_excluding_external_hash_fields": true,
+      "diff_keys": [],
+      "start_utc": "2026-12-26T14:03:12.628430+00:00",
+      "published_all_ok": true,
+      "repro_all_ok": true
+    },
+    {
+      "script": "t6_hand_lr_exact.py",
+      "published_run": "T6_hand_lr_exact_v6",
+      "command": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-X",
+        "utf8",
+        "-I",
+        "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro\\t6_hand_lr_exact.py"
+      ],
+      "cwd": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro",
+      "script_sha256_in_snapshot": "33e862a1cddade4ebdb47af98f7769a6a20068b4b5b54fafd2f0806f365e4e38",
+      "patched_script_sha256": "b846e0664bd67dc049a658cb85adcc0737daf1b63be5ff985b61a21934ef2402",
+      "patch_note": "only Q12/T4F external file-hash lookups replaced by placeholder; computation unchanged",
+      "exit_code": 0,
+      "stdout": "{\"all_ok\": true, \"mirror\": true, \"conflict_L\": true, \"conflict_R\": true, \"delta64\": \"56437094652196033/1298074214633706907132624082305024\"}",
+      "stderr": "",
+      "result_json_sha256": "7b76b8bdb3271cfa729a2446444cb21b3f9a52ea6f60255cdea2e01fadbd1b26",
+      "published_result_sha256": "25fd5b3070b191fbb7ff8bc2f921f0d349efb1f8ec951a4720ef3979b1ebf1c0",
+      "match_published_excluding_external_hash_fields": true,
+      "diff_keys": [],
+      "start_utc": "2026-12-26T14:03:14.760714+00:00",
+      "published_all_ok": true,
+      "repro_all_ok": true
+    },
+    {
+      "script": "t6_cross_18_parts.py",
+      "published_run": "T6_cross_18_v2",
+      "command": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-X",
+        "utf8",
+        "-I",
+        "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro\\t6_cross_18_parts.py"
+      ],
+      "cwd": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-GLM-T6-INDEPENDENT-PROOF-AND-DELIVERY-AUDIT-06\\audit-repro",
+      "script_sha256_in_snapshot": "6e3c181290546613716a1ec5ef7bd18825ffeaa327d54196bbab257d9aeda9d6",
+      "patched_script_sha256": "0c0f3bc59c2bc58d140f82e81eb568e066164e8a82cf3331b92d5ed49488dc91",
+      "patch_note": "only Q12/T4F external file-hash lookups replaced by placeholder; computation unchanged",
+      "exit_code": 0,
+      "stdout": "{\"all_ok\": true, \"witnesses_14_12\": 15, \"junctions\": 11, \"status_counts\": {\"PROVEN\": 14, \"PARTIAL\": 2, \"CONDITIONAL\": 2, \"NOT-PROVEN\": 0, \"NOT-RUN\": 0, \"UNVERIFIED\": 0, \"BLOCKED\": 0}}",
+      "stderr": "",
+      "result_json_sha256": "81e9bf73ed604997ca9a61ae9a377dc0ed6e2d4593d1b739b682c4d6d44be7f6",
+      "published_result_sha256": "e7685222faee432e103d520c29eb45a3a29cb0765fa83e6d757f8eed242cf9e1",
+      "match_published_excluding_external_hash_fields": true,
+      "diff_keys": [],
+      "start_utc": "2026-12-26T14:03:14.847530+00:00",
+      "published_all_ok": true,
+      "repro_all_ok": true
+    }
+  ],
+  "blocked": [
+    {
+      "script": "t6_head_full_family.py",
+      "published_run": "T6_head_full_v1",
+      "reason": "imports t4_poly (not included in T6 public snapshot); reads T4 frozen out-result logs not included in snapshot",
+      "reproducible": false
+    },
+    {
+      "script": "t6_clav_conic_solver.py",
+      "published_run": "T6_clav_conic_solver_v2",
+      "reason": "imports t4_poly (not included in T6 public snapshot)",
+      "reproducible": false
+    },
+    {
+      "script": "t6_clav_boundary_theorem.py",
+      "published_run": "T6_clav_boundary_theorem_v6",
+      "reason": "imports t6_clav_conic_solver -> t4_poly (not included in T6 public snapshot)",
+      "reproducible": false
+    }
+  ],
+  "all_ok": true
+}

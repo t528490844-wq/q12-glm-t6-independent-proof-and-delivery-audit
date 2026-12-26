@@ -1,0 +1,356 @@
+{
+  "schema": "t6-cross-18-part-exactness/v1",
+  "all_ok": true,
+  "predicate_source": "q12/regions.js regionContains 1..18 + q12/ruleVersion.js SOURCE_FORM_CONSTANTS",
+  "wrist_L_forearm_L_overlap": {
+    "pair": [
+      14,
+      12
+    ],
+    "witness_count": 15,
+    "first_witness": [
+      "-51/200",
+      "41/500",
+      "-3/50"
+    ],
+    "status": "EXACT_RATIONAL_OVERLAP_CONFIRMED (allowed by MUTEX_MASK=0x60; not a defect unless policy forbids)"
+  },
+  "shell_inner_mutex_certificate": {
+    "shell_rho_lower": "93/100 * R(y)",
+    "inner_rho_upper": "86/100 * R(y)",
+    "gap": "7/100 * R(y) > 0 since R(y)>0 on [-3/10,1/2]",
+    "MUTEX_MASK": "0x00000060 = bits 5,6 = part_id 6,7",
+    "disjoint_proven": true
+  },
+  "junction_overlap_witnesses": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "junction": [
+        "0",
+        "79/100",
+        "0"
+      ],
+      "overlap_witness": [
+        "-1/250",
+        "393/500",
+        "-1/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "junction": [
+        "0",
+        "23/40",
+        "0"
+      ],
+      "overlap_witness": [
+        "-1/1000",
+        "571/1000",
+        "-1/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "junction": [
+        "29/125",
+        "117/250",
+        "1/250"
+      ],
+      "overlap_witness": [
+        "57/250",
+        "58/125",
+        "1/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        5,
+        9
+      ],
+      "junction": [
+        "43/200",
+        "11/25",
+        "3/500"
+      ],
+      "overlap_witness": [
+        "211/1000",
+        "109/250",
+        "1/250"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        9,
+        11
+      ],
+      "junction": [
+        "51/200",
+        "4/25",
+        "1/50"
+      ],
+      "overlap_witness": [
+        "251/1000",
+        "4/25",
+        "9/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        11,
+        13
+      ],
+      "junction": [
+        "51/200",
+        "4/25",
+        "1/50"
+      ],
+      "overlap_witness": [
+        "251/1000",
+        "39/250",
+        "9/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        13,
+        15
+      ],
+      "junction": [
+        "51/200",
+        "-41/500",
+        "3/50"
+      ],
+      "overlap_witness": [
+        "251/1000",
+        "-41/500",
+        "29/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        14,
+        12
+      ],
+      "junction": [
+        "-51/200",
+        "41/500",
+        "-3/50"
+      ],
+      "overlap_witness": [
+        "-259/1000",
+        "39/500",
+        "-31/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        15,
+        17
+      ],
+      "junction": [
+        "51/200",
+        "-14/125",
+        "3/50"
+      ],
+      "overlap_witness": [
+        "251/1000",
+        "-111/1000",
+        "29/500"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        6,
+        18
+      ],
+      "junction": [
+        "0",
+        "-3/20",
+        "23/250"
+      ],
+      "overlap_witness": [
+        "-1/250",
+        "-77/500",
+        "9/100"
+      ],
+      "overlap_certified": true
+    },
+    {
+      "pair": [
+        7,
+        18
+      ],
+      "junction": [
+        "0",
+        "-21/100",
+        "0"
+      ],
+      "overlap_witness": [
+        "-1/250",
+        "-107/500",
+        "-1/500"
+      ],
+      "overlap_certified": true
+    }
+  ],
+  "part_status_matrix": [
+    {
+      "part_id": 1,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "T6_head_full_v1 + T5_head_sturm_v1; UG-HEAD-01-REMAIN symbolic Sturm conditions NOT-PROVEN",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 2,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational frustumFlat; convex closed form",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 3,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "T6_clav_gamma_complete_v11 + T6_clav_boundary_theorem_v6; 6 closed-form candidates in Q(sqrt(Q))",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 4,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational ellipsoid",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 5,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational ellipsoid",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 6,
+      "exact_sdf_research_status": "PARTIAL",
+      "evidence": "T6_torso_global_v2: semialgebraic stratification + bound 11174400; executable global exact algorithm NOT-PROVEN",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 7,
+      "exact_sdf_research_status": "PARTIAL",
+      "evidence": "same as part 6",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 8,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational frustumFlat",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 9,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational frustumFlat",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 10,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational ellipsoid",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 11,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational ellipsoid",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 12,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational frustumFlat",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 13,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational frustumFlat",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 14,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational ellipsoid",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 15,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational ellipsoid",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 16,
+      "exact_sdf_research_status": "CONDITIONAL",
+      "evidence": "T6_hand_lr_exact_v6: palm algebraic over Q(c); path B binary64 semantic conflict proven; global exact union SDF NOT-PROVEN",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 17,
+      "exact_sdf_research_status": "CONDITIONAL",
+      "evidence": "T6_hand_lr_exact_v6: separate HAND_R audit; same conditional status",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    },
+    {
+      "part_id": 18,
+      "exact_sdf_research_status": "PROVEN",
+      "evidence": "exact rational ellipsoid",
+      "L4_formal_test_status": "NOT-RUN",
+      "L5_production_certificate_status": "NOT-RUN"
+    }
+  ],
+  "status_counts": {
+    "PROVEN": 14,
+    "PARTIAL": 2,
+    "CONDITIONAL": 2,
+    "NOT-PROVEN": 0,
+    "NOT-RUN": 0,
+    "UNVERIFIED": 0,
+    "BLOCKED": 0
+  },
+  "L4_L5_upgrade": false,
+  "frozen_inputs_sha256": {
+    "q12/regions.js": "NOT_AVAILABLE_IN_T6_PUBLIC_SNAPSHOT",
+    "q12/ruleVersion.js": "NOT_AVAILABLE_IN_T6_PUBLIC_SNAPSHOT"
+  }
+}

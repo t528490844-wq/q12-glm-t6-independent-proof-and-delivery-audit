@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v1\work\t6_hand_lr_exact.py", line 397, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_hand_lr_exact_v1\work\t6_hand_lr_exact.py", line 318, in main
+    assert w is not None
+           ^^^^^^^^^^^^^
+AssertionError

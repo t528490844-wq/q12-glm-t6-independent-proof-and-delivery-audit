@@ -1,0 +1,10 @@
+C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_boundary_theorem_v4\work\t6_clav_boundary_theorem.py:16: SyntaxWarning: invalid escape sequence '\ '
+  dist(p,Omega_s) <= dist(p,Omega_other), then q* in partial(Omega_s) \ int(Omega_other),
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_boundary_theorem_v4\work\t6_clav_boundary_theorem.py", line 184, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_boundary_theorem_v4\work\t6_clav_boundary_theorem.py", line 109, in main
+    assert CE.QE(F(0), F(0), disc) < tR < CE.QE(F(1), F(0), disc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,10 @@
+{
+  "schema": "t6-readonly-t5-baseline/v1",
+  "t5_dir": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-Fourth-Round-Evidence-Verification-And-Proof-Closure",
+  "snapshot_dir": "C:/Users/SHAONVDEMENG/WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\readonly_snapshot\\t5_168",
+  "file_count": 168,
+  "total_bytes": 1376043,
+  "aggregate_sha256": "71f1f91190fb13d0ce5cc331aba206f48e533d4e01a38ced546ff12f02ad69e0",
+  "t4_frozen_input_sha256": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+  "output_dir": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness"
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_gamma_complete_v3\work\t6_clav_gamma_complete.py", line 258, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t6_isolated_work\runs\T6_clav_gamma_complete_v3\work\t6_clav_gamma_complete.py", line 216, in main
+    if not win["inside"] and not d["q_star_not_in_int_other"]:
+           ^^^
+NameError: name 'win' is not defined. Did you mean: 'bin'?

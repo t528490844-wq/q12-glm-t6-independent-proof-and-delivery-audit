@@ -1,0 +1,234 @@
+{
+  "schema": "q12-glm-t6-18part-recount/v1",
+  "rows": [
+    {
+      "part_id": 1,
+      "status_in_18part_md_table": "PARTIAL",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "PARTIAL",
+      "consistent": false
+    },
+    {
+      "part_id": 2,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 3,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "PROVEN",
+      "consistent": true
+    },
+    {
+      "part_id": 4,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 5,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 6,
+      "status_in_18part_md_table": "PARTIAL",
+      "status_in_T6_cross_18_result_json": "PARTIAL",
+      "status_in_216_matrix_t6_review": "PARTIAL",
+      "consistent": true
+    },
+    {
+      "part_id": 7,
+      "status_in_18part_md_table": "PARTIAL",
+      "status_in_T6_cross_18_result_json": "PARTIAL",
+      "status_in_216_matrix_t6_review": "PARTIAL",
+      "consistent": true
+    },
+    {
+      "part_id": 8,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 9,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 10,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 11,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 12,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 13,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 14,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 15,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    },
+    {
+      "part_id": 16,
+      "status_in_18part_md_table": "CONDITIONAL",
+      "status_in_T6_cross_18_result_json": "CONDITIONAL",
+      "status_in_216_matrix_t6_review": "CONDITIONAL",
+      "consistent": true
+    },
+    {
+      "part_id": 17,
+      "status_in_18part_md_table": "CONDITIONAL",
+      "status_in_T6_cross_18_result_json": "CONDITIONAL",
+      "status_in_216_matrix_t6_review": "CONDITIONAL",
+      "consistent": true
+    },
+    {
+      "part_id": 18,
+      "status_in_18part_md_table": "PROVEN",
+      "status_in_T6_cross_18_result_json": "PROVEN",
+      "status_in_216_matrix_t6_review": "UNCHANGED_FROM_T4",
+      "consistent": true
+    }
+  ],
+  "counts_from_18part_md_table": {
+    "PARTIAL": 3,
+    "PROVEN": 13,
+    "CONDITIONAL": 2
+  },
+  "counts_from_cross_result_json": {
+    "PROVEN": 14,
+    "PARTIAL": 2,
+    "CONDITIONAL": 2
+  },
+  "counts_from_216_matrix": {
+    "PROVEN": 1,
+    "PARTIAL": 3,
+    "CONDITIONAL": 2,
+    "UNCHANGED": 12
+  },
+  "summary_claims": {
+    "README": "14 PROVEN / 2 PARTIAL (6,7) / 2 CONDITIONAL (16,17)",
+    "18part_md_header": "14 PROVEN / 2 PARTIAL / 2 CONDITIONAL",
+    "18part_md_count_line": "PROVEN 14 / PARTIAL 2 / CONDITIONAL 2",
+    "cross_result_json_status_counts": {
+      "PROVEN": 14,
+      "PARTIAL": 2,
+      "CONDITIONAL": 2,
+      "NOT-PROVEN": 0,
+      "NOT-RUN": 0,
+      "UNVERIFIED": 0,
+      "BLOCKED": 0
+    },
+    "gate_report_claims": [
+      "14 PROVEN / 2 PARTIAL / 2 CONDITIONAL（研究层）；组合整体 PARTIAL"
+    ]
+  },
+  "discrepancy": {
+    "head_part1": {
+      "md_table": "PARTIAL",
+      "result_json": "PROVEN",
+      "matrix_216": "PARTIAL",
+      "head_proof_doc_status": "PARTIAL (UG-HEAD-01-REMAIN NOT-PROVEN)"
+    },
+    "delta_proven": -1,
+    "delta_partial": 1
+  },
+  "cross_checks": {
+    "wrist_forearm_overlap_witness_count": 15,
+    "wrist_forearm_first_witness": [
+      "-51/200",
+      "41/500",
+      "-3/50"
+    ],
+    "wrist_forearm_status": "EXACT_RATIONAL_OVERLAP_CONFIRMED (allowed by MUTEX_MASK=0x60; not a defect unless policy forbids)",
+    "mutex_mask": "0x00000060 = bits 5,6 = part_id 6,7",
+    "mutex_gap": "7/100 * R(y) > 0 since R(y)>0 on [-3/10,1/2]",
+    "mutex_disjoint_proven": true,
+    "junction_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        6,
+        18
+      ],
+      [
+        7,
+        18
+      ]
+    ],
+    "junction_all_certified": true
+  },
+  "all_ok": true
+}

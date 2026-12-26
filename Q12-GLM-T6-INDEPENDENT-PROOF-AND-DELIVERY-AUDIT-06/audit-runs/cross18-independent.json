@@ -1,0 +1,147 @@
+{
+  "schema": "q12-glm-t6-cross18-independent/v1",
+  "overlap_14_12_witness_count_independent": 15,
+  "overlap_14_12_first_independent": [
+    "-51/200",
+    "41/500",
+    "-3/50"
+  ],
+  "overlap_matches_published": true,
+  "junction_checks": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "witness": [
+        "-1/250",
+        "393/500",
+        "-1/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "witness": [
+        "-1/1000",
+        "571/1000",
+        "-1/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "witness": [
+        "57/250",
+        "58/125",
+        "1/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        5,
+        9
+      ],
+      "witness": [
+        "211/1000",
+        "109/250",
+        "1/250"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        9,
+        11
+      ],
+      "witness": [
+        "251/1000",
+        "4/25",
+        "9/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        11,
+        13
+      ],
+      "witness": [
+        "251/1000",
+        "39/250",
+        "9/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        13,
+        15
+      ],
+      "witness": [
+        "251/1000",
+        "-41/500",
+        "29/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        14,
+        12
+      ],
+      "witness": [
+        "-259/1000",
+        "39/500",
+        "-31/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        15,
+        17
+      ],
+      "witness": [
+        "251/1000",
+        "-111/1000",
+        "29/500"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        6,
+        18
+      ],
+      "witness": [
+        "-1/250",
+        "-77/500",
+        "9/100"
+      ],
+      "both_inside_independent": true
+    },
+    {
+      "pair": [
+        7,
+        18
+      ],
+      "witness": [
+        "-1/250",
+        "-107/500",
+        "-1/500"
+      ],
+      "both_inside_independent": true
+    }
+  ],
+  "junction_all_ok": true,
+  "mutex_gap_arithmetic": true,
+  "all_ok": true
+}

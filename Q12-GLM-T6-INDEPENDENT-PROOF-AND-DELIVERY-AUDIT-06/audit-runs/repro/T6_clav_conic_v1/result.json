@@ -1,0 +1,112 @@
+{
+  "schema": "t6-clav-conic-decomposition/v1",
+  "all_ok": true,
+  "L2": "65289/1000000",
+  "ra": "29/500",
+  "rb": "3/50",
+  "dr": "1/500",
+  "d_R_plus_d_L": [
+    "0",
+    "-107/500",
+    "1/125"
+  ],
+  "d_R_minus_d_L": [
+    "58/125",
+    "0",
+    "0"
+  ],
+  "factorization": "f_R - f_L = -(xi-eta)*[(L2+dr^2)(xi+eta) + 2*ra*dr]",
+  "checks": {
+    "factorization_exact_on_1331_grid": true,
+    "component_1_plane": "x = 0 (xi = eta)",
+    "component_2_plane": "d_R+d_L = (0, -107/500, 1/125); w·(d_R+d_L) = -1893381/8161625000",
+    "C0": "-232/65293",
+    "C0_times_L2": "-1893381/8161625000"
+  },
+  "complete_stratum_types": [
+    {
+      "id": "S_R",
+      "type": "lateral quadric",
+      "equation": "f_R(x)=0, 0<=t_R<=1",
+      "closest_point_solution": "strictly convex quadratic min in t, closed form in Q(sqrt(Q))"
+    },
+    {
+      "id": "S_L",
+      "type": "lateral quadric",
+      "equation": "f_L(x)=0, 0<=t_L<=1",
+      "closest_point_solution": "strictly convex quadratic min in t, closed form in Q(sqrt(Q))"
+    },
+    {
+      "id": "D_R^0",
+      "type": "flat disk",
+      "equation": "t_R=0, ||q_R||<=ra",
+      "closest_point_solution": "closed form"
+    },
+    {
+      "id": "D_R^1",
+      "type": "flat disk",
+      "equation": "t_R=1, ||q_R||<=rb",
+      "closest_point_solution": "closed form"
+    },
+    {
+      "id": "D_L^0",
+      "type": "flat disk",
+      "equation": "t_L=0, ||q_L||<=ra",
+      "closest_point_solution": "closed form"
+    },
+    {
+      "id": "D_L^1",
+      "type": "flat disk",
+      "equation": "t_L=1, ||q_L||<=rb",
+      "closest_point_solution": "closed form"
+    },
+    {
+      "id": "S_R_cap_S_L_comp1",
+      "type": "plane conic",
+      "plane": "x=0",
+      "equation": "f_R=0 & x=0",
+      "solution": "2D KKT -> univariate deg<=6 + Sturm"
+    },
+    {
+      "id": "S_R_cap_S_L_comp2",
+      "type": "plane conic",
+      "plane": "w·(d_R+d_L)=C0*L2",
+      "equation": "f_R=0 & w·(d_R+d_L)=C0*L2",
+      "solution": "2D KKT -> univariate deg<=6 + Sturm"
+    },
+    {
+      "id": "S_R_cap_D_L^0",
+      "type": "plane conic",
+      "plane": "t_L=0",
+      "solution": "2D KKT -> univariate deg<=6 + Sturm"
+    },
+    {
+      "id": "S_R_cap_D_L^1",
+      "type": "plane conic",
+      "plane": "t_L=1",
+      "solution": "2D KKT -> univariate deg<=6 + Sturm"
+    },
+    {
+      "id": "S_L_cap_D_R^0",
+      "type": "plane conic",
+      "plane": "t_R=0",
+      "solution": "2D KKT -> univariate deg<=6 + Sturm"
+    },
+    {
+      "id": "S_L_cap_D_R^1",
+      "type": "plane conic",
+      "plane": "t_R=1",
+      "solution": "2D KKT -> univariate deg<=6 + Sturm"
+    },
+    {
+      "id": "D_R^i_cap_D_L^j",
+      "type": "line segment (i,j in {0,1})",
+      "solution": "closed-form 1D quadratic minimization on interval"
+    }
+  ],
+  "finite_termination_theorem": "Every stratum reduces to (i) closed-form quadratic minimization over [0,1] in Q(sqrt(Q)), (ii) 2D plane-conic KKT with an explicit univariate polynomial of degree <=6 solved by exact Sturm isolation, or (iii) 1D closed-form segment minimization. No quartic space-curve solver or transcendental root is needed; all steps have finite exact bounds.",
+  "frozen_inputs_sha256": {
+    "q12/regions.js": "NOT_AVAILABLE_IN_T6_PUBLIC_SNAPSHOT",
+    "q12/ruleVersion.js": "NOT_AVAILABLE_IN_T6_PUBLIC_SNAPSHOT"
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "schema": "t6-execution-summary/v1",
+  "task": "Q12-P2.1-T6-FOUR-PROOF-GAPS-CLOSURE-AND-EXACTNESS-READINESS-07",
+  "final_runs": [
+    "T6_torso_global_v2",
+    "T6_head_full_v1",
+    "T6_clav_exact_v3",
+    "T6_clav_conic_v1",
+    "T6_clav_conic_solver_v2",
+    "T6_clav_boundary_theorem_v6",
+    "T6_clav_gamma_complete_v11",
+    "T6_hand_lr_exact_v6",
+    "T6_cross_18_v2"
+  ],
+  "retracted_runs": {
+    "T6_clav_boundary_theorem_v2": "RETRACTED_SUPERSEDED_BY_v6"
+  },
+  "run_count": 34,
+  "final_ok_count": 9,
+  "failed_iteration_count": 24,
+  "runs": [
+    {
+      "task_id": "T6_clav_boundary_theorem_v1",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.085296,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "ModuleNotFoundError: No module named 't6_clav_conic_solver'"
+    },
+    {
+      "task_id": "T6_clav_boundary_theorem_v2",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.092495,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "RETRACTED_SUPERSEDED_BY_v6",
+      "last_log_line": "{\"all_ok\": true, \"g\": \"-42359/1000000\", \"min_nL_dR\": \"1228411/8161125000\"}"
+    },
+    {
+      "task_id": "T6_clav_boundary_theorem_v3",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.111703,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AssertionError"
+    },
+    {
+      "task_id": "T6_clav_boundary_theorem_v4",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.112355,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AssertionError"
+    },
+    {
+      "task_id": "T6_clav_boundary_theorem_v5",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.119944,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AttributeError: module 't6_clav_exact' has no attribute 'cross'"
+    },
+    {
+      "task_id": "T6_clav_boundary_theorem_v6",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.104673,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"g\": \"-42359/1000000\", \"analytic_lb\": \"42359/272037500\", \"witness_transversal\": true}"
+    },
+    {
+      "task_id": "T6_clav_conic_solver_v1",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.106514,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "TypeError: argument should be a string or a Rational instance"
+    },
+    {
+      "task_id": "T6_clav_conic_solver_v2",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.206828,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"decisions\": [[\"S_R_cap_S_L_comp1\", \"CERTIFIED\", 4, 2, false], [\"S_R_cap_S_L_comp2\", \"CERTIFIED\", 4, 2, false], [\"S_R_cap_D_L^0\", \"CERTIFIED\", 4, 2, false], [\"S_R_cap_D_L^1\", \"CERTIFIED\", 4, 2, false], [\"S_L_cap_D_R^0\", \"CERTIFIED\", 4, 2, false], [\"S_L_cap_D_R^1\", \"CERTIFIED\", 4, 2,"
+    },
+    {
+      "task_id": "T6_clav_conic_v1",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.119219,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"C0\": \"-232/65293\", \"strata_classes\": 13}"
+    },
+    {
+      "task_id": "T6_clav_exact_v1",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.086432,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "TypeError: unsupported operand type(s) for /: 'QE' and 'Fraction'"
+    },
+    {
+      "task_id": "T6_clav_exact_v2",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.109856,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": true, \"tests\": 11, \"occluded_candidates\": 22}"
+    },
+    {
+      "task_id": "T6_clav_exact_v3",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.102773,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"tests\": 11, \"occluded_candidates\": 16}"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v1",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.096393,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AttributeError: module 't6_clav_exact' has no attribute 'cross'"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v10",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 2.127533,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"tests\": 14, \"grid_points\": 272, \"cross_check\": true, \"occlusion\": true, \"grid_ok\": false, \"unresolved\": 0}"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v11",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 2.146867,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"tests\": 14, \"grid_points\": 272, \"cross_check\": true, \"occlusion\": true, \"grid_ok\": true, \"unresolved\": 0}"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v2",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.398463,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"tests\": 14, \"grid_points\": 408, \"cross_check\": true, \"occlusion\": false, \"grid_ok\": false}"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v3",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.099665,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "NameError: name 'win' is not defined. Did you mean: 'bin'?"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v4",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.308075,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"tests\": 14, \"grid_points\": 272, \"cross_check\": true, \"occlusion\": true, \"grid_ok\": false}"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v5",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.100128,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AssertionError"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v6",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.103809,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "NameError: name 'qe_rational_bounds' is not defined"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v7",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.444772,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"tests\": 14, \"grid_points\": 272, \"cross_check\": true, \"occlusion\": true, \"grid_ok\": false, \"unresolved\": 0}"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v8",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.597537,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"tests\": 14, \"grid_points\": 272, \"cross_check\": true, \"occlusion\": true, \"grid_ok\": false, \"unresolved\": 0}"
+    },
+    {
+      "task_id": "T6_clav_gamma_complete_v9",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 2.411583,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"tests\": 14, \"grid_points\": 272, \"cross_check\": true, \"occlusion\": true, \"grid_ok\": false, \"unresolved\": 0}"
+    },
+    {
+      "task_id": "T6_cross_18_v1",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.652803,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"witnesses_14_12\": 15, \"junctions\": 11, \"status_counts\": {\"PROVEN\": 14, \"PARTIAL\": 2, \"CONDITIONAL\": 2, \"NOT-PROVEN\": 0, \"NOT-RUN\": 0, \"UNVERIFIED\": 0, \"BLOCKED\": 0}}"
+    },
+    {
+      "task_id": "T6_cross_18_v2",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.12333,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"witnesses_14_12\": 15, \"junctions\": 11, \"status_counts\": {\"PROVEN\": 14, \"PARTIAL\": 2, \"CONDITIONAL\": 2, \"NOT-PROVEN\": 0, \"NOT-RUN\": 0, \"UNVERIFIED\": 0, \"BLOCKED\": 0}}"
+    },
+    {
+      "task_id": "T6_hand_lr_exact_v1",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.08952,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AssertionError"
+    },
+    {
+      "task_id": "T6_hand_lr_exact_v2",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.103486,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AssertionError"
+    },
+    {
+      "task_id": "T6_hand_lr_exact_v3",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.115447,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AssertionError"
+    },
+    {
+      "task_id": "T6_hand_lr_exact_v4",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.090686,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "TypeError: unsupported operand type(s) for /: 'IV' and 'Fraction'"
+    },
+    {
+      "task_id": "T6_hand_lr_exact_v5",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.093802,
+      "result_json_all_ok": null,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "AttributeError: 'float' object has no attribute 'numerator'"
+    },
+    {
+      "task_id": "T6_hand_lr_exact_v6",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.086646,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"mirror\": true, \"conflict_L\": true, \"conflict_R\": true, \"delta64\": \"56437094652196033/1298074214633706907132624082305024\"}"
+    },
+    {
+      "task_id": "T6_head_full_v1",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 13.999966,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"I\": [\"24552223374152018104523564253184/867361737988403547205962240695953369140625\", {}], \"II\": [\"23532201/3906250000000000\", {}]}"
+    },
+    {
+      "task_id": "T6_torso_global_v1",
+      "exit_code": 1,
+      "timed_out": false,
+      "wall_duration_s": 0.082048,
+      "result_json_all_ok": false,
+      "runner_all_ok": null,
+      "status": "FAILED_ITERATION",
+      "last_log_line": "{\"all_ok\": false, \"knots_ok\": true, \"stratum_counts\": {\"Omega_6_2D_smooth_pieces\": 23, \"Omega_7_2D_smooth_pieces\": 13, \"Omega_6_1D_seams_upper_bound\": 46, \"Omega_7_1D_seams_upper_bound\": 24, \"Omega_6_0D_vertices_upper_bound\": 52, \"Omega_7_0D_vertices_upper_bound\": 36}, \"bezout_bound\": 11174400, \"L1_"
+    },
+    {
+      "task_id": "T6_torso_global_v2",
+      "exit_code": 0,
+      "timed_out": false,
+      "wall_duration_s": 0.088561,
+      "result_json_all_ok": true,
+      "runner_all_ok": null,
+      "status": "FINAL_OK",
+      "last_log_line": "{\"all_ok\": true, \"knots_ok\": true, \"stratum_counts\": {\"Omega_6_2D_smooth_pieces\": 23, \"Omega_7_2D_smooth_pieces\": 13, \"Omega_6_1D_seams_upper_bound\": 46, \"Omega_7_1D_seams_upper_bound\": 24, \"Omega_6_0D_vertices_upper_bound\": 52, \"Omega_7_0D_vertices_upper_bound\": 36}, \"bezout_bound\": 11174400, \"L1_L"
+    }
+  ],
+  "all_final_ok": true
+}

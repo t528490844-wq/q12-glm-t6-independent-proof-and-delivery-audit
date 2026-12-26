@@ -1,0 +1,34 @@
+{
+  "schema": "t6-frozen-baseline-recheck/v1",
+  "task": "Q12-P2.1-T6-FOUR-PROOF-GAPS-CLOSURE-AND-EXACTNESS-READINESS-07",
+  "t5_delivery_dir": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-P2.1-Fourth-Round-Evidence-Verification-And-Proof-Closure",
+  "t5_file_count": 168,
+  "t5_total_bytes": 1376043,
+  "t5_aggregate_sha256_from_t6_baseline": "71f1f91190fb13d0ce5cc331aba206f48e533d4e01a38ced546ff12f02ad69e0",
+  "t5_sha256sums_lines": 166,
+  "t5_sha256sums_mismatches": [],
+  "t5_readonly_unchanged": true,
+  "t4_frozen_dir": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\deliver\\v035\\s151\\Q12-P2.1-Fourth-Round-Proof-Closure",
+  "t4_frozen_aggregate_sha256": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+  "t4_snapshot_sha256sums_lines": 363,
+  "t4_snapshot_mismatches": [
+    {
+      "path": "14-automated-consistency-audit.json",
+      "listed": "02b11e6be21429cb8af2c428b1ab7b9bd621e152a1778ced1159b3b268b97bf3",
+      "actual": "1ce622d8a27b3d9ff23a5b2a7c2c8d833a6360af941634c2f2091ee2505e1532"
+    }
+  ],
+  "t4_known_defect": "T5-FROZEN-01: 14-automated-consistency-audit.json self-referential drift recorded, not modified",
+  "t5_snapshot_168_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\readonly_snapshot\\t5_168",
+  "t5_snapshot_verification": {
+    "schema": "t6-readonly-t5-baseline/v1",
+    "t5_dir": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-Fourth-Round-Evidence-Verification-And-Proof-Closure",
+    "snapshot_dir": "C:/Users/SHAONVDEMENG/WorkBuddy AI\\2026-12-04-17-51-03\\.t6_isolated_work\\readonly_snapshot\\t5_168",
+    "file_count": 168,
+    "total_bytes": 1376043,
+    "aggregate_sha256": "71f1f91190fb13d0ce5cc331aba206f48e533d4e01a38ced546ff12f02ad69e0",
+    "t4_frozen_input_sha256": "2cf122d1845f80492ddaa031c4552db7d5576cbd3b46a0fde27636380ec5262d",
+    "output_dir": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/deliver/v035/s151/Q12-P2.1-T6-Four-Proof-Gaps-Closure-And-Exactness-Readiness"
+  },
+  "all_ok": true
+}

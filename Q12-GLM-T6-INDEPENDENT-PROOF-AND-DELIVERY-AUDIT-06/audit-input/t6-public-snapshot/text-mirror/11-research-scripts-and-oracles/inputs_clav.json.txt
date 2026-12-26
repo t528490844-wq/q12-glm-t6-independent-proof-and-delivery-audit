@@ -1,0 +1,10 @@
+[
+  {
+    "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/regions.js",
+    "sha256": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2"
+  },
+  {
+    "path": "C:/Users/SHAONVDEMENG/Desktop/Jarvis/q12/ruleVersion.js",
+    "sha256": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4"
+  }
+]

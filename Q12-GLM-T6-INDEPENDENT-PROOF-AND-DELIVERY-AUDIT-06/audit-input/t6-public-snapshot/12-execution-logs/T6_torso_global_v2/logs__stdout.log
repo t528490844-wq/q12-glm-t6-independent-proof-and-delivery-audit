@@ -1,0 +1,1 @@
+{"all_ok": true, "knots_ok": true, "stratum_counts": {"Omega_6_2D_smooth_pieces": 23, "Omega_7_2D_smooth_pieces": 13, "Omega_6_1D_seams_upper_bound": 46, "Omega_7_1D_seams_upper_bound": 24, "Omega_6_0D_vertices_upper_bound": 52, "Omega_7_0D_vertices_upper_bound": 36}, "bezout_bound": 11174400, "L1_L7_ok": true}

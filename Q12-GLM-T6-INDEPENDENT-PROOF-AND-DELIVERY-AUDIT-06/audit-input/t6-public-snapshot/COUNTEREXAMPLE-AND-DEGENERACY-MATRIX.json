@@ -1,0 +1,845 @@
+{
+  "schema": "q12-t6-counterexample-and-degeneracy-matrix/v1",
+  "task": "Q12-P2.1-T6-FOUR-PROOF-GAPS-CLOSURE-AND-EXACTNESS-READINESS-07",
+  "entry_count": 17,
+  "categories": [
+    "boundary",
+    "degenerate",
+    "exact_equality",
+    "general",
+    "integrity",
+    "mutex",
+    "nonconvex",
+    "overlap",
+    "retraction",
+    "semantic_conflict",
+    "tangent",
+    "transcendental",
+    "unresolved"
+  ],
+  "entries": [
+    {
+      "id": "CE-TORSO-01",
+      "object": "TORSO_SHELL/INNER",
+      "category": "degenerate",
+      "statement": "L1-L7 结式不等式仅在单点 p=(7/50+1/500,1/50,0), delta=1/500, part 6 成立，不是全域 stationarity 引理",
+      "data": {
+        "L1_majorant_constants": {
+          "C2": "135/49",
+          "C3": "225/64",
+          "C": "225/64",
+          "domain": "seg2/seg3 only, |y-1/50|<=1/50",
+          "symbolic_identities": "seg3 diff = (3/50)u^3 >= 0; seg2 diff = (9/250)v^3 >= 0"
+        },
+        "L2_C_h0_sq": "9/6400",
+        "L2_lt_delta": true,
+        "L3_s_star_lower_bound": "454400/278559",
+        "L3_gt_1": true,
+        "L4_2_delta_C": "9/640",
+        "L4_lt_1": true,
+        "L5_h0_sq_gt_delta2": true,
+        "L6_inner_x_gap": "1343/128000",
+        "L6_gt_delta": true,
+        "L7_y_separation_ok": true,
+        "applicability_domain": "SINGLE POINT p=(7/50+1/500,1/50,0), delta=1/500, part 6; NOT a general stationarity lemma",
+        "all_inequalities_hold": true
+      },
+      "status": "PROVEN_SINGLE_POINT_ONLY",
+      "evidence_run": "T6_torso_global_v2"
+    },
+    {
+      "id": "CE-TORSO-02",
+      "object": "TORSO R(y)",
+      "category": "degenerate",
+      "statement": "两段非整数幂 R(y) 需辅助变量半代数化: w1^20=S(u1)^17 (deg 60), w4^10=S(u4)^9 (deg 30)",
+      "data": [
+        {
+          "segment_index": 0,
+          "y_interval": [
+            "-3/10",
+            "-3/25"
+          ],
+          "aux_var": "w1",
+          "equation": "w1^20 = S(u1)^17, w1 >= 0",
+          "R_formula": "17/200 + (73/1000)*w1",
+          "degree_in_u": 60,
+          "explicit_eq_degree": 60
+        },
+        {
+          "segment_index": 3,
+          "y_interval": [
+            "9/50",
+            "17/50"
+          ],
+          "aux_var": "w4",
+          "equation": "w4^10 = S(u4)^9, w4 >= 0",
+          "R_formula": "17/100 + (27/500)*w4",
+          "degree_in_u": 30,
+          "explicit_eq_degree": 30
+        }
+      ],
+      "status": "PROVEN_STRUCTURAL",
+      "evidence_run": "T6_torso_global_v2"
+    },
+    {
+      "id": "CE-TORSO-03",
+      "object": "TORSO 15 cases",
+      "category": "boundary",
+      "statement": "T5 15/15 案例 cmp∈{-1,0,+1} 全部被面片/接缝/顶点普查覆盖；TIE-01..07 覆盖精确等号",
+      "data": [
+        {
+          "case_id": "DEF-00",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "DEF-01",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "DEF-02",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "DEF-03",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "DEF-04",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "DEF-05",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "DEF-06",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "DEF-07",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "TIE-01_bot_tie_exact",
+          "cmp": 0,
+          "covered": true
+        },
+        {
+          "case_id": "TIE-02_bot_tie_minus",
+          "cmp": -1,
+          "covered": true
+        },
+        {
+          "case_id": "TIE-03_bot_tie_plus",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "TIE-04_top_tie_exact",
+          "cmp": 0,
+          "covered": true
+        },
+        {
+          "case_id": "TIE-05_top_tie_minus",
+          "cmp": -1,
+          "covered": true
+        },
+        {
+          "case_id": "TIE-06_top_tie_plus",
+          "cmp": 1,
+          "covered": true
+        },
+        {
+          "case_id": "TIE-07_inner_bot_tie_exact",
+          "cmp": 0,
+          "covered": true
+        }
+      ],
+      "status": "PROVEN_CASE_LEVEL",
+      "evidence_run": "T6_torso_global_v2"
+    },
+    {
+      "id": "CE-HEAD-01",
+      "object": "HEAD",
+      "category": "degenerate",
+      "statement": "全参数族 (pu,pv,py_off)∈R^3 首项系数为非零常数，次数不下降：Piece I deg_v=36, Piece II deg_v=6",
+      "data": {
+        "I": {
+          "expected_deg_v": 36,
+          "frozen_symbolic_deg_ok": true,
+          "frozen_constant_leading_coefficient": "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+          "interpolated_constant_term": "24552223374152018104523564253184/867361737988403547205962240695953369140625",
+          "nonconstant_monomial_coefficients": {},
+          "interpolation_certifies_parameter_independent_nonzero_lc": true,
+          "grid_points_all_degree_exact": true,
+          "theorem": "For ALL (pu,pv,py_off) in R^3, deg_v Res_lam(C,L_corr) = 36 with the parameter-independent nonzero leading coefficient 24552223374152018104523564253184/867361737988403547205962240695953369140625"
+        },
+        "II": {
+          "expected_deg_v": 6,
+          "frozen_symbolic_deg_ok": true,
+          "frozen_constant_leading_coefficient": "23532201/3906250000000000",
+          "interpolated_constant_term": "23532201/3906250000000000",
+          "nonconstant_monomial_coefficients": {},
+          "interpolation_certifies_parameter_independent_nonzero_lc": true,
+          "grid_points_all_degree_exact": true,
+          "theorem": "For ALL (pu,pv,py_off) in R^3, deg_v Res_lam(C,L_corr) = 6 with the parameter-independent nonzero leading coefficient 23532201/3906250000000000"
+        }
+      },
+      "status": "PROVEN",
+      "evidence_run": "T6_head_full_v1"
+    },
+    {
+      "id": "CE-HEAD-02",
+      "object": "HEAD",
+      "category": "unresolved",
+      "statement": "显式符号 Sturm 条件 QF 布尔组合尚未证明 (UG-HEAD-01-REMAIN)",
+      "data": {
+        "id": "UG-HEAD-01-REMAIN",
+        "statement": "Compute an explicit quantifier-free Boolean combination of polynomial sign conditions in (pu,pv,py_off,delta) equivalent to the full symbolic Sturm chain sign pattern and candidate completeness of HEAD; closed-form LC constancy is already proven here.",
+        "status": "NOT-PROVEN"
+      },
+      "status": "NOT-PROVEN",
+      "evidence_run": "T6_head_full_v1"
+    },
+    {
+      "id": "CE-CLAV-01",
+      "object": "CLAV",
+      "category": "retraction",
+      "statement": "RETRACTED: 早期声称 S_R∩S_L 全部位于 I0 为假；存在横截交点位于并集边界",
+      "data": {
+        "superseded_run": "T6_clav_boundary_theorem_v2",
+        "false_claim": "For every smooth q in S_R cap S_L, q in I0 and q not in partial(union).",
+        "reason": "The proof only excluded parallel outward normals with k>0; transversal crossing points are on partial(union), not in I0.",
+        "status": "RETRACTED_NORETAINED"
+      },
+      "status": "RETRACTED_NORETAINED",
+      "evidence_run": "T6_clav_boundary_theorem_v6"
+    },
+    {
+      "id": "CE-CLAV-02",
+      "object": "CLAV",
+      "category": "boundary",
+      "statement": "x=0 分量上存在横截交点：n_R 与 n_L 不平行，cross≠0，n_R+n_L 为共同外方向",
+      "data": {
+        "plane": "x = 0 (plane component of S_R cap S_L)",
+        "s": [
+          "-202591767/878778491000",
+          "-4262653521/7030227928",
+          "2263972/204028125"
+        ],
+        "t_R_equals_t_L": [
+          "332021/878778491",
+          "873240375/878778491",
+          "2263972/204028125"
+        ],
+        "n_R": [
+          [
+            "-109816098/109847311375",
+            "-405208358/878778491",
+            "2263972/204028125"
+          ],
+          [
+            "0",
+            "-1",
+            "2263972/204028125"
+          ],
+          [
+            "-1893381/109847311375",
+            "-6986351/878778491",
+            "2263972/204028125"
+          ]
+        ],
+        "n_L": [
+          [
+            "109816098/109847311375",
+            "405208358/878778491",
+            "2263972/204028125"
+          ],
+          [
+            "0",
+            "-1",
+            "2263972/204028125"
+          ],
+          [
+            "-1893381/109847311375",
+            "-6986351/878778491",
+            "2263972/204028125"
+          ]
+        ],
+        "cross_nonzero": true,
+        "common_exterior_direction_v": "n_R + n_L",
+        "v_dot_nR": [
+          "17484666306583491197622098/787805266855468668459515625",
+          "52911296970924/96531454530529635125",
+          "2263972/204028125"
+        ],
+        "v_dot_nL": [
+          "17484666306583491197622098/787805266855468668459515625",
+          "52911296970924/96531454530529635125",
+          "2263972/204028125"
+        ],
+        "in_I0": false,
+        "on_partial_union": true
+      },
+      "status": "PROVEN",
+      "evidence_run": "T6_clav_boundary_theorem_v6"
+    },
+    {
+      "id": "CE-CLAV-03",
+      "object": "CLAV",
+      "category": "general",
+      "statement": "S_R∩S_L 精确分解为两条平面二次曲线：x=0 与 w·(d_R+d_L)=C0·L2, C0=-232/65293",
+      "data": {
+        "factorization_exact_on_1331_grid": true,
+        "component_1_plane": "x = 0 (xi = eta)",
+        "component_2_plane": "d_R+d_L = (0, -107/500, 1/125); w·(d_R+d_L) = -1893381/8161625000",
+        "C0": "-232/65293",
+        "C0_times_L2": "-1893381/8161625000"
+      },
+      "status": "PROVEN",
+      "evidence_run": "T6_clav_conic_v1"
+    },
+    {
+      "id": "CE-CLAV-04",
+      "object": "CLAV",
+      "category": "tangent",
+      "statement": "6 个 conic 分层 KKT+Sturm 精确决策均 CERTIFIED：P_deg=4, 2 roots, accepted=0 at p=(0,2/5,0), delta=1/100",
+      "data": [
+        {
+          "status": "CERTIFIED",
+          "P_deg": 4,
+          "P_sf_deg": 4,
+          "isolated_roots": 2,
+          "accepted_roots": 0,
+          "exists_within_delta": false,
+          "accepted": [],
+          "stratum": "S_R_cap_S_L_comp1"
+        },
+        {
+          "status": "CERTIFIED",
+          "P_deg": 4,
+          "P_sf_deg": 4,
+          "isolated_roots": 2,
+          "accepted_roots": 0,
+          "exists_within_delta": false,
+          "accepted": [],
+          "stratum": "S_R_cap_S_L_comp2"
+        },
+        {
+          "status": "CERTIFIED",
+          "P_deg": 4,
+          "P_sf_deg": 4,
+          "isolated_roots": 2,
+          "accepted_roots": 0,
+          "exists_within_delta": false,
+          "accepted": [],
+          "stratum": "S_R_cap_D_L^0"
+        },
+        {
+          "status": "CERTIFIED",
+          "P_deg": 4,
+          "P_sf_deg": 4,
+          "isolated_roots": 2,
+          "accepted_roots": 0,
+          "exists_within_delta": false,
+          "accepted": [],
+          "stratum": "S_R_cap_D_L^1"
+        },
+        {
+          "status": "CERTIFIED",
+          "P_deg": 4,
+          "P_sf_deg": 4,
+          "isolated_roots": 2,
+          "accepted_roots": 0,
+          "exists_within_delta": false,
+          "accepted": [],
+          "stratum": "S_L_cap_D_R^0"
+        },
+        {
+          "status": "CERTIFIED",
+          "P_deg": 4,
+          "P_sf_deg": 4,
+          "isolated_roots": 2,
+          "accepted_roots": 0,
+          "exists_within_delta": false,
+          "accepted": [],
+          "stratum": "S_L_cap_D_R^1"
+        }
+      ],
+      "status": "PROVEN",
+      "evidence_run": "T6_clav_conic_solver_v2"
+    },
+    {
+      "id": "CE-CLAV-05",
+      "object": "CLAV",
+      "category": "exact_equality",
+      "statement": "精确等号 d=δ：q0 与 A_center 命中 ON_DELTA，d²∈Q(√Q) 用精确符号比较，无浮点/epsilon",
+      "data": [
+        {
+          "label": "q0",
+          "d2_R": [
+            "0",
+            "0",
+            "2293/800000"
+          ],
+          "winning_stratum": "INTERIOR",
+          "exact_on_rational_d2": "ON_DELTA"
+        },
+        {
+          "label": "A_center",
+          "d2_R": [
+            "0",
+            "0",
+            "0"
+          ],
+          "winning_stratum": "INTERIOR",
+          "exact_on_rational_d2": "ON_DELTA"
+        },
+        {
+          "label": "right_far",
+          "d2_R": [
+            "4779/62500",
+            "-3/25",
+            "13073/652890"
+          ],
+          "winning_stratum": "S_R",
+          "exact_on_rational_d2": false
+        },
+        {
+          "label": "left_far",
+          "d2_R": [
+            "258989/1000000",
+            "-29/250",
+            "7187/93270"
+          ],
+          "winning_stratum": "S_L",
+          "exact_on_rational_d2": false
+        },
+        {
+          "label": "above_mid",
+          "d2_R": [
+            "18989/1000000",
+            "-29/250",
+            "3365/261156"
+          ],
+          "winning_stratum": "S_R",
+          "exact_on_rational_d2": false
+        },
+        {
+          "label": "below_mid",
+          "d2_R": [
+            "545876629781/19030869093750",
+            "-956053/8161625",
+            "4711/186540"
+          ],
+          "winning_stratum": "S_R",
+          "exact_on_rational_d2": false
+        },
+        {
+          "label": "between_cones",
+          "d2_R": [
+            "0",
+            "0",
+            "13/3264450"
+          ],
+          "winning_stratum": "INTERIOR",
+          "exact_on_rational_d2": "ON_DELTA"
+        },
+        {
+          "label": "near_R_tip",
+          "d2_R": [
+            "674041/16322250000",
+            "0",
+            "27242/1020140625"
+          ],
+          "winning_stratum": "D_R^1",
+          "exact_on_rational_d2": "ON_DELTA"
+        },
+        {
+          "label": "near_L_tip",
+          "d2_R": [
+            "14401/200000",
+            "-29/250",
+            "5597246/145734375"
+          ],
+          "winning_stratum": "D_L^1",
+          "exact_on_rational_d2": "ON_DELTA"
+        },
+        {
+          "label": "front_z",
+          "d2_R": [
+            "11673384034309/266432167312500",
+            "-948428/8161625",
+            "264029/6528900"
+          ],
+          "winning_stratum": "S_R",
+          "exact_on_rational_d2": false
+        },
+        {
+          "label": "back_z",
+          "d2_R": [
+            "3902265601503/88810722437500",
+            "-947628/8161625",
+            "17659/435260"
+          ],
+          "winning_stratum": "S_R",
+          "exact_on_rational_d2": false
+        },
+        {
+          "label": "axis_R",
+          "d2_R": [
+            "0",
+            "0",
+            "0"
+          ],
+          "winning_stratum": "INTERIOR",
+          "exact_on_rational_d2": "ON_DELTA"
+        },
+        {
+          "label": "axis_L",
+          "d2_R": [
+            "25657/640000",
+            "-29/250",
+            "5785239/272037500"
+          ],
+          "winning_stratum": "INTERIOR",
+          "exact_on_rational_d2": "ON_DELTA"
+        },
+        {
+          "label": "outside_R_radial",
+          "d2_R": [
+            "54089/4000000",
+            "-3/25",
+            "2293/326445"
+          ],
+          "winning_stratum": "S_R",
+          "exact_on_rational_d2": false
+        }
+      ],
+      "status": "PROVEN",
+      "evidence_run": "T6_clav_gamma_complete_v11"
+    },
+    {
+      "id": "CE-HAND-01",
+      "object": "HAND_L/R",
+      "category": "transcendental",
+      "statement": "c=cos(21/100), sin(21/100) 超越（Lindemann-Weierstrass）；palm 代数于 Q(c) 而非 Q；K=Q(c), trdeg=1",
+      "data": {
+        "alpha": "21/100",
+        "K": "Q(c) with sin(alpha)=sqrt(1-c^2) > 0, trdeg(K/Q)=1; palm ellipsoid algebraic over Q(c), NOT over Q",
+        "determinant_identity": "A*C - B^2 = (c^2+sin^2)^2/(rx^2 rz^2) = 1/(rx^2 rz^2)",
+        "determinant_target": "62500000000/14161"
+      },
+      "status": "PROVEN",
+      "evidence_run": "T6_hand_lr_exact_v6"
+    },
+    {
+      "id": "CE-HAND-02",
+      "object": "HAND_L/R",
+      "category": "nonconvex",
+      "statement": "20/20 胶囊段非凸（每手 10/10 精确有理见证）；t=1 内凹折痕",
+      "data": [
+        {
+          "name": "HAND_L_16",
+          "s": -1,
+          "nonconvex_witnesses": 10,
+          "all_20_capsules_nonconvex": true
+        },
+        {
+          "name": "HAND_R_17",
+          "s": 1,
+          "nonconvex_witnesses": 10,
+          "all_20_capsules_nonconvex": true
+        }
+      ],
+      "status": "PROVEN",
+      "evidence_run": "T6_hand_lr_exact_v6"
+    },
+    {
+      "id": "CE-HAND-03",
+      "object": "HAND_L/R",
+      "category": "semantic_conflict",
+      "statement": "binary64 旋转非等距 c2²+s2²-1 = 56437094652196033/1298074214633706907132624082305024 ≠ 0；存在点精确 membership=true 而 binary64 membership=false",
+      "data": {
+        "c2_sq_plus_s2_sq_minus_1": "56437094652196033/1298074214633706907132624082305024",
+        "witness_L": {
+          "s": -1,
+          "lx": "13506375531440700859946301739/500000000000000000000000000000",
+          "lz": "0",
+          "y": "-7/50",
+          "x": "-112493624468559299140053698261/500000000000000000000000000000",
+          "z": "17/250",
+          "exact_membership": true,
+          "binary64_membership": false
+        },
+        "witness_R": {
+          "s": 1,
+          "lx": "13506375531440700859946301739/500000000000000000000000000000",
+          "lz": "0",
+          "y": "-7/50",
+          "x": "139506375531440700859946301739/500000000000000000000000000000",
+          "z": "17/250",
+          "exact_membership": true,
+          "binary64_membership": false
+        },
+        "path_B_status": "CONDITIONAL (unchanged; requires Owner ruling on exact-vs-binary64 semantic binding)"
+      },
+      "status": "PROVEN_SEMANTIC_CONFLICT; PATH_B CONDITIONAL",
+      "evidence_run": "T6_hand_lr_exact_v6"
+    },
+    {
+      "id": "CE-CROSS-01",
+      "object": "WRIST_L(14)/FOREARM_L(12)",
+      "category": "overlap",
+      "statement": "历史真实重叠已确认：15 个精确有理见证点；MUTEX_MASK=0x60 仅约束 6/7，不禁止该重叠",
+      "data": {
+        "pair": [
+          14,
+          12
+        ],
+        "witness_count": 15,
+        "first_witness": [
+          "-51/200",
+          "41/500",
+          "-3/50"
+        ],
+        "status": "EXACT_RATIONAL_OVERLAP_CONFIRMED (allowed by MUTEX_MASK=0x60; not a defect unless policy forbids)"
+      },
+      "status": "PROVEN",
+      "evidence_run": "T6_cross_18_v2"
+    },
+    {
+      "id": "CE-CROSS-02",
+      "object": "TORSO_SHELL(6)/TORSO_INNER(7)",
+      "category": "mutex",
+      "statement": "互斥证书：rho_shell>=93/100 R(y), rho_inner<=86/100 R(y), gap=7/100 R(y)>0",
+      "data": {
+        "shell_rho_lower": "93/100 * R(y)",
+        "inner_rho_upper": "86/100 * R(y)",
+        "gap": "7/100 * R(y) > 0 since R(y)>0 on [-3/10,1/2]",
+        "MUTEX_MASK": "0x00000060 = bits 5,6 = part_id 6,7",
+        "disjoint_proven": true
+      },
+      "status": "PROVEN",
+      "evidence_run": "T6_cross_18_v2"
+    },
+    {
+      "id": "CE-CROSS-03",
+      "object": "18 部件接缝",
+      "category": "boundary",
+      "statement": "11 对相邻/相关部件全部找到精确/认证重叠见证点",
+      "data": [
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "junction": [
+            "0",
+            "79/100",
+            "0"
+          ],
+          "overlap_witness": [
+            "-1/250",
+            "393/500",
+            "-1/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "junction": [
+            "0",
+            "23/40",
+            "0"
+          ],
+          "overlap_witness": [
+            "-1/1000",
+            "571/1000",
+            "-1/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            3,
+            5
+          ],
+          "junction": [
+            "29/125",
+            "117/250",
+            "1/250"
+          ],
+          "overlap_witness": [
+            "57/250",
+            "58/125",
+            "1/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            5,
+            9
+          ],
+          "junction": [
+            "43/200",
+            "11/25",
+            "3/500"
+          ],
+          "overlap_witness": [
+            "211/1000",
+            "109/250",
+            "1/250"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            9,
+            11
+          ],
+          "junction": [
+            "51/200",
+            "4/25",
+            "1/50"
+          ],
+          "overlap_witness": [
+            "251/1000",
+            "4/25",
+            "9/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            11,
+            13
+          ],
+          "junction": [
+            "51/200",
+            "4/25",
+            "1/50"
+          ],
+          "overlap_witness": [
+            "251/1000",
+            "39/250",
+            "9/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            13,
+            15
+          ],
+          "junction": [
+            "51/200",
+            "-41/500",
+            "3/50"
+          ],
+          "overlap_witness": [
+            "251/1000",
+            "-41/500",
+            "29/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            14,
+            12
+          ],
+          "junction": [
+            "-51/200",
+            "41/500",
+            "-3/50"
+          ],
+          "overlap_witness": [
+            "-259/1000",
+            "39/500",
+            "-31/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            15,
+            17
+          ],
+          "junction": [
+            "51/200",
+            "-14/125",
+            "3/50"
+          ],
+          "overlap_witness": [
+            "251/1000",
+            "-111/1000",
+            "29/500"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            6,
+            18
+          ],
+          "junction": [
+            "0",
+            "-3/20",
+            "23/250"
+          ],
+          "overlap_witness": [
+            "-1/250",
+            "-77/500",
+            "9/100"
+          ],
+          "overlap_certified": true
+        },
+        {
+          "pair": [
+            7,
+            18
+          ],
+          "junction": [
+            "0",
+            "-21/100",
+            "0"
+          ],
+          "overlap_witness": [
+            "-1/250",
+            "-107/500",
+            "-1/500"
+          ],
+          "overlap_certified": true
+        }
+      ],
+      "status": "PROVEN_CASE_LEVEL",
+      "evidence_run": "T6_cross_18_v2"
+    },
+    {
+      "id": "CE-T5-01",
+      "object": "T5-FROZEN-01",
+      "category": "integrity",
+      "statement": "T5 冻结包 14-automated-consistency-audit.json 自指漂移已记录、不修改；T6 采用固定点顺序避免自指",
+      "data": {
+        "t5_sha256sums_mismatches": [],
+        "t5_readonly_unchanged": true
+      },
+      "status": "RECORDED_NOT_MODIFIED",
+      "evidence_run": "01-frozen-baseline/baseline-recheck.json"
+    }
+  ],
+  "all_ok": true
+}
